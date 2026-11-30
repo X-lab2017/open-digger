@@ -96,8 +96,6 @@ data:
           name: apache/incubator-resilientdb
         - id: 341631350
           name: apache/lucene
-        - id: 50229487
-          name: apache/lucene-solr
         - id: 714074
           name: apache/pouchdb
         - id: 341374920
