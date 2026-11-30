@@ -1,0 +1,10 @@
+# https://docs.atomgit.com/docs/help/home/aboutus/
+# https://www.lg.gov.cn/lgkjj/gkmlpt/content/12/12998/post_12998514.html
+name: AtomGit
+name_zh: 深圳开源共创科技有限公司
+description: 'The company that operates the AtomGit platform for source code hosting and software development collaboration.'
+description_zh: '运营 AtomGit 平台的科技企业，提供代码托管和软件开发协作服务。'
+type: Company
+data:
+  labels:
+    - atomcode

@@ -7,6 +7,7 @@ data:
     - ':companies/crewai/crewai'
     - ':companies/daily/pipecat'
     - ':companies/google/adk_python'
+    - ':companies/huawei/openjiuwen'
     - ':companies/jetbrains/koog'
     - ':companies/langchain/langchain'
     - ':companies/livekit/agents'

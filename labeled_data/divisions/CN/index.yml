@@ -92,6 +92,7 @@ meta:
 data:
   labels:
     - ':communities/openbuild'
+    - ':companies/atomgit'
     - ':companies/linux_china'
     - ':companies/longboat'
     - ':projects/skywalking'

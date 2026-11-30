@@ -1,0 +1,14 @@
+# https://www.openubmc.cn/zh/news/kadc-2025
+# https://www.openubmc.cn/en/contribution
+# https://api.atomgit.com/api/v5/orgs/openUBMC
+name: openUBMC
+type: Project
+description: 'An open-source baseboard management controller (BMC) software project initiated by Huawei. It provides standardized device management for servers and other digital infrastructure.'
+description_zh: '由华为发起的开源基板管理控制器（BMC）软件项目，为服务器等数字基础设施提供标准化的设备管理能力。'
+data:
+  platforms:
+    - name: AtomGit
+      type: Code Hosting
+      orgs:
+        - id: 2349146
+          name: openUBMC
