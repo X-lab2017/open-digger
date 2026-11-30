@@ -1,0 +1,21 @@
+# https://www.huawei.com/cn/open-source/about
+# https://www.openjiuwen.com/
+# https://atomgit.com/openJiuwen
+# https://github.com/openJiuwen-ai
+name: openJiuwen
+name_zh: 开源九问
+description: 'An open-source AI agent platform initiated by Huawei. It includes an agent framework, a visual workflow builder, and a runtime for deploying and orchestrating AI agents.'
+description_zh: '由华为发起的开源 AI 智能体平台，提供智能体开发框架、可视化工作流搭建工具，以及用于部署和编排智能体的运行时。'
+type: Project
+data:
+  platforms:
+    - name: AtomGit
+      type: Code Hosting
+      orgs:
+        - id: 9307451
+          name: openJiuwen
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 264091041
+          name: openJiuwen-ai

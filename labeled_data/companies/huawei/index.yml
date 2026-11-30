@@ -1,5 +1,7 @@
 name: Huawei
 name_zh: 华为
+description: 'A technology company headquartered in Shenzhen, China, providing telecommunications equipment, cloud services, and smart devices.'
+description_zh: '总部位于中国深圳的科技企业，提供通信设备、云服务和智能终端。'
 type: Company
 data:
   labels:
@@ -16,7 +18,9 @@ data:
     - openfuyao
     - opengauss
     - openharmony
+    - openjiuwen
     - opentiny
+    - openubmc
     - service_comb
     - volcano
   platforms:

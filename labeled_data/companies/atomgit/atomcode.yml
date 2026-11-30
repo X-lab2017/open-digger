@@ -1,0 +1,20 @@
+# https://docs.atomgit.com/docs/help/home/aboutus/
+# https://atomcode.atomgit.com/docs/en/index.html
+# https://atomgit.com/atomgit_atomcode/atomcode
+# https://openeuler.csdn.net/6ad6ff3049ed150a32d8db4b.html
+name: AtomCode
+description: 'An open-source terminal coding agent initiated by AtomGit. Written in Rust, it can edit code, run commands, and verify changes.'
+description_zh: '由 AtomGit 发起的开源终端编程智能体，使用 Rust 编写，可编辑代码、运行命令并验证修改。'
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1214086123
+          name: atomgit-atomcode/atomcode
+    - name: AtomGit
+      type: Code Hosting
+      repos:
+        - id: 9709354
+          name: atomgit_atomcode/atomcode

@@ -4,6 +4,7 @@ data:
   labels:
     - ':companies/amazon/cli_agent_orchestrator'
     - ':companies/bytedance/deer_flow'
+    - ':companies/huawei/openjiuwen'
     - ':companies/jcode/jcode'
     - ':companies/mastra/mastra'
     - ':companies/openai/symphony'
