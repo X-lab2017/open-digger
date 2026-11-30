@@ -1,0 +1,11 @@
+# https://www.cssc.net.cn/n4/n12/index.html
+# https://www.cssc.net.cn/n9/n63/c28981/content.html
+# https://static.sse.com.cn/disclosure/bond/announcement/company/c/new/2026-04-30/243993_20260430_ALEN.pdf
+name: China State Shipbuilding Corporation Limited
+name_zh: 中国船舶集团有限公司
+description: 'A Chinese state-owned enterprise engaged in shipbuilding, ship repair, and the development and manufacture of marine engineering equipment.'
+description_zh: '从事船舶建造、船舶修理及海洋工程装备研发和制造的中国国有企业。'
+type: Company
+data:
+  labels:
+    - gpac

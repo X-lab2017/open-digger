@@ -19,6 +19,7 @@ data:
     - ':companies/actiontech'
     - ':companies/bilibili'
     - ':companies/bytebase'
+    - ':companies/cssc'
     - ':companies/ctrip'
     - ':companies/daocloud'
     - ':companies/dfrobot'

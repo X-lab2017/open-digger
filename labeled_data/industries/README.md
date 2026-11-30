@@ -71,6 +71,7 @@ website gives more useful context than an old repository description.
 | `:companies/baidu/apollo` | 31-33 | Vehicle, robot, sensor, or processor engineering and device control. | [Apollo Auto](https://github.com/ApolloAuto/apollo) |
 | `:companies/bytedance/oceanengine` | 54 | Advertising and marketing campaign services. | [Ocean Engine](https://github.com/oceanengine) |
 | `:companies/consensys/metamask` | 52 | Financial services, payments, digital-asset transactions, or financial-market analysis. | [MetaMask](https://github.com/metamask) |
+| `:companies/cssc/gpac` | 54 | 3D CAD geometry and solid modeling for engineering design. | [GPAC](https://open-3d-gmbe.cn/docs/document_docs/project/) |
 | `:companies/dfrobot/mindplus_desktop` | 61 | Programming education, training materials, or structured contributor learning. | [Mindplus Desktop](https://mindplus.dfrobot.com/mp2/) |
 | `:companies/elephant_robotics/mycobot_ros` | 31-33 | Vehicle, robot, sensor, or processor engineering and device control. | [myCobot ROS](https://github.com/elephantrobotics/mycobot_ros) |
 | `:companies/elephant_robotics/pymycobot` | 31-33 | Vehicle, robot, sensor, or processor engineering and device control. | [pymycobot](https://github.com/elephantrobotics/pymycobot) |

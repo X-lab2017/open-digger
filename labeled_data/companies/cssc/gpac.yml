@@ -1,0 +1,14 @@
+# https://open-3d-gmbe.cn/docs/document_docs/project/
+# https://shi.buaa.edu.cn/ningtao/zh_CN/yjgk/19394/list/index.htm
+# https://api.atomgit.com/api/v5/orgs/gpac-project
+name: GPAC
+description: 'An open-source 3D CAD geometry kernel led by the Haizhou subsidiary of China State Shipbuilding Corporation. It supports solid modeling, geometric constraint solving, assembly, and data exchange.'
+description_zh: '由中国船舶集团旗下中船海舟牵头研发的开源三维 CAD 几何内核，支持实体建模、几何约束求解、装配和数据交换。'
+type: Project
+data:
+  platforms:
+    - name: AtomGit
+      type: Code Hosting
+      orgs:
+        - id: 15329942
+          name: gpac-project
