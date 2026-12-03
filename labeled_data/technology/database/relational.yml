@@ -36,6 +36,8 @@ data:
           name: ALTIBASE/altibase
         - id: 25780780
           name: AlaSQL/alasql
+        - id: 159717931
+          name: Altinity/ClickHouse
         - id: 621929252
           name: ArroyoSystems/arroyo
         - id: 22427082
@@ -108,6 +110,8 @@ data:
           name: RayforceDB/rayforce
         - id: 74375185
           name: RedBeardLab/rediSQL
+        - id: 1304571083
+          name: RelativeDB/RelQL
         - id: 30113463
           name: Remi-Coulom/joedb
         - id: 574694308
@@ -176,8 +180,6 @@ data:
           name: apache/shardingsphere
         - id: 17165658
           name: apache/spark
-        - id: 17971138
-          name: apache/tajo
         - id: 3104540
           name: apavlo/h-store
         - id: 134193743
@@ -196,6 +198,8 @@ data:
           name: biokoda/actordb
         - id: 91593042
           name: bloomberg/comdb2
+        - id: 432666326
+          name: camusdb/camusdb
         - id: 92329433
           name: canonical/dqlite
         - id: 1099507418
@@ -304,6 +308,8 @@ data:
           name: hydradatabase/columnar
         - id: 1101734601
           name: hyparam/squirreling
+        - id: 1219953365
+          name: hyperbyte-cloud/hyperbytedb
         - id: 87414843
           name: hyrise/hyrise
         - id: 13589020
@@ -322,6 +328,8 @@ data:
           name: kelindar/column
         - id: 199466858
           name: kkuchta/tabdb
+        - id: 1290297103
+          name: kocoygroup-id/AsaDB
         - id: 1193777419
           name: lasect/discodb
         - id: 591417438
@@ -350,6 +358,8 @@ data:
           name: mattbostock/timbala
         - id: 780362035
           name: maxnilz/sboxdb
+        - id: 226077652
+          name: michalwidera/retractordb
         - id: 463071559
           name: minovakovi/akdb
         - id: 62660036
@@ -398,6 +408,8 @@ data:
           name: plabayo/venndb
         - id: 510607652
           name: pocketbase/pocketbase
+        - id: 370529505
+          name: polardb/PolarDB-for-PostgreSQL
         - id: 166387176
           name: polypheny/Polypheny-DB
         - id: 927442
@@ -432,6 +444,8 @@ data:
           name: ryenus/hsqldb
         - id: 2529750
           name: sameeragarwal/blinkdb
+        - id: 1048068299
+          name: serenedb/serenedb
         - id: 1254385987
           name: shuruheel/mnestic
         - id: 817507312

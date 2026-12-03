@@ -140,6 +140,8 @@ data:
           name: bytedance/terarkdb
         - id: 33275300
           name: cachelot/cachelot
+        - id: 432666326
+          name: camusdb/camusdb
         - id: 1196286
           name: cbd/edis
         - id: 150013328
@@ -282,8 +284,6 @@ data:
           name: mbdavid/FileDB
         - id: 5494148
           name: mchidk/BinaryRage
-        - id: 3596087
-          name: mdaniel/svn-caucho-com-resin
         - id: 184981
           name: memcached/memcached
         - id: 331747853
@@ -296,6 +296,8 @@ data:
           name: mitchellh/lightcloud
         - id: 1372117
           name: nathanmarz/elephantdb
+        - id: 1289065305
+          name: nexirdb/nexir-mvcc-core
         - id: 149145424
           name: nextgres/oss-haildb
         - id: 858384155
@@ -328,12 +330,14 @@ data:
           name: pingcap/tidb
         - id: 12843155
           name: pmwkaa/sophia
+        - id: 411333835
+          name: prakis/keyval
         - id: 5349565
           name: prestodb/presto
-        - id: 385283362
-          name: prologic/bitcask
         - id: 6838921
           name: prometheus/prometheus
+        - id: 1001530708
+          name: raptodb/rapto
         - id: 542714
           name: ravendb/ravendb
         - id: 10081109
@@ -362,6 +366,8 @@ data:
           name: roma/roma
         - id: 318972528
           name: rosedblabs/rosedb
+        - id: 903680048
+          name: rush-db/rushdb
         - id: 779811016
           name: sabledb-io/sabledb
         - id: 34056205
