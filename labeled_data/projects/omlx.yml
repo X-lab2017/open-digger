@@ -1,0 +1,11 @@
+name: "oMLX"
+description: "Local inference server for Apple Silicon with request batching and persistent caching."
+description_zh: "面向 Apple Silicon 的本地推理服务，支持请求批处理和持久缓存。"
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1157171418
+          name: jundot/omlx

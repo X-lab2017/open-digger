@@ -6,11 +6,14 @@ data:
     - cudf
     - cutlass
     - dynamo
+    - isaac_gr00t
     - megatron
     - model_optimizer
     - nccl
     - nemo
     - nemo_rl
+    - openshell
+    - skill_spector
     - tensorrt
     - transformer_engine
     - triton

@@ -4,6 +4,7 @@ data:
   labels:
     - agent_browser
     - ai
+    - eve
     - next
   platforms:
     - name: GitHub

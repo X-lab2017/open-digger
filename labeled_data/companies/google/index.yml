@@ -23,6 +23,7 @@ data:
     - keras
     - knative
     - kubeflow
+    - mcp_toolbox
     - opentelemetry
     - openxla
     - tensorflow

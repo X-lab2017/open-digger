@@ -1,0 +1,11 @@
+name: "Spring AI"
+description: "Framework for integrating models, tools and retrieval into Spring applications."
+description_zh: "为 Spring 应用集成模型、工具和检索能力的框架。"
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 659402878
+          name: spring-projects/spring-ai

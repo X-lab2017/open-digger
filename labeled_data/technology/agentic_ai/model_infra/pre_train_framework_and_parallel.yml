@@ -2,9 +2,14 @@ name: Pre-Train · Framework & parallel
 type: Tech-2
 data:
   labels:
+    - ':companies/apple/mlx'
     - ':companies/baidu/paddle'
     - ':companies/google/jax'
+    - ':companies/google/keras'
     - ':companies/google/tensorflow'
+    - ':companies/hpc_ai/colossalai'
     - ':companies/meta/pytorch'
     - ':companies/microsoft/deepspeed'
     - ':companies/nvidia/megatron'
+    - ':companies/nvidia/nccl'
+    - ':companies/nvidia/nemo'

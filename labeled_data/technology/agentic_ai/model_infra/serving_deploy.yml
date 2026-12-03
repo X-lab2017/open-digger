@@ -3,6 +3,11 @@ type: Tech-2
 data:
   labels:
     - ':communities/llm_d/llm_d'
+    - ':companies/bentoml/bentoml'
     - ':companies/fit2cloud/1panel'
+    - ':companies/gpustack/gpustack'
+    - ':companies/mckinsey/mlrun'
+    - ':companies/nomic/gpt4all'
     - ':companies/nvidia/dynamo'
     - ':companies/ollama/ollama'
+    - ':companies/redhat/ramalama'

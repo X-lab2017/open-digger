@@ -1,0 +1,11 @@
+name: "SkillSpector"
+description: "Security scanner that checks agent skills for risks before installation."
+description_zh: "在安装前检查智能体技能安全风险的扫描工具。"
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1187630119
+          name: NVIDIA/SkillSpector

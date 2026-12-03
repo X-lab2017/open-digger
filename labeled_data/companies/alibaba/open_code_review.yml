@@ -1,0 +1,11 @@
+name: "Open Code Review"
+description: "Code review tool that combines deterministic checks and a language model agent."
+description_zh: "结合确定性检查与大模型智能体的代码审查工具。"
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1241960226
+          name: alibaba/open-code-review

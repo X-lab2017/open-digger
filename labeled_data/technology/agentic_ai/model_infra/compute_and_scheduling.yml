@@ -2,6 +2,8 @@ name: Compute & scheduling
 type: Tech-2
 data:
   labels:
+    - ':companies/alibaba/koordinator'
+    - ':companies/anaconda/dask'
     - ':companies/databricks/spark'
     - ':companies/huawei/volcano'
     - ':foundations/linux_foundation/lfai/kserve'

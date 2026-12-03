@@ -5,6 +5,7 @@ data:
     - delta_lake
     - mlflow
     - neon
+    - omnigent
     - spark
     - unity_catalog
   platforms:

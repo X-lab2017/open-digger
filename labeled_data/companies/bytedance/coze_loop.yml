@@ -1,0 +1,11 @@
+name: "Coze Loop"
+description: "Agent development platform for debugging, evaluation and production monitoring."
+description_zh: "面向智能体调试、评估和生产监控的开发平台。"
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1007406267
+          name: coze-dev/coze-loop

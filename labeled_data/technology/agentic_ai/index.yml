@@ -1,9 +1,6 @@
 name: Agentic AI
 name_zh: Agentic AI
 type: Tech-0
-meta:
-  source: https://github.com/antgroup/agentic-ai-landscape/blob/main/data/agentic-ai-projects.csv
-  selection: keep/add
 data:
   labels:
     - agent_infra

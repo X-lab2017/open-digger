@@ -3,9 +3,15 @@ type: Tech-2
 data:
   labels:
     - ':companies/alibaba/qwenpaw'
+    - ':companies/foundationagents/openmanus'
     - ':companies/lobehub/lobe_chat'
+    - ':companies/mindverse/second_me'
     - ':companies/nousresearch/hermes_agent'
     - ':projects/astrbot'
+    - ':projects/autogpt'
+    - ':projects/eigent'
     - ':projects/openclaw'
+    - ':projects/openwork'
+    - ':projects/xiaozhi_esp32'
     - ':projects/zeroclaw'
     - ':universities/hku/nanobot'

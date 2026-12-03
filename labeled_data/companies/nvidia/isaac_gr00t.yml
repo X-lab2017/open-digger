@@ -1,0 +1,11 @@
+name: "Isaac GR00T"
+description: "Robotics foundation model family with training and deployment tooling."
+description_zh: "包含训练与部署工具的机器人基础模型系列。"
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 946829547
+          name: NVIDIA/Isaac-GR00T

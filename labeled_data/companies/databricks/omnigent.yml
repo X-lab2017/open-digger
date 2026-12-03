@@ -1,0 +1,11 @@
+name: "Omnigent"
+description: "Framework for running and orchestrating multiple agent harnesses across environments."
+description_zh: "在不同环境中运行和编排多种智能体 harness 的框架。"
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1266212515
+          name: omnigent-ai/omnigent

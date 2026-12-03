@@ -4,3 +4,5 @@ data:
   labels:
     - ':companies/coreweave/wandb'
     - ':companies/databricks/mlflow'
+    - ':companies/openai/parameter_golf'
+    - ':institutions/sh_ai_lab/opencompass'

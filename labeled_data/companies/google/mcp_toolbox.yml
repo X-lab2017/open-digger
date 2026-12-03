@@ -1,0 +1,11 @@
+name: "MCP Toolbox for Databases"
+description: "MCP server that exposes configured database operations as agent tools."
+description_zh: "将已配置的数据库操作作为智能体工具提供的 MCP 服务端。"
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 812044182
+          name: googleapis/mcp-toolbox

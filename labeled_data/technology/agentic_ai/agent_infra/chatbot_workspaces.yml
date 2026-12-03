@@ -2,6 +2,14 @@ name: Chatbot workspaces
 type: Tech-2
 data:
   labels:
+    - ':companies/mintplex_labs/anything_llm'
+    - ':projects/chatboxai'
     - ':projects/cherry_studio'
+    - ':projects/langchain_chatchat'
     - ':projects/librechat'
+    - ':projects/nextchat'
     - ':projects/open_webui'
+    - ':projects/perplexica'
+    - ':projects/scira'
+    - ':projects/sillytavern'
+    - ':projects/text_generation_webui'
