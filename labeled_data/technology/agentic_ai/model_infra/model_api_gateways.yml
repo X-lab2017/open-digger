@@ -5,4 +5,6 @@ data:
     - ':communities/omniroute/omniroute'
     - ':companies/alibaba/higress'
     - ':companies/berriai/litellm'
+    - ':projects/cli_proxy_api'
     - ':projects/new_api'
+    - ':projects/one_api'

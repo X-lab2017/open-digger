@@ -5,6 +5,7 @@ data:
     - ':companies/alibaba/paimon'
     - ':companies/collate/openmetadata'
     - ':companies/databricks/delta_lake'
+    - ':companies/databricks/unity_catalog'
     - ':companies/datastrato/gravitino'
     - ':companies/linkedin/datahub'
     - ':companies/netflix/iceberg'

@@ -1,0 +1,11 @@
+name: "Agent Lightning"
+description: "Toolkit that trains agents and optimizes agent workflows from execution traces."
+description_zh: "利用执行轨迹训练智能体并优化其工作流程的工具包。"
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1004147641
+          name: microsoft/agent-lightning

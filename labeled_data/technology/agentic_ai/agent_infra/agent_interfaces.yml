@@ -1,0 +1,8 @@
+name: Agent interfaces
+name_zh: 智能体交互界面
+type: Tech-2
+data:
+  labels:
+    - ':companies/antgroup/ant_design_x'
+    - ':companies/huggingface/gradio'
+    - ':companies/snowflake/streamlit'

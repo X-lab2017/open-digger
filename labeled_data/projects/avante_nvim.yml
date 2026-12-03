@@ -8,4 +8,4 @@ data:
       type: Code Hosting
       repos:
         - id: 842586148
-          name: yetone/avante.nvim
+          name: avante-corp/avante.nvim

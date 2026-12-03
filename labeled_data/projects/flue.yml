@@ -1,0 +1,11 @@
+name: "Flue"
+description: "Framework for defining and running sandboxed agents."
+description_zh: "用于定义和运行隔离环境中智能体的框架。"
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1152451571
+          name: withastro/flue

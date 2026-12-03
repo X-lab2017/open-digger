@@ -1,0 +1,8 @@
+name: Multimodal generation workflows
+name_zh: 多模态生成工作流
+type: Tech-2
+data:
+  labels:
+    - ':projects/comfyui'
+    - ':projects/stable_diffusion_webui'
+    - ':projects/voicebox'

@@ -1,0 +1,11 @@
+name: "Graphify"
+description: "Tool that builds a queryable knowledge graph from code and supporting documents."
+description_zh: "将代码及相关文档构建为可查询知识图谱的工具。"
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1200597263
+          name: Graphify-Labs/graphify

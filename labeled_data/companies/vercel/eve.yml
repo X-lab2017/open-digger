@@ -1,0 +1,11 @@
+name: "Eve"
+description: "TypeScript framework for agents with durable workflows, tools and sandboxed execution."
+description_zh: "支持持久化工作流、工具调用和隔离执行的 TypeScript 智能体框架。"
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1271113810
+          name: vercel/eve

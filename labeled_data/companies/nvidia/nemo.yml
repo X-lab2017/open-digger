@@ -8,7 +8,7 @@ data:
       type: Code Hosting
       repos:
         - id: 200722670
-          name: NVIDIA/NeMo
+          name: NVIDIA-NeMo/Speech
         - id: 629494390
           name: NVIDIA/NeMo-Guardrails
         - id: 585626839

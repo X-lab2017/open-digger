@@ -9,3 +9,4 @@ data:
     - ':companies/unitree/unitree_mujoco'
     - ':companies/unitree/unitree_rl_gym'
     - ':companies/unitree/unitree_rl_lab'
+    - ':projects/genesis'

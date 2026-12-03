@@ -1,0 +1,11 @@
+name: "OpenWork"
+description: "Desktop assistant for delegating local work to coding and automation agents."
+description_zh: "将本地工作委托给编码与自动化智能体的桌面助手。"
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1133911335
+          name: different-ai/openwork

@@ -1,0 +1,11 @@
+name: "Fara"
+description: "Family of vision-language models for computer-use agents."
+description_zh: "面向计算机操作智能体的视觉语言模型系列。"
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1085876386
+          name: microsoft/fara

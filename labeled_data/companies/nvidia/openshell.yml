@@ -1,0 +1,11 @@
+name: "OpenShell"
+description: "Agent runtime for policy-controlled sandboxed execution, contributed by NVIDIA to CNCF."
+description_zh: "NVIDIA 发起并贡献给 CNCF 的智能体运行时，提供执行隔离和策略控制。"
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1166129534
+          name: ai-openshell/openshell

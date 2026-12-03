@@ -4,5 +4,7 @@ data:
   labels:
     - ':companies/alibaba/opensandbox'
     - ':companies/coder/coder'
+    - ':companies/dagger/dagger'
     - ':companies/daytona/daytona'
+    - ':companies/nvidia/openshell'
     - ':foundations/linux_foundation/cncf/agent_sandbox'

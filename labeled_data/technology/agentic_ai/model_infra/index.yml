@@ -7,6 +7,7 @@ data:
     - data_integration
     - data_labeling
     - model_api_gateways
+    - multimodal_generation_workflows
     - post_train_rl_and_environments
     - post_train_supervised_fine_tuning
     - pre_train_compiler_and_accelerator

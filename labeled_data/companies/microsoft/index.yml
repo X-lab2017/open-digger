@@ -4,11 +4,13 @@ type: Company
 data:
   labels:
     - agent_framework
+    - agent_lightning
     - autogen
     - azure
     - dapr
     - deepspeed
     - dotnet
+    - fara
     - fluentui
     - fluid_framework
     - graphrag
@@ -22,6 +24,7 @@ data:
     - power_toys
     - powershell
     - semantic_kernel
+    - skill_opt
     - vcpkg
     - vscode
   platforms:

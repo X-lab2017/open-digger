@@ -44,6 +44,7 @@ data:
     - ':companies/microsoft/dapr'
     - ':companies/microsoft/keda'
     - ':companies/nirmata/kyverno'
+    - ':companies/nvidia/openshell'
     - ':companies/okta/openfga'
     - ':companies/pingcap/chaos_mesh'
     - ':companies/pingcap/tikv'

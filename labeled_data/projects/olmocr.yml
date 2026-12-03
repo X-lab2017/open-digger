@@ -1,0 +1,11 @@
+name: "olmOCR"
+description: "Allen Institute for AI toolkit for converting PDFs into text for model datasets."
+description_zh: "Allen Institute for AI 开发的工具，用于从 PDF 提取文本以构建模型数据集。"
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 858798469
+          name: allenai/olmocr

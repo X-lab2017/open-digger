@@ -7,6 +7,7 @@ data:
     - bytees
     - cloudwego
     - coze
+    - coze_loop
     - deer_flow
     - lark
     - lark_cli

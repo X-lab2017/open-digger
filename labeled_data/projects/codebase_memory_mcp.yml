@@ -1,0 +1,11 @@
+name: "Codebase Memory MCP"
+description: "Local code intelligence server that exposes a persistent code graph through MCP."
+description_zh: "通过 MCP 提供持久代码图谱的本地代码分析服务。"
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1166102148
+          name: DeusData/codebase-memory-mcp

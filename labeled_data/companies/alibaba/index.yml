@@ -34,6 +34,7 @@ data:
     - nacos
     - noslate
     - ocm
+    - open_code_review
     - open_messaging
     - openkraken
     - openkruise

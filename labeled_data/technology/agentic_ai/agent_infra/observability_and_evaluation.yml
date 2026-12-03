@@ -3,6 +3,8 @@ type: Tech-2
 data:
   labels:
     - ':companies/arize/phoenix'
+    - ':companies/bytedance/coze_loop'
     - ':companies/comet_ml/opik'
     - ':companies/langfuse/langfuse'
+    - ':companies/nvidia/skill_spector'
     - ':companies/promptfoo/promptfoo'

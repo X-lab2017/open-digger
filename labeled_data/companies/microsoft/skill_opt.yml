@@ -1,0 +1,11 @@
+name: "SkillOpt"
+description: "Optimizer that uses task trajectories to improve reusable agent skills."
+description_zh: "利用任务轨迹优化可复用智能体技能的工具。"
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1232669890
+          name: microsoft/SkillOpt
