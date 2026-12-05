@@ -1,0 +1,11 @@
+name: DeepInfer
+description: DeepSeek's inference framework for running its models at scale.
+description_zh: DeepSeek 用于大规模运行其模型的推理框架。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - name: deepseek-ai/DeepInfer
+          id: 1421825221

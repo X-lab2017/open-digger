@@ -4,6 +4,7 @@ type: Company
 data:
   labels:
     - deepep
+    - deepinfer
     - deepseek_harness
     - dsh_superagent_prototype
   platforms:

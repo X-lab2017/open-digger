@@ -1,0 +1,11 @@
+name: Agent Desktop
+description: Cross-platform desktop automation for AI agents using operating-system accessibility APIs.
+description_zh: 通过操作系统无障碍接口为 AI 智能体提供跨平台桌面自动化能力。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - name: vercel-labs/agent-desktop
+          id: 1161958643

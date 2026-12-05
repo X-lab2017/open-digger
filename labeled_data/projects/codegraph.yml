@@ -1,0 +1,11 @@
+name: CodeGraph
+description: A local code knowledge graph and context index for coding agents.
+description_zh: 为编码智能体提供本地代码知识图谱与上下文索引。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - name: colbymchenry/codegraph
+          id: 1137078255

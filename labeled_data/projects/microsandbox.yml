@@ -1,0 +1,11 @@
+name: microsandbox
+description: A local-first, embeddable MicroVM runtime and library for isolated workloads.
+description_zh: 面向隔离工作负载的本地优先、可嵌入 MicroVM 运行时和库。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - name: superradcompany/microsandbox
+          id: 867192625

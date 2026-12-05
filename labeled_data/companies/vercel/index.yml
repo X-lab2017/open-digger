@@ -3,6 +3,7 @@ type: Company
 data:
   labels:
     - agent_browser
+    - agent_desktop
     - ai
     - eve
     - next

@@ -9,4 +9,5 @@ data:
     - ':companies/google/a2aproject'
     - ':companies/google/a2ui'
     - ':companies/ibm/mcp_context_forge'
+    - ':companies/openai/open_responses'
     - ':companies/stacklok/toolhive'

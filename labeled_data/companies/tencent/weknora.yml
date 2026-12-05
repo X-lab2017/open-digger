@@ -1,0 +1,11 @@
+name: WeKnora
+description: A document-processing and knowledge platform for retrieval-augmented generation and agent workflows.
+description_zh: 面向检索增强生成与智能体工作流的文档处理和知识平台。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - name: Tencent/WeKnora
+          id: 1024118326

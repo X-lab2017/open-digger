@@ -11,5 +11,6 @@ data:
     - ':companies/microsoft/omniparser'
     - ':companies/trycua/cua'
     - ':companies/vercel/agent_browser'
+    - ':companies/vercel/agent_desktop'
     - ':companies/zhipu/open_autoglm'
     - ':projects/searxng'
