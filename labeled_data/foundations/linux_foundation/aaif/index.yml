@@ -11,9 +11,13 @@ data:
         - id: 244048685
           name: aaif
   labels:
+    - ':companies/alibaba/opensandbox'
+    - ':companies/anthropic/agent_skills'
     - ':companies/anthropic/modelcontextprotocol'
     - ':companies/block/goose'
     - ':companies/google/a2aproject'
+    - ':companies/huggingface/openenv'
     - ':companies/openai/agents_md'
+    - ':companies/openai/open_responses'
     - ':companies/solo_io/agentgateway'
     - ':companies/tetrate/agent_router'

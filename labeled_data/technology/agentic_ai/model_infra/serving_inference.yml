@@ -3,6 +3,7 @@ type: Tech-2
 data:
   labels:
     - ':communities/lmcache/lmcache'
+    - ':companies/deepseek/deepinfer'
     - ':companies/ggml.ai/llama.cpp'
     - ':companies/huggingface/text_generation_inference'
     - ':companies/intel/openvino'

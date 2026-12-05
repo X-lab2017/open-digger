@@ -2,6 +2,7 @@ name: Anthropic
 type: Company
 data:
   labels:
+    - agent_skills
     - claude_code
     - mcp_servers
     - modelcontextprotocol

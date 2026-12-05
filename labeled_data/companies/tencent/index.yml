@@ -3,11 +3,13 @@ name_zh: 腾讯
 type: Company
 data:
   labels:
+    - cubesandbox
     - opencloudos
     - opentenbase
     - ozone
     - tkestack
     - tobudos
+    - weknora
   platforms:
     - name: GitHub
       type: Code Hosting

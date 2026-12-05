@@ -4,6 +4,7 @@ data:
   labels:
     - agents_md
     - codex
+    - open_responses
     - openai_agents_python
     - parameter_golf
     - symphony

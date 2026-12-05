@@ -1,0 +1,11 @@
+name: CubeSandbox
+description: A self-hostable MicroVM sandbox for AI agents, with an E2B-compatible API and snapshot-based cloning.
+description_zh: 面向 AI 智能体的可自托管 MicroVM 沙箱，兼容 E2B 接口并支持基于快照的克隆。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - name: TencentCloud/CubeSandbox
+          id: 1206553433

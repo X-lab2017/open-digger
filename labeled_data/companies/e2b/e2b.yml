@@ -1,0 +1,13 @@
+name: E2B
+description: Open infrastructure and SDKs for running agent-generated code in isolated MicroVM sandboxes.
+description_zh: 在隔离的 MicroVM 沙箱中运行智能体生成代码的开放基础设施和 SDK。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - name: e2b-dev/E2B
+          id: 609539715
+        - name: e2b-dev/runtime
+          id: 677083126

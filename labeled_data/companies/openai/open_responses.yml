@@ -1,0 +1,11 @@
+name: Open Responses
+description: An open specification for interoperable model responses, streaming events, and tool calls across providers.
+description_zh: 为不同模型供应商定义可互操作的模型响应、流式事件与工具调用的开放规范。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - name: openresponses/openresponses
+          id: 1134640384

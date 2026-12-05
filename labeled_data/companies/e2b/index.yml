@@ -1,0 +1,11 @@
+name: E2B
+type: Company
+data:
+  labels:
+    - e2b
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - name: e2b-dev
+          id: 129434473

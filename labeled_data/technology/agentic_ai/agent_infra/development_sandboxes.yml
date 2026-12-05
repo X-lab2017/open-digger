@@ -6,5 +6,8 @@ data:
     - ':companies/coder/coder'
     - ':companies/dagger/dagger'
     - ':companies/daytona/daytona'
+    - ':companies/e2b/e2b'
     - ':companies/nvidia/openshell'
+    - ':companies/tencent/cubesandbox'
     - ':foundations/linux_foundation/cncf/agent_sandbox'
+    - ':projects/microsandbox'
