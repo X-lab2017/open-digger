@@ -1,0 +1,11 @@
+name: Agent Skills
+description: An open format for packaging reusable agent capabilities, contributed by Anthropic to the Agentic AI Foundation.
+description_zh: 用于封装可复用智能体能力的开放格式，由 Anthropic 捐赠给智能体人工智能基金会。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - name: agentskills/agentskills
+          id: 1117639997

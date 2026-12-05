@@ -12,8 +12,8 @@ data:
           name: aaif
   labels:
     - ':companies/alibaba/opensandbox'
+    - ':companies/anthropic/agent_skills'
     - ':companies/anthropic/modelcontextprotocol'
-    - ':companies/anthropic/skills'
     - ':companies/block/goose'
     - ':companies/google/a2aproject'
     - ':companies/huggingface/openenv'
