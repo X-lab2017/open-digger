@@ -1,0 +1,2 @@
+# Preserve upstream artwork bytes, including whitespace in original SVG sources.
+local_files/logos_sources/** -whitespace
