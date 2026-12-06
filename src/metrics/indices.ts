@@ -226,6 +226,12 @@ export const basicActivitySqlComponent = `
 `;
 
 interface RepoActivityOption {
+  /**
+   * Include up to 100 activity entries per time bucket, sorted by activity descending.
+   * Each entry describes a contributor's activity for one repository, organization and month.
+   * Tuple order: actor_login, activity, actor_id, platform, open_issue, issue_comment,
+   * open_pull, review_comment, merged_pull.
+   */
   developerDetail: boolean;
 }
 export const getRepoActivity = async (config: QueryConfig<RepoActivityOption>) => {
@@ -262,13 +268,16 @@ FROM
     SUM(open_pull) AS open_pull,
     SUM(review_comment) AS review_comment,
     SUM(merged_pull) AS merged_pull
-    ${developerDetail === true ? ', arraySlice(arraySort(x -> -tupleElement(x, 2), groupArray((actor_login, ROUND(activity, 2)))), 1, 100) AS details' : ''}
+    ${developerDetail === true ? `, arraySlice(arraySort(x -> -tupleElement(x, 2), groupArray(tuple(
+      actor_login, ROUND(activity, 2), events.actor_id, actor_platform,
+      events.open_issue, events.issue_comment, events.open_pull, events.review_comment, events.merged_pull
+    ))), 1, 100) AS details` : ''}
   FROM
   (
     SELECT
       toStartOfMonth(created_at) AS month,
       max(created_at) AS last_active,
-      platform,
+      platform,${developerDetail === true ? ' platform AS actor_platform,' : ''}
       repo_id, argMax(repo_name, created_at) AS repo_name,
       org_id, argMax(org_login, created_at) AS org_login,
       ${basicActivitySqlComponent}
