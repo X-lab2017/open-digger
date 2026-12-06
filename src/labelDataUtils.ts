@@ -112,8 +112,9 @@ function readPath(p: string, base: string, fileProcessor: (f: string) => void) {
 }
 
 function processLabelItems(map: Map<string, LabelItem>): ParsedLabelItem[] {
+  const ancestors = new Set<string>();
   for (const item of map.values()) {
-    parseItem(item, map);
+    parseItem(item, map, ancestors);
   }
   return Array.from(map.values()).map(item => {
     const ret = {
@@ -153,8 +154,12 @@ function mergePlatforms(...platformsArray: CodeHostingPlatformData[][]) {
   return platforms;
 }
 
-function parseItem(item: LabelItem, map: Map<string, LabelItem>) {
+function parseItem(item: LabelItem, map: Map<string, LabelItem>, ancestors: Set<string>) {
   if (item.parsed) return;
+  if (ancestors.has(item.identifier)) {
+    throw new Error(`Cyclic label reference: ${[...ancestors, item.identifier].join(' -> ')}`);
+  }
+  ancestors.add(item.identifier);
   if (item.content.type && !checkKeysAndTypes.labelTypes.has(item.content.type)) {
     throw new Error(`Not supported type ${item.content.type}`)
   }
@@ -177,9 +182,7 @@ function parseItem(item: LabelItem, map: Map<string, LabelItem>) {
           if (!innerItem) {
             throw new Error(`Can not find nest identifier ${identifier} for ${item.identifier}`);
           }
-          if (!innerItem.parsed) {
-            parseItem(innerItem, map);
-          }
+          parseItem(innerItem, map, ancestors);
 
           // set parents and children relationships
           innerItem.parents.push(item.identifier);
@@ -193,6 +196,7 @@ function parseItem(item: LabelItem, map: Map<string, LabelItem>) {
     }
   }
   item.parsed = true;
+  ancestors.delete(item.identifier);
 }
 
 function processLabelIdentifier(identifier: string): string {
