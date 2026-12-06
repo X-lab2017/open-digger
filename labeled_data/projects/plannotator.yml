@@ -1,0 +1,11 @@
+name: Plannotator
+description: Local review workspace for annotating plans and code and sending human feedback to AI coding agents.
+description_zh: 面向 AI 编码智能体的本地审阅工作区，用于审核计划和代码、进行标注并回传人工反馈。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - name: backnotprop/plannotator
+          id: 1123956658

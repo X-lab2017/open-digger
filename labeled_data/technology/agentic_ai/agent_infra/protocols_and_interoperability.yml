@@ -4,7 +4,7 @@ data:
   labels:
     - ':communities/agentgateway/agentgateway'
     - ':companies/anthropic/agent_skills'
-    - ':companies/anthropic/mcp_servers'
+    - ':companies/anthropic/modelcontextprotocol'
     - ':companies/copilotkit/ag_ui'
     - ':companies/google/a2aproject'
     - ':companies/google/a2ui'

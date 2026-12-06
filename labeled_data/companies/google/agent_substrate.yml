@@ -1,0 +1,11 @@
+name: Agent Substrate
+description: Kubernetes-based runtime for isolated, stateful agents, originally developed by Google and donated to CNCF.
+description_zh: 基于 Kubernetes 运行隔离、有状态智能体的运行时，由 Google 发起并捐赠给 CNCF。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - name: agent-substrate
+          id: 280516639

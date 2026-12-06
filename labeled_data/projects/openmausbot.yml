@@ -1,0 +1,11 @@
+name: OpenMausBot
+description: Local-first personal AI assistant that brings coding agents, virtual computers and connected apps into a chat interface.
+description_zh: 本地优先的个人 AI 助手，在聊天界面中整合编码智能体、虚拟计算机和应用连接。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - name: milind-soni/OpenMausBot
+          id: 1331261687
