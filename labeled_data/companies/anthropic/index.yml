@@ -6,6 +6,7 @@ data:
     - claude_code
     - mcp_servers
     - modelcontextprotocol
+    - sandbox_runtime
     - skills
   platforms:
     - name: GitHub

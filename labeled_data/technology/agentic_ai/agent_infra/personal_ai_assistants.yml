@@ -11,6 +11,7 @@ data:
     - ':projects/autogpt'
     - ':projects/eigent'
     - ':projects/openclaw'
+    - ':projects/openmausbot'
     - ':projects/openwork'
     - ':projects/xiaozhi_esp32'
     - ':projects/zeroclaw'

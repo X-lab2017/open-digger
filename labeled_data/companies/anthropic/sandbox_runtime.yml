@@ -1,0 +1,11 @@
+name: Anthropic Sandbox Runtime
+description: OS-level sandboxing library and CLI that restricts filesystem and network access for agents, MCP servers and other processes.
+description_zh: 通过操作系统级隔离限制智能体、MCP 服务器及其他进程访问文件系统和网络的库与命令行工具。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - name: anthropics/sandbox-runtime
+          id: 1079560616

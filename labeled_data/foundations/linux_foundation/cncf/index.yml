@@ -22,6 +22,7 @@ data:
     - ':companies/docker/containerd'
     - ':companies/docker/notary'
     - ':companies/dynatrace/openfeature'
+    - ':companies/google/agent_substrate'
     - ':companies/google/coredns'
     - ':companies/google/grpc'
     - ':companies/google/helm'

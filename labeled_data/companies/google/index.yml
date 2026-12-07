@@ -6,6 +6,7 @@ data:
     - a2aproject
     - a2ui
     - adk_python
+    - agent_substrate
     - angular
     - bazel
     - beam
