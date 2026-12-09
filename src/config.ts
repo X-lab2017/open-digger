@@ -14,6 +14,7 @@ let config = {
       username: process.env.CLICKHOUSE_USERNAME ?? '',
       password: process.env.CLICKHOUSE_PASSWORD ?? '',
       database: process.env.CLICKHOUSE_DATABASE ?? 'opensource',
+      request_timeout: Number(process.env.CLICKHOUSE_REQUEST_TIMEOUT ?? 30_000),
     },
     neo4j: {
       url: process.env.NEO4J_URL ?? 'neo4j://localhost',

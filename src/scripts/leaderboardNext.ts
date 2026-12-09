@@ -54,10 +54,12 @@ import { existsSync, mkdirSync, writeFileSync } from "fs";
     })),
   };
 
-  writeFileSync(join('./local_files/open_leaderboard_next', 'meta.json'), JSON.stringify(meta));
+  const outputPath = './local_files/open_leaderboard_next';
+  mkdirSync(outputPath, { recursive: true });
+  writeFileSync(join(outputPath, 'meta.json'), JSON.stringify(meta));
 
   const now = new Date();
-  now.setMonth(now.getMonth() - 1);
+  now.setMonth(now.getMonth() - 1, 1);
   const startYear = 2015, startMonth = 1;
   const endYear = now.getFullYear(), endMonth = now.getMonth() + 1;
   const limit = 300;
@@ -148,7 +150,7 @@ import { existsSync, mkdirSync, writeFileSync } from "fs";
           if (scopeLabel) {
             scopeName = labelData.get(scopeLabel)!.name.toLowerCase();
           }
-          const path = join('./local_files/open_leaderboard_next', scopeName, groupTypeName.name.toLowerCase(), groupByTimeType, key);
+          const path = join(outputPath, scopeName, groupTypeName.name.toLowerCase(), groupByTimeType, key);
           if (!existsSync(path)) mkdirSync(path, { recursive: true });
           writeFileSync(join(path, 'data.json'), JSON.stringify({
             data: result,

@@ -1,26 +1,79 @@
-name: Import label to database
+name: Import labels and publish leaderboard
 
 on:
   push:
     branches: [ master ]
+    paths:
+      - 'labeled_data/**'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: import-label-and-publish-leaderboard
+  cancel-in-progress: false
 
 jobs:
   import-label-to-database:
-
     runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      CLICKHOUSE_REQUEST_TIMEOUT: '600000'
 
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v4
+        with:
+          # A queued or rerun job should publish the current master branch.
+          ref: ${{ github.ref }}
+          persist-credentials: false
       - name: Use Node.js 20
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: npm install
+          cache: npm
+      - name: Install dependencies
+        run: npm ci
         env:
-          # Label imports do not need the optional ONNX Runtime CUDA binaries.
+          # This workflow does not need the optional ONNX Runtime CUDA binaries.
           npm_config_onnxruntime_node_install_cuda: skip
-      - env:
+      - name: Import labels and refresh ClickHouse views
+        env:
           CLICKHOUSE_URL: ${{ secrets.CLICKHOUSE_URL }}
           CLICKHOUSE_USERNAME: ${{ secrets.CLICKHOUSE_USERNAME }}
           CLICKHOUSE_PASSWORD: ${{ secrets.CLICKHOUSE_PASSWORD }}
         run: npm run import-label-to-database
+      - name: Generate LeaderboardNext data
+        env:
+          CLICKHOUSE_URL: ${{ secrets.CLICKHOUSE_URL }}
+          CLICKHOUSE_USERNAME: ${{ secrets.CLICKHOUSE_USERNAME }}
+          CLICKHOUSE_PASSWORD: ${{ secrets.CLICKHOUSE_PASSWORD }}
+          TZ: Asia/Shanghai
+        run: node lib/scripts/leaderboardNext.js
+      - name: Install ossutil
+        working-directory: ${{ runner.temp }}
+        run: |
+          package=ossutil-2.4.1-linux-amd64
+          curl --fail --silent --show-error --location --retry 3 \
+            "https://gosspublic.alicdn.com/ossutil/v2/2.4.1/$package.zip" --output "$package.zip"
+          printf '%s  %s\n' '57ee4c56796a40144acd6b0b96b53b4ba75e5cec09c01d8d0313c09a5524022f' "$package.zip" \
+            | sha256sum --check
+          unzip -q "$package.zip"
+          chmod +x "$package/ossutil"
+          echo "$RUNNER_TEMP/$package" >> "$GITHUB_PATH"
+      - name: Publish leaderboard to OSS
+        env:
+          OSS_REGION: ${{ vars.OSS_REGION }}
+          OSS_BUCKET: ${{ vars.OSS_BUCKET }}
+          OSS_ACCESS_KEY_ID: ${{ secrets.OSS_ACCESS_KEY_ID }}
+          OSS_ACCESS_KEY_SECRET: ${{ secrets.OSS_ACCESS_KEY_SECRET }}
+        run: |
+          : "${OSS_REGION:?Set the OSS_REGION Actions variable}"
+          : "${OSS_BUCKET:?Set the OSS_BUCKET Actions variable}"
+          : "${OSS_ACCESS_KEY_ID:?Set the OSS_ACCESS_KEY_ID Actions secret}"
+          : "${OSS_ACCESS_KEY_SECRET:?Set the OSS_ACCESS_KEY_SECRET Actions secret}"
+          source_dir=./local_files/open_leaderboard_next
+          destination="oss://$OSS_BUCKET/open_leaderboard"
+          test -s "$source_dir/meta.json"
+          test -n "$(find "$source_dir" -name data.json -type f -print -quit)"
+          ossutil sync "$source_dir/" "$destination/" --force --exclude 'meta.json' --cache-control no-cache
+          ossutil cp "$source_dir/meta.json" "$destination/meta.json" --force --cache-control no-cache
