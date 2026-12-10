@@ -88,6 +88,9 @@ meta:
     - year: 2026
       quarter: 1
       count: 4627668
+    - year: 2026
+      quarter: 2
+      count: 4896508
 data:
   labels:
     - ':companies/vk'

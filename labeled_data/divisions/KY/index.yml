@@ -85,3 +85,6 @@ meta:
     - year: 2026
       quarter: 1
       count: 4464
+    - year: 2026
+      quarter: 2
+      count: 4947

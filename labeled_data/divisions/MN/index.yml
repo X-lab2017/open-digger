@@ -85,6 +85,9 @@ meta:
     - year: 2026
       quarter: 1
       count: 89495
+    - year: 2026
+      quarter: 2
+      count: 100051
 data:
   labels:
     - MN-035

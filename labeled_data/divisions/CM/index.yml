@@ -86,6 +86,9 @@ meta:
     - year: 2026
       quarter: 1
       count: 139140
+    - year: 2026
+      quarter: 2
+      count: 156764
 data:
   labels:
     - CM-AD

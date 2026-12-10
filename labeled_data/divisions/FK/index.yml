@@ -13,4 +13,7 @@ meta:
     - Falkland Islands
     - 福克兰群岛
   name_full: Falkland Islands [Malvinas]
-  developers: []
+  developers:
+    - year: 2026
+      quarter: 2
+      count: 109

@@ -85,6 +85,9 @@ meta:
     - year: 2026
       quarter: 1
       count: 1682
+    - year: 2026
+      quarter: 2
+      count: 1791
 data:
   labels:
     - GL-AV

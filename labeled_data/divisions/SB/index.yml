@@ -85,6 +85,9 @@ meta:
     - year: 2026
       quarter: 1
       count: 1533
+    - year: 2026
+      quarter: 2
+      count: 1763
 data:
   labels:
     - SB-CE

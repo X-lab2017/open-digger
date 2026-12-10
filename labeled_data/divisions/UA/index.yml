@@ -85,6 +85,9 @@ meta:
     - year: 2026
       quarter: 1
       count: 1729006
+    - year: 2026
+      quarter: 2
+      count: 1825045
 data:
   labels:
     - ':companies/victoriametrics'

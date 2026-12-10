@@ -86,6 +86,9 @@ meta:
     - year: 2026
       quarter: 1
       count: 147165
+    - year: 2026
+      quarter: 2
+      count: 167060
 data:
   labels:
     - UG-C

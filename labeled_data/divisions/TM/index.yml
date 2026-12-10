@@ -85,6 +85,9 @@ meta:
     - year: 2026
       quarter: 1
       count: 7738
+    - year: 2026
+      quarter: 2
+      count: 7777
 data:
   labels:
     - TM-A

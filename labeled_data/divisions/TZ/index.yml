@@ -88,6 +88,9 @@ meta:
     - year: 2026
       quarter: 1
       count: 121146
+    - year: 2026
+      quarter: 2
+      count: 140947
 data:
   labels:
     - TZ-01

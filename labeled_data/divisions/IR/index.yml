@@ -87,6 +87,9 @@ meta:
     - year: 2026
       quarter: 1
       count: 898557
+    - year: 2026
+      quarter: 2
+      count: 958180
 data:
   labels:
     - IR-00
