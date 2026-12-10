@@ -87,6 +87,9 @@ meta:
     - year: 2026
       quarter: 1
       count: 217451
+    - year: 2026
+      quarter: 2
+      count: 242047
 data:
   labels:
     - DO-01

@@ -86,6 +86,9 @@ meta:
     - year: 2026
       quarter: 1
       count: 7975
+    - year: 2026
+      quarter: 2
+      count: 9134
 data:
   labels:
     - SZ-HH

@@ -85,6 +85,9 @@ meta:
     - year: 2026
       quarter: 1
       count: 58587
+    - year: 2026
+      quarter: 2
+      count: 64272
 data:
   labels:
     - JM-01

@@ -86,6 +86,9 @@ meta:
     - year: 2026
       quarter: 1
       count: 2289
+    - year: 2026
+      quarter: 2
+      count: 2760
 data:
   labels:
     - GQ-AN

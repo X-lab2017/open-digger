@@ -9,4 +9,7 @@ meta:
     - '010'
     - 南极洲
   name_full: Antarctica
-  developers: []
+  developers:
+    - year: 2026
+      quarter: 2
+      count: 151

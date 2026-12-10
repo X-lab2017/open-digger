@@ -85,6 +85,9 @@ meta:
     - year: 2026
       quarter: 1
       count: 2570
+    - year: 2026
+      quarter: 2
+      count: 2826
 data:
   labels:
     - AG-03

@@ -86,6 +86,9 @@ meta:
     - year: 2026
       quarter: 1
       count: 1670892
+    - year: 2026
+      quarter: 2
+      count: 1837733
 data:
   labels:
     - CO-AMA

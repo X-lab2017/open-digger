@@ -85,6 +85,9 @@ meta:
     - year: 2026
       quarter: 1
       count: 16631
+    - year: 2026
+      quarter: 2
+      count: 18730
 data:
   labels:
     - PG-CPK

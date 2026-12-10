@@ -87,6 +87,9 @@ meta:
     - year: 2026
       quarter: 1
       count: 40818
+    - year: 2026
+      quarter: 2
+      count: 46105
 data:
   labels:
     - LA-AT

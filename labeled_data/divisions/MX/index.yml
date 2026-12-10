@@ -86,6 +86,9 @@ meta:
     - year: 2026
       quarter: 1
       count: 2865151
+    - year: 2026
+      quarter: 2
+      count: 3122763
 data:
   labels:
     - MX-AGU

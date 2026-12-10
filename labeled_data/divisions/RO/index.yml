@@ -85,6 +85,9 @@ meta:
     - year: 2026
       quarter: 1
       count: 795527
+    - year: 2026
+      quarter: 2
+      count: 867978
 data:
   labels:
     - RO-AB

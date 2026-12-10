@@ -87,6 +87,9 @@ meta:
     - year: 2026
       quarter: 1
       count: 407977
+    - year: 2026
+      quarter: 2
+      count: 424593
 data:
   labels:
     - BY-BR

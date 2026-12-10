@@ -85,6 +85,9 @@ meta:
     - year: 2026
       quarter: 1
       count: 33834
+    - year: 2026
+      quarter: 2
+      count: 39187
 data:
   labels:
     - BF-BAL

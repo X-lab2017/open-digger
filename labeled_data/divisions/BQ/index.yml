@@ -83,6 +83,9 @@ meta:
     - year: 2026
       quarter: 1
       count: 770
+    - year: 2026
+      quarter: 2
+      count: 861
 data:
   labels:
     - BQ-BO

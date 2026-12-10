@@ -87,6 +87,9 @@ meta:
     - year: 2026
       quarter: 1
       count: 7526
+    - year: 2026
+      quarter: 2
+      count: 8327
 data:
   labels:
     - CV-BR

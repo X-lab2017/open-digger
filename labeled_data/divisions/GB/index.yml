@@ -87,6 +87,9 @@ meta:
     - year: 2026
       quarter: 1
       count: 5559767
+    - year: 2026
+      quarter: 2
+      count: 5953889
 data:
   labels:
     - ':agencies/moj_uk'

@@ -86,6 +86,9 @@ meta:
     - year: 2026
       quarter: 1
       count: 16670
+    - year: 2026
+      quarter: 2
+      count: 19486
 data:
   labels:
     - SL-E

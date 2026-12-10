@@ -85,6 +85,9 @@ meta:
     - year: 2026
       quarter: 1
       count: 2176
+    - year: 2026
+      quarter: 2
+      count: 2391
 data:
   labels:
     - VC-01
