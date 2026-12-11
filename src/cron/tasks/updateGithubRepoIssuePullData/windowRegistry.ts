@@ -15,7 +15,10 @@ type Logger = {
   error: (...args: any[]) => void;
 };
 
-const scopeVersion = 2;
+// A cursor from the previous updated-at ordering cannot resume a creation-ordered scan.
+const scopeVersion = 3;
+const backfillStart = '2025-05-20T00:00:00.000Z';
+const backfillEnd = '2026-09-08T00:00:00.000Z';
 
 const asIsoDate = (value: unknown, field: string, index: number): string => {
   if (typeof value !== 'string' || value.trim() === '') {
@@ -52,6 +55,15 @@ export const normalizeTimeRanges = (raw: unknown): SyncTimeRange[] => {
   }
   return merged;
 };
+
+/** Local settings may narrow the backfill, but cannot extend it past either UTC boundary. */
+export const resolveBackfillRanges = (raw: unknown): SyncTimeRange[] =>
+  normalizeTimeRanges(raw)
+    .map(({ start, end }) => ({
+      start: start < backfillStart ? backfillStart : start,
+      end: end > backfillEnd ? backfillEnd : end,
+    }))
+    .filter(range => range.start < range.end);
 
 export const timeRangeScopeHash = (ranges: SyncTimeRange[]): string =>
   createHash('sha256')

@@ -119,6 +119,11 @@ const eventTimestamp = (value: string | undefined): number => {
   return new Date(isoLike).getTime();
 };
 
+// GitHub's "since" is exclusive and has second precision. Include the first second
+// of the window, then enforce the exact boundary on the individual events.
+const githubSince = (start: string): string =>
+  new Date(Date.parse(start) - 1000).toISOString().replace('.000Z', 'Z');
+
 export const eventFallsInTimeRanges = (event: InsertRecord, ranges: SyncTimeRange[]): boolean => {
   const timestamp = eventTimestamp(event.created_at);
   return Number.isFinite(timestamp) && ranges.some(range =>
@@ -154,7 +159,7 @@ export class IssuePullSynchronizer {
         candidate.nextDueAt = new Date().toISOString();
         await this.checkpoint(candidate);
       }
-      const result = await this.enumerateIssueReferences(candidate, ranges[0].start, credential, deadline, pageBudget);
+      const result = await this.enumerateIssueReferences(candidate, ranges, credential, deadline, pageBudget);
       pageBudget -= result.pagesProcessed;
       candidate = clone(this.store.state.repositoryCandidates[candidateKey]);
       if (!candidate.enumerationFinished || pageBudget <= 0 || Date.now() >= deadline) {
@@ -249,23 +254,35 @@ export class IssuePullSynchronizer {
 
   private async enumerateIssueReferences(
     candidate: RepositoryCandidateState,
-    since: string,
+    ranges: SyncTimeRange[],
     credential: ManagedCredential,
     deadline: number,
     pageBudget: number,
   ): Promise<{ pagesProcessed: number }> {
     let pagesProcessed = 0;
+    const since = githubSince(ranges[0].start);
+    const windows = ranges.map(range => ({ start: Date.parse(range.start), end: Date.parse(range.end) }));
+    const lastEnd = windows[windows.length - 1].end;
     while (!candidate.enumerationFinished && Date.now() < deadline && pagesProcessed < pageBudget) {
       const response = await this.listIssuesPage(candidate, since, credential);
-      const rows = response.data as any[];
-      const nextPageUrl = nextPageUrlFromResponse(response);
-      const references: IssueReference[] = rows
-        .filter(item => Number.isSafeInteger(Number(item.id)) && Number.isSafeInteger(Number(item.number)))
-        .map(item => ({
-          id: Number(item.id),
-          number: Number(item.number),
-          isPull: Boolean(item.pull_request),
-        }));
+      let nextPageUrl = nextPageUrlFromResponse(response);
+      const references: IssueReference[] = [];
+      for (const item of response.data) {
+        const created = eventTimestamp(item.created_at);
+        if (created >= lastEnd) {
+          // Results are sorted by creation time, so every later page is also too new.
+          nextPageUrl = undefined;
+          break;
+        }
+        // updated_at is the latest activity, not the only activity. An older issue
+        // updated after the window may still have comments or reviews inside it.
+        const updated = eventTimestamp(item.updated_at);
+        if (windows.every(window => updated < window.start || created >= window.end)) continue;
+        const id = Number(item.id);
+        const number = Number(item.number);
+        if (!Number.isSafeInteger(id) || !Number.isSafeInteger(number)) continue;
+        references.push({ id, number, isPull: Boolean(item.pull_request) });
+      }
       const finished = !nextPageUrl;
       await this.store.appendRepositoryItemPage(
         candidate.key,
@@ -297,7 +314,7 @@ export class IssuePullSynchronizer {
         owner,
         repo,
         state: 'all',
-        sort: 'updated',
+        sort: 'created',
         direction: 'asc',
         since,
       },
@@ -356,7 +373,7 @@ export class IssuePullSynchronizer {
       orgLogin: candidate.orgLogin,
     };
     const base = this.itemBase(repository, source, progress.isPull);
-    const earliestStart = ranges[0].start;
+    const since = githubSince(ranges[0].start);
     let pagesProcessed = 0;
 
     while (Date.now() < deadline && pagesProcessed < pageBudget) {
@@ -370,7 +387,7 @@ export class IssuePullSynchronizer {
           const page = await this.fetchPage(
             credential,
             'GET /repos/{owner}/{repo}/issues/{issue_number}/comments',
-            { owner, repo, issue_number: progress.number, since: earliestStart },
+            { owner, repo, issue_number: progress.number, since },
             progress.nextPageUrl,
           );
           events = this.commentEvents(base, page.data);
@@ -399,7 +416,7 @@ export class IssuePullSynchronizer {
           const page = await this.fetchPage(
             credential,
             'GET /repos/{owner}/{repo}/pulls/{pull_number}/comments',
-            { owner, repo, pull_number: progress.number },
+            { owner, repo, pull_number: progress.number, since, sort: 'created', direction: 'asc' },
             progress.nextPageUrl,
           );
           events = this.reviewCommentEvents(base, page.data);

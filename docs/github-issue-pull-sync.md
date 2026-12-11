@@ -16,18 +16,18 @@
 
 ## 时间段语义
 
-`timeRanges` 可以配置多段时间，统一使用左闭右开区间 `[start, end)`。输入会转换为 UTC，
-并自动合并重叠或首尾相接的区间。候选查询与 API 事件写入都使用相同的时间边界。
+本次只补充 **2025-05-20 至 2026-09-07（UTC，含首尾两天）** 发生的活动。任务将
+`timeRanges` 转为 UTC，合并重叠或首尾相接的区间，再与下列左闭右开区间取交集。
+仓库筛选、Issue/PR 枚举、事件写入和状态查询都使用这组有效时间段。
 
 ```ts
 timeRanges: [
-  { start: '2025-01-01T00:00:00Z', end: '2025-02-01T00:00:00Z' },
-  { start: '2025-06-01T00:00:00Z', end: '2025-07-01T00:00:00Z' },
+  { start: '2025-05-20T00:00:00Z', end: '2026-09-08T00:00:00Z' },
 ]
 ```
 
-当 `timeRanges` 为空时，任务只输出一次停用提示，不查询候选，也不调用 GitHub API。
-修改时间段会生成新的 scope，并清空新状态目录中的旧候选进度，从头处理新范围。
+当 `timeRanges` 为空或交集为空时，任务只输出一次停用提示，不查询候选，也不调用 GitHub API。
+有效时间段或枚举排序方式改变时，任务会重建候选进度。要保留旧进度，可以给新范围配置独立的 `stateDir`。
 
 每组规范化后的时间段是一次性补充 scope：完成后，后续 cron 唤醒会直接退出，不会反复消耗
 API 配额。应先确认对应全域日志已经稳定落库再启动；若必须对完全相同的时间段重新执行，可在
@@ -58,18 +58,20 @@ API 配额。应先确认对应全域日志已经稳定落库再启动；若必�
 ```text
 GET /repos/{owner}/{repo}/issues
   ?state=all
-  &sort=updated
+  &sort=created
   &direction=asc
-  &since={所有时间段中最早的 start}
+  &since={最早起点的前一秒}
 ```
 
-该接口同时返回 Issue 和 PR。任务会把每页得到的稳定 ID、number、类型以及 GitHub `Link` 响应的
-下一页游标先追加到文件状态，完成整个仓库的枚举后再逐项获取 comments、用于 closed 事件的
-timeline、review comments 和 reviews。任务始终沿用 GitHub 返回的 `rel="next"` URL，不自行递增
-offset `page`，因此大型仓库超过 99 页后也可以继续，并且能从持久化游标恢复。
-API 列表不能把 `end` 当成停止条件：某个对象可能在目标时间段内有活动，之后又被更新，其当前
-`updated_at` 会晚于区间结束时间。因此必须枚举从最早 `start` 到当前仍满足 `updated_at >= start`
-的全部对象，最后再按照每条事件自身的 `created_at` 精确过滤到多段 `[start, end)` 中。
+该接口同时返回 Issue 和 PR。GitHub 的 `since` 参数按最后更新时间筛选，查询起点提前一秒，
+以覆盖起点整秒发生的活动。任务按创建时间升序枚举，遇到创建时间达到有效区间上界的对象
+即停止翻页。最后更新早于起点的对象也会跳过。[GitHub 接口说明](https://docs.github.com/en/rest/issues/issues#list-repository-issues)
+
+若对象从创建到最后更新的时间跨度与有效时间段有交集，任务会检查其历史事件。任务持久化
+候选的稳定 ID、编号、类型和 GitHub `Link` 返回的下一页游标，再逐项读取详情、评论、
+关闭记录、评审和评审评论。GitHub 返回的页面可能包含区间外记录。任务按每条事件自身
+的发生时间过滤，评审使用 `submitted_at`。例如，一个 PR 在 2024 年创建、2026 年 9 月
+7 日收到评审、9 月 8 日合并，任务仅补充 9 月 7 日的评审事件。
 
 ## 运行与恢复
 
@@ -85,7 +87,7 @@ API 列表不能把 `end` 当成停止条件：某个对象可能在目标时间
 - 404/410/451 的仓库或 Issue/PR 会记为跳过，不再重试；
 - 网络或服务错误指数退避；primary/secondary rate limit 沿用 Token 池统一处理。
 
-默认新状态目录为 `local_files/github_issue_pull_window_sync`，与此前任何任务状态隔离：
+默认状态目录为 `local_files/github_issue_pull_window_sync`。下方配置示例为本次补充单独指定了目录。
 
 ```text
 state.snapshot.json
@@ -106,13 +108,12 @@ task: {
   configs: {
     updateGithubRepoIssuePullData: {
       tokenFile: 'local_files/github_issue_pull_sync/github-tokens.json',
-      stateDir: 'local_files/github_issue_pull_window_sync',
+      stateDir: 'local_files/github_issue_pull_window_sync_20250520_20260907',
       maxConcurrency: 16,
       maxConcurrencyPerPrincipal: 2,
       maxRunSeconds: 290,
       timeRanges: [
-        { start: '2025-01-01T00:00:00Z', end: '2025-02-01T00:00:00Z' },
-        { start: '2025-06-01T00:00:00Z', end: '2025-07-01T00:00:00Z' },
+        { start: '2025-05-20T00:00:00Z', end: '2026-09-08T00:00:00Z' },
       ],
       candidateBatchSize: 5000,
       candidatePagesPerJob: 10,
