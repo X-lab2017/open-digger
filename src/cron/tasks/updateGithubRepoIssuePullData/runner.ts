@@ -12,7 +12,7 @@ import {
   TokenInput,
   RepositoryCandidateState,
 } from './types';
-import { WindowRepositoryRegistry, normalizeTimeRanges } from './windowRegistry';
+import { WindowRepositoryRegistry, resolveBackfillRanges } from './windowRegistry';
 
 const logger = getLogger('UpdateGithubRepoIssuePullDataTask');
 
@@ -34,7 +34,7 @@ export const resolveTaskConfig = (raw: any): SyncTaskConfig => ({
   maxRunSeconds: positiveNumber(raw?.maxRunSeconds, 290, 55 * 60),
   snapshotEvery: positiveInteger(raw?.snapshotEvery, 500),
   rateLimitReserve: positiveInteger(raw?.rateLimitReserve, 100),
-  timeRanges: normalizeTimeRanges(raw?.timeRanges),
+  timeRanges: resolveBackfillRanges(raw?.timeRanges),
   candidateBatchSize: positiveInteger(raw?.candidateBatchSize, 5000, 100_000),
   candidatePagesPerJob: positiveInteger(raw?.candidatePagesPerJob, 10, 100),
 });
@@ -71,7 +71,7 @@ export class GithubIssuePullRunner {
     await this.initialize();
     if (this.config.timeRanges.length === 0) {
       if (!this.emptyRangeWarningLogged) {
-        logger.warn('No timeRanges configured; GitHub Issue/PR API supplementation is disabled.');
+        logger.warn('No configured time ranges overlap the GitHub Issue/PR backfill window. Skipping supplementation.');
         this.emptyRangeWarningLogged = true;
       }
       return;

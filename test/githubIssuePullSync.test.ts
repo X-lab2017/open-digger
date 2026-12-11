@@ -2,6 +2,7 @@ import assert from 'assert';
 import { appendFile, mkdtemp, readFile, rm, writeFile } from 'fs/promises';
 import { tmpdir } from 'os';
 import { join } from 'path';
+import { resolveTaskConfig } from '../src/cron/tasks/updateGithubRepoIssuePullData/runner';
 import { FileStateStore } from '../src/cron/tasks/updateGithubRepoIssuePullData/stateStore';
 import {
   IssuePullSynchronizer,
@@ -28,6 +29,7 @@ import {
 describe('GitHub configured-window Issue/PR supplementation', () => {
   const directories: string[] = [];
   const logger = { info: () => undefined, warn: () => undefined, error: () => undefined };
+  const backfill = { start: '2025-05-20T00:00:00.000Z', end: '2026-09-08T00:00:00.000Z' };
 
   const temporaryDirectory = async (): Promise<string> => {
     const directory = await mkdtemp(join(tmpdir(), 'open-digger-github-window-sync-'));
@@ -37,7 +39,7 @@ describe('GitHub configured-window Issue/PR supplementation', () => {
 
   const windowState = (): { metadata: WindowSyncMetadata; candidate: RepositoryCandidateState } => {
     const now = '2026-09-07T00:00:00.000Z';
-    const ranges = [{ start: '2025-01-01T00:00:00.000Z', end: '2025-02-01T00:00:00.000Z' }];
+    const ranges = [backfill];
     return {
       metadata: {
         scopeHash: timeRangeScopeHash(ranges),
@@ -107,14 +109,23 @@ describe('GitHub configured-window Issue/PR supplementation', () => {
     );
   });
 
-  it('discovers repositories without depending on issue_number in global events', () => {
-    const sql = buildWindowRepositoryQuery(
-      [{ start: '2025-01-01T00:00:00.000Z', end: '2025-02-01T00:00:00.000Z' }],
-      10,
-      5000,
-    );
-    assert.match(sql, /events\.created_at >= '2025-01-01 00:00:00'/);
-    assert.match(sql, /events\.created_at < '2025-02-01 00:00:00'/);
+  it('bounds the configured ranges and keeps empty or disjoint windows disabled', () => {
+    const resolve = (timeRanges: unknown) => resolveTaskConfig({ timeRanges }).timeRanges;
+    assert.deepStrictEqual(resolve([{ start: '2025-01-01', end: '2027-01-01' }]), [backfill]);
+    const subset = { start: '2026-02-01T00:00:00.000Z', end: '2026-04-01T00:00:00.000Z' };
+    assert.deepStrictEqual(resolve([subset]), [subset]);
+    assert.deepStrictEqual(resolve([]), []);
+    assert.deepStrictEqual(resolve(undefined), []);
+    assert.deepStrictEqual(resolve([
+      { start: '2025-01-01', end: backfill.start },
+      { start: backfill.end, end: '2027-01-01' },
+    ]), []);
+  });
+
+  it('discovers labeled repositories in the backfill window without requiring known issue numbers', () => {
+    const sql = buildWindowRepositoryQuery([backfill], 10, 5000);
+    assert.match(sql, /events\.created_at >= '2025-05-20 00:00:00'/);
+    assert.match(sql, /events\.created_at < '2026-09-08 00:00:00'/);
     assert.match(sql, /entity_type = 'Repo'/);
     assert.match(sql, /entity_type = 'Org'/);
     assert.match(sql, /events\.repo_id > 10/);
@@ -135,13 +146,18 @@ describe('GitHub configured-window Issue/PR supplementation', () => {
         assert.strictEqual(route, 'GET /repos/{owner}/{repo}/issues');
         assert.strictEqual(parameters.owner, 'owner');
         assert.strictEqual(parameters.repo, 'repo');
-        assert.strictEqual(parameters.since, metadata.timeRanges[0].start);
-        assert.strictEqual(parameters.sort, 'updated');
+        assert.strictEqual(parameters.since, '2025-05-19T23:59:59Z');
+        assert.strictEqual(parameters.sort, 'created');
+        assert.strictEqual(parameters.direction, 'asc');
         return {
           data: [
-            { id: 101, number: 7 },
-            { id: 102, number: 8, pull_request: { url: 'https://api.github.test/pulls/8' } },
+            { id: 100, number: 6, created_at: '2024-01-01T00:00:00Z', updated_at: '2025-05-19T23:59:59Z' },
+            { id: 101, number: 7, created_at: '2024-02-01T00:00:00Z', updated_at: '2026-11-01T00:00:00Z' },
+            { id: 102, number: 8, created_at: backfill.start, updated_at: backfill.start, pull_request: {} },
+            { id: 103, number: 9, created_at: '2026-09-07T23:59:59Z', updated_at: backfill.end },
+            { id: 104, number: 10, created_at: backfill.end, updated_at: backfill.end, pull_request: {} },
           ],
+          headers: { link: '<https://api.github.com/repositories/10/issues?after=too-new>; rel="next"' },
         };
       },
     } as unknown as ManagedCredential;
@@ -150,9 +166,11 @@ describe('GitHub configured-window Issue/PR supplementation', () => {
     assert.deepStrictEqual(store.state.repositoryItems[candidate.key], [
       { id: 101, number: 7, isPull: false },
       { id: 102, number: 8, isPull: true },
+      { id: 103, number: 9, isPull: false },
     ]);
     assert.strictEqual(store.state.repositoryCandidates[candidate.key].enumerationFinished, true);
-    assert.strictEqual(store.state.repositoryCandidates[candidate.key].discoveredItemCount, 2);
+    assert.strictEqual(store.state.repositoryCandidates[candidate.key].listNextPageUrl, undefined);
+    assert.strictEqual(store.state.repositoryCandidates[candidate.key].discoveredItemCount, 3);
     await store.close();
   });
 

@@ -12,7 +12,7 @@ import {
   StatePatch,
   defaultSchedulerState,
 } from '../cron/tasks/updateGithubRepoIssuePullData/types';
-import { normalizeTimeRanges } from '../cron/tasks/updateGithubRepoIssuePullData/windowRegistry';
+import { resolveBackfillRanges } from '../cron/tasks/updateGithubRepoIssuePullData/windowRegistry';
 
 const snapshotFileName = 'state.snapshot.json';
 const journalFileName = 'state.journal.jsonl';
@@ -208,14 +208,14 @@ export const buildSyncStatus = (
 
 const printHumanStatus = (status: ReturnType<typeof buildSyncStatus>): void => {
   const statusName: Record<string, string> = {
-    disabled: '未配置时间段（不会发起 API 请求）',
+    disabled: '没有可补充的时间段（不会发起 API 请求）',
     not_started: '尚未开始',
     running: '进行中',
     finished: '已完成',
   };
   console.log(`GitHub Issue/PR 时间段补充状态 @ ${status.generatedAt}`);
   console.log(`状态: ${statusName[status.status]}; 状态目录: ${status.stateDir}; 序号: ${status.stateSequence}`);
-  console.log('配置时间段（左闭右开）');
+  console.log('有效补充时间段（UTC，左闭右开）');
   if (status.configuredRanges.length > 0) console.table(status.configuredRanges);
   else console.log('无');
 
@@ -282,7 +282,7 @@ const main = async (): Promise<void> => {
     state,
     stateDir,
     configuredTokens.map(input => fingerprintToken(input.token)),
-    normalizeTimeRanges(taskConfig.timeRanges),
+    resolveBackfillRanges(taskConfig.timeRanges),
     Number(taskConfig.maxConcurrency ?? 4),
     Number(taskConfig.maxConcurrencyPerPrincipal ?? 2),
   );
