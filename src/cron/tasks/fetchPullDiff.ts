@@ -1,37 +1,32 @@
 import { Task } from '..';
 import getConfig from '../../config';
-import { insertRecords, query } from '../../db/clickhouse';
+import { query } from '../../db/clickhouse';
 import { getLogger, runTasks } from '../../utils';
-import { Octokit } from '@octokit/rest';
+import { githubClient, writeBatch } from '../githubClient';
 import { request } from 'https';
 
 /**
  * This task is used to fetch github pull diff info
  */
 
-let round = 0;
-const API_RATE_LIMIT_EXCEEDED = 'API RATE LIMIT EXCEEDED';
+let githubRound = 0;
+let atomgitRound = 0;
 const task: Task = {
   cron: '20 * * * *',
-  singleInstance: false,
+  singleInstance: true,
   callback: async () => {
 
     const logger = getLogger('FetchPullDiffTask');
 
     const config = await getConfig();
-    const githubToken = config.task.configs.fetchPullDiff.githubTokens[
-      round++ % config.task.configs.fetchPullDiff.githubTokens.length
-    ];
-
-    const atomgitToken = config.task.configs.fetchPullDiff.atomgitTokens[
-      round++ % config.task.configs.fetchPullDiff.atomgitTokens.length
-    ];
-
-    const ghClient = new Octokit({
-      auth: `Bearer ${githubToken}`,
-    });
-
-    const supportedPlatforms = ['GitHub', 'AtomGit'];
+    const settings = config.task.configs.fetchPullDiff;
+    const githubTokens: string[] = settings.githubTokens ?? [];
+    const atomgitTokens: string[] = settings.atomgitTokens ?? [];
+    const clients = githubTokens.map(token => githubClient(token, 'open-digger-diff'));
+    const supportedPlatforms: string[] = [];
+    if (clients.length) supportedPlatforms.push('GitHub');
+    if (atomgitTokens.length) supportedPlatforms.push('AtomGit');
+    if (!supportedPlatforms.length) throw new Error('No PR diff tokens configured');
 
     // create pull detail table
     const createTableQuery = `
@@ -53,7 +48,7 @@ const task: Task = {
       // try to get pull requests ids from label data first
       let q = `SELECT argMax(repo_name, created_at), argMax(platform, created_at) AS p, argMax(issue_number, created_at), argMax(issue_id, created_at)
         FROM events WHERE type='PullRequestEvent' AND platform IN (${supportedPlatforms.map(p => `'${p}'`).join(',')}) AND (issue_id, platform) IN (SELECT id, platform FROM pulls_with_label)
-        AND (issue_id, platform) NOT IN (SELECT id, platform FROM pull_diff) GROUP BY issue_id LIMIT ${totalCount} by p`;
+        AND (issue_id, platform) NOT IN (SELECT id, platform FROM pull_diff) GROUP BY platform, issue_id LIMIT ${totalCount} by p`;
       let pullRequests = await query(q);
       if (pullRequests.length > 0) {
         logger.info(`Get ${pullRequests.length} pull requests to update from label data`);
@@ -66,6 +61,7 @@ const task: Task = {
     const fetchAtomGitFiles = (repo: string, number: number): Promise<any> => {
       return new Promise((resolve, reject) => {
         const [owner, repoName] = repo.split('/');
+        const atomgitToken = atomgitTokens[atomgitRound++ % atomgitTokens.length];
         const path = `/api/v5/repos/${owner}/${repoName}/pulls/${number}/files.json?access_token=${atomgitToken}`;
         const options = {
           hostname: 'api.atomgit.com',
@@ -134,6 +130,7 @@ const task: Task = {
     const getDiff = async (repo: string, platform: string, number: number): Promise<any> => {
       try {
         if (platform === 'GitHub') {
+          const ghClient = clients[githubRound++ % clients.length];
           const diff: any = await ghClient.rest.pulls.get({
             owner: repo.split('/')[0],
             repo: repo.split('/')[1],
@@ -151,11 +148,9 @@ const task: Task = {
           logger.error('Platform not supported.', platform);
         }
       } catch (error: any) {
-        const msg: string = error.message;
-        if (msg.includes('API rate limit exceeded')) {
-          return API_RATE_LIMIT_EXCEEDED;
-        }
-        return null;
+        if ([404, 410, 451].includes(error.status)) return null;
+        logger.warn(`Deferred ${platform} diff ${repo}#${number}, status=${error.status ?? 'request failed'}`);
+        return undefined;
       }
     };
 
@@ -165,9 +160,10 @@ const task: Task = {
       return;
     }
 
-    const diffs = await runTasks(pullRequests.map(pull => async () => {
+    const fetchOne = async (pull: any[]) => {
       const [repo, platform, number, id] = pull;
       const diff = await getDiff(repo, platform, number);
+      if (diff === undefined) return null;
       const item: any = {
         id: +id,
         platform,
@@ -176,16 +172,17 @@ const task: Task = {
       if (!diff) {
         item.status = 'not_found';
         item.diff = '';
-      } else if (diff === API_RATE_LIMIT_EXCEEDED) {
-        return null;
       } else {
         item.status = 'normal';
         item.diff = diff;
       }
       return item;
-    }), config.task.configs.fetchPullDiff.concurrentRequestNumber);
-
-    await insertRecords(diffs, 'pull_diff');
+    };
+    for (let offset = 0; offset < pullRequests.length; offset += 50) {
+      const tasks = pullRequests.slice(offset, offset + 50).map(pull => () => fetchOne(pull));
+      const diffs = await runTasks(tasks, settings.concurrentRequestNumber ?? 2);
+      await writeBatch('pull_diff', diffs.filter(Boolean));
+    }
   }
 };
 

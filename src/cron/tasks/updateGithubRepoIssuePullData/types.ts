@@ -127,6 +127,7 @@ export interface SyncTaskConfig {
   maxRunSeconds: number;
   snapshotEvery: number;
   rateLimitReserve: number;
+  skipExistingApiEvents?: boolean;
   timeRanges: SyncTimeRange[];
   candidateBatchSize: number;
   candidatePagesPerJob: number;

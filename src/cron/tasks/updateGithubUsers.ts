@@ -1,7 +1,7 @@
 import { Task } from '..';
 import getConfig from '../../config';
-import { insertRecords, query } from '../../db/clickhouse';
-import { GitHubClient } from 'github-graphql-v4-client';
+import { query } from '../../db/clickhouse';
+import { githubClient, writeBatch } from '../githubClient';
 import { getLogger } from '../../utils';
 
 /**
@@ -9,27 +9,21 @@ import { getLogger } from '../../utils';
  */
 const task: Task = {
   cron: '40 * * * *',
-  singleInstance: false,
+  singleInstance: true,
   callback: async () => {
 
     const logger = getLogger('UpdateGitHubUserTask');
     const config = await getConfig();
 
     const updateBatchSize = config.task.configs.updateGithubUsers.updateBatchSize;
-    const tokens = config.task.configs.updateGithubUsers.tokens;
-    const graphqlClient = new GitHubClient({
-      tokens,
-      maxConcurrentReqNumber: 40,
-      logger: {
-        info: () => { },
-        error: () => { },
-        warn: () => { }
-      }
-    })
-    await graphqlClient.init();
+    const tokens: string[] = config.task.configs.updateGithubUsers.tokens;
+    if (!tokens?.length) throw new Error('No GitHub user token configured');
+    const clients = tokens.map(token => githubClient(token, 'open-digger-users'));
+    let nextClient = 0;
 
     const queryUserInfo = async (login: string) => {
-      const result: any = await graphqlClient.query(`query getUser($login: String!){ 
+      const client = clients[nextClient++ % clients.length];
+      const result: any = await client.graphql(`query getUser($login: String!){
         user(login: $login) {
           name
           bio
@@ -46,7 +40,7 @@ const task: Task = {
           }
         }
       }`, { login });
-      if (!result) return null;
+      if (!result.user) return null;
       const user = result.user;
       user.socialAccounts = user.socialAccounts.nodes;
       return user;
@@ -119,7 +113,15 @@ const task: Task = {
 
     const items: any[] = [];
     for (const [id, login] of usersList) {
-      const user: any = await queryUserInfo(login);
+      let user: any;
+      try {
+        user = await queryUserInfo(login);
+      } catch (error: any) {
+        if (error.errors?.[0]?.type !== 'NOT_FOUND') {
+          await writeBatch('gh_user_info', items);
+          throw error;
+        }
+      }
       const item: any = { id: parseInt(id), updated_at: date };
       if (!user) {
         item.status = 'not_found';
@@ -136,11 +138,9 @@ const task: Task = {
         item.created_at = user.createdAt.replace('T', ' ').replace('Z', '');
       }
       items.push(item);
-      if (items.length % 500 === 0) {
-        logger.info(`${items.length} users have been processed.`);
-      }
+      if (items.length >= 50) await writeBatch('gh_user_info', items);
     }
-    await insertRecords(items, 'gh_user_info');
+    await writeBatch('gh_user_info', items);
   }
 };
 
