@@ -34,6 +34,7 @@ export const resolveTaskConfig = (raw: any): SyncTaskConfig => ({
   maxRunSeconds: positiveNumber(raw?.maxRunSeconds, 290, 55 * 60),
   snapshotEvery: positiveInteger(raw?.snapshotEvery, 500),
   rateLimitReserve: positiveInteger(raw?.rateLimitReserve, 100),
+  skipExistingApiEvents: raw?.skipExistingApiEvents === true,
   timeRanges: resolveBackfillRanges(raw?.timeRanges),
   candidateBatchSize: positiveInteger(raw?.candidateBatchSize, 5000, 100_000),
   candidatePagesPerJob: positiveInteger(raw?.candidatePagesPerJob, 10, 100),

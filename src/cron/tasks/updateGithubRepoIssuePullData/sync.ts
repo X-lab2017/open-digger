@@ -1,5 +1,5 @@
-import { insertRecords } from '../../../db/clickhouse';
-import { formatDate } from '../../../utils';
+import { insertRecords, query } from '../../../db/clickhouse';
+import { formatDate, getLogger } from '../../../utils';
 import { FileStateStore } from './stateStore';
 import { ManagedCredential } from './tokenPool';
 import {
@@ -75,6 +75,7 @@ interface CursorPage {
 }
 
 const clone = <T>(value: T): T => JSON.parse(JSON.stringify(value));
+const logger = getLogger('IssuePullEvents');
 
 const dbDate = (value: string | null | undefined): string | undefined =>
   value ? formatDate(value) : undefined;
@@ -686,8 +687,41 @@ export class IssuePullSynchronizer {
 
   private async insertWindowEvents(events: InsertRecord[], ranges: SyncTimeRange[]): Promise<void> {
     const filtered = events.filter(event => eventFallsInTimeRanges(event, ranges));
+    if (!filtered.length) return;
     const unique = this.deduplicateWithinPage(filtered).map(event => ({ ...event, from_api: 1 }));
-    await insertRecords(unique, 'events');
+    const pending = this.config.skipExistingApiEvents ? await this.missingApiEvents(unique) : unique;
+    if (pending.length) await insertRecords(pending, 'events');
+    logger.info(`repo=${unique[0].repo_id} number=${unique[0].issue_number} type=${unique[0].type} inserted=${pending.length} existing=${unique.length - pending.length}`);
+  }
+
+  // A page belongs to one issue and event type. For plain MergeTree deployments,
+  // look up prior API rows, including closes already emitted by the core stage.
+  private async missingApiEvents(events: InsertRecord[]): Promise<InsertRecord[]> {
+    const first = events[0];
+    const idColumn = {
+      IssueCommentEvent: 'issue_comment_id',
+      PullRequestReviewCommentEvent: 'pull_review_comment_id',
+      PullRequestReviewEvent: 'pull_review_id',
+    }[first.type];
+    const times = events.map(event => event.created_at!);
+    const months = new Set(times.map(time => Number(time.slice(0, 7).replace('-', ''))));
+    const rows = await query(`
+      SELECT action, toString(created_at), ${idColumn ?? '0'} AS event_id
+      FROM events
+      WHERE platform = 'GitHub' AND from_api = 1
+        AND repo_id = {repo:UInt64} AND issue_number = {number:UInt32}
+        AND type = {type:String} AND action IN {actions:Array(String)}
+        AND toYYYYMM(created_at) IN {months:Array(UInt32)}
+        AND created_at IN {times:Array(DateTime)}
+    `, { query_params: {
+      repo: first.repo_id, number: first.issue_number, type: first.type,
+      actions: [...new Set(events.map(event => event.action))], months: [...months], times,
+    } });
+    const existing = new Set(rows.map(([action, time, id]) => `${action}:${time}:${id}`));
+    return events.filter(event => {
+      const id = idColumn ? event[idColumn] : 0;
+      return !existing.has(`${event.action}:${event.created_at}:${id}`);
+    });
   }
 
   private async checkpoint(candidate: RepositoryCandidateState): Promise<void> {

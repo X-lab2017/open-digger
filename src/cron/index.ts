@@ -54,6 +54,8 @@ export interface Task {
 
   const taskFiles = readdirSync(taskDir);
   taskFiles.forEach(async taskFile => {
+    const taskName = taskFile.endsWith('.js') ? taskFile.slice(0, -3) : taskFile;
+    if (!enableTasks.has(taskName)) return;
     let path = join(taskDir, taskFile);
     if (statSync(path).isDirectory()) {
       path = join(path, 'index.js');
@@ -67,27 +69,24 @@ export interface Task {
       logger.error(`Task in ${taskFile} is invalid.`);
       return;
     }
-    const taskName = taskFile.endsWith('.js') ? taskFile.slice(0, -3) : taskFile;
-    const runningTasksSet = new Set<string>();
-    if (enableTasks.has(taskName)) {
-      logger.info(`Enable task: ${taskName}`);
-      cron.schedule(task.cron, t => new Promise<void>(async resolve => {
-        try {
-          if (task.singleInstance && runningTasksSet.has(taskName)) {
-            logger.info(`Task ${taskName} is running, skip.`);
-            return;
-          }
-          logger.info(`Start to run task: ${taskName}`);
-          runningTasksSet.add(taskName);
-          await task.callback(t);
-          runningTasksSet.delete(taskName);
-        } catch (e) {
-          logger.error(`Error on running ${taskName}, e=${e}`);
-          runningTasksSet.delete(taskName);
-        }
+    const schedule = config.task.configs[taskName]?.cron ?? task.cron;
+    logger.info(`Enable task: ${taskName} (${schedule})`);
+    let running = false;
+    cron.schedule(schedule, async t => {
+      if (task.singleInstance && running) {
+        logger.info(`Task ${taskName} is running, skip.`);
+        return;
+      }
+      running = true;
+      try {
+        logger.info(`Start to run task: ${taskName}`);
+        await task.callback(t);
         logger.info(`Task ${taskName} finished.`);
-        resolve();
-      }), { runOnInit: immediateTasks.has(taskName) });
-    }
+      } catch (e) {
+        logger.error(`Error on running ${taskName}, e=${e}`);
+      } finally {
+        running = false;
+      }
+    }, { runOnInit: immediateTasks.has(taskName) });
   });
 })();

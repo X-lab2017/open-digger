@@ -5,7 +5,12 @@ import { Readable } from 'stream';
 let _client: ClickHouseClient;
 
 async function getClient() {
-  if (!_client) _client = createClient((await getConfig()).db.clickhouse);
+  // Concurrent tasks may all await the initial config load. Only one client
+  // should own the keep-alive timers for a shared HTTP agent.
+  if (!_client) {
+    const config = await getConfig();
+    _client ??= createClient(config.db.clickhouse);
+  }
   return _client;
 }
 
@@ -58,11 +63,10 @@ export async function insertRecords(records: any[], table: string) {
   });
   for (const e of records) if (e) stream.push(e);
   stream.push(null);
-  const client = createClient((await getConfig()).db.clickhouse);
+  const client = await getClient();
   await client.insert({
     table,
     values: stream,
     format: 'JSONEachRow',
   });
-  await client.close();
 }

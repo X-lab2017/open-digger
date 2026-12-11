@@ -1,9 +1,8 @@
 import { Task } from '..';
 import getConfig from '../../config';
-import { insertRecords, query } from '../../db/clickhouse';
-import { GitHubClient } from 'github-graphql-v4-client';
+import { query } from '../../db/clickhouse';
+import { githubClient, writeBatch } from '../githubClient';
 import { getLogger } from '../../utils';
-import { Octokit } from '@octokit/rest';
 
 /**
  * This task is used to update github repos basic info
@@ -18,21 +17,15 @@ const task: Task = {
     const config = await getConfig();
     const updateBatchSize = config.task.configs.updateGithubRepos.updateBatchSize;
     const tokens: string[] = config.task.configs.updateGithubRepos.tokens;
-    const oct = new Octokit({ auth: tokens[0] });
-    const graphqlClient = new GitHubClient({
-      tokens: tokens.slice(1),
-      maxConcurrentReqNumber: 40,
-      logger: {
-        info: () => { },
-        error: () => { },
-        warn: () => { }
-      }
-    })
-    await graphqlClient.init();
+    if (!tokens?.length) throw new Error('No GitHub repository token configured');
+    const oct = githubClient(tokens[0], 'open-digger-repos');
+    const clients = tokens.length === 1 ? [oct] : tokens.slice(1).map(token => githubClient(token, 'open-digger-repos'));
+    let nextClient = 0;
 
     const queryRepoInfo = async (owner: string, name: string): Promise<{ status: 'normal' | 'not_found' | 'error', repo?: any }> => {
       try {
-        const result: any = await graphqlClient.query(`query getRepo($owner: String!, $name: String!){ 
+        const client = clients[nextClient++ % clients.length];
+        const result: any = await client.graphql(`query getRepo($owner: String!, $name: String!){
             repository(owner: $owner, name: $name) {
               createdAt
               description
@@ -75,8 +68,8 @@ const task: Task = {
               repo.readmeText = Buffer.from(readme.data.content, 'base64').toString('utf-8');
             }
           }
-        } catch (readmeErr) {
-          logger.warn(`Can not find README for ${owner}/${name}, e=${readmeErr}`);
+        } catch (readmeErr: any) {
+          if (readmeErr?.status !== 404) throw readmeErr;
         }
         return { status: 'normal', repo };
       } catch (e: any) {
@@ -139,12 +132,11 @@ const task: Task = {
         logger.warn(`Skipping ${owner}/${name} due to transient error`);
         continue;
       }
-      const item: any = { id: parseInt(id), updated_at: date };
+      const item: any = { id: parseInt(id), platform: 'GitHub', updated_at: date };
       if (result.status === 'not_found') {
         item.status = 'not_found';
       } else {
         const repo = result.repo;
-        item.platform = 'GitHub';
         item.status = 'normal';
         item.description = repo.description ?? '';
         item.topics = repo.repositoryTopics.map(i => i.topic.name);
@@ -159,11 +151,9 @@ const task: Task = {
         item.created_at = repo.createdAt.replace('T', ' ').replace('Z', '');
       }
       items.push(item);
-      if (items.length % 500 === 0) {
-        logger.info(`${items.length} repos have been processed.`);
-      }
+      if (items.length >= 25) await writeBatch('repo_info', items);
     }
-    await insertRecords(items, 'repo_info');
+    await writeBatch('repo_info', items);
   }
 };
 

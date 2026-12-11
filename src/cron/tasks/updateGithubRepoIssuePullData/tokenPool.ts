@@ -2,6 +2,7 @@ import { createHash } from 'crypto';
 import { readFileSync } from 'fs';
 import { resolve } from 'path';
 import { Octokit } from '@octokit/rest';
+import { githubClient } from '../../githubClient';
 import { FileStateStore } from './stateStore';
 import { CredentialRuntimeState, TokenInput } from './types';
 
@@ -79,10 +80,7 @@ export class ManagedCredential {
     private readonly globalCooldownUntil: () => string | undefined = () => undefined,
   ) {
     this.fingerprint = fingerprintToken(input.token);
-    this.octokit = new Octokit({
-      auth: input.token,
-      userAgent: 'open-digger-github-issue-pull-sync',
-    });
+    this.octokit = githubClient(input.token, 'open-digger-github-issue-pull-sync', true);
     this.runtime = persistedState ? { ...persistedState } : { fingerprint: this.fingerprint };
   }
 
