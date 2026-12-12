@@ -11,6 +11,15 @@ import { request } from 'https';
 
 let githubRound = 0;
 let atomgitRound = 0;
+let pullDiffTableReady = false;
+
+const pullDiffStatus = "Enum8('normal' = 1, 'not_found' = 2, 'too_large' = 3)";
+
+interface PullDiffResult {
+  status: 'normal' | 'not_found' | 'too_large';
+  diff: string;
+}
+
 const task: Task = {
   cron: '20 * * * *',
   singleInstance: true,
@@ -28,20 +37,27 @@ const task: Task = {
     if (atomgitTokens.length) supportedPlatforms.push('AtomGit');
     if (!supportedPlatforms.length) throw new Error('No PR diff tokens configured');
 
-    // create pull detail table
-    const createTableQuery = `
-    CREATE TABLE IF NOT EXISTS pull_diff
-    (
-      \`id\` UInt64,
-      \`platform\` LowCardinality(String),
-      \`status\` Enum('normal' = 1, 'not_found' = 2),
-      \`updated_at\` DateTime,
-      \`diff\` String
-    )
-    ENGINE = ReplacingMergeTree
-    ORDER BY (id, platform)
-    SETTINGS index_granularity = 8192`;
-    await query(createTableQuery);
+    if (!pullDiffTableReady) {
+      await query(`
+        CREATE TABLE IF NOT EXISTS pull_diff
+        (
+          \`id\` UInt64,
+          \`platform\` LowCardinality(String),
+          \`status\` ${pullDiffStatus},
+          \`updated_at\` DateTime,
+          \`diff\` String
+        )
+        ENGINE = ReplacingMergeTree
+        ORDER BY (id, platform)
+        SETTINGS index_granularity = 8192`);
+      const [[statusType]] = await query<string[]>(`
+        SELECT type FROM system.columns
+        WHERE database = currentDatabase() AND table = 'pull_diff' AND name = 'status'`);
+      if (!statusType.includes("'too_large'")) {
+        await query(`ALTER TABLE pull_diff MODIFY COLUMN status ${pullDiffStatus}`);
+      }
+      pullDiffTableReady = true;
+    }
 
     // get pull requests ids
     const getPullRequests = async (totalCount: number): Promise<any[]> => {
@@ -127,11 +143,12 @@ const task: Task = {
       return parts.join('\n');
     };
 
-    const getDiff = async (repo: string, platform: string, number: number): Promise<any> => {
+    const getDiff = async (repo: string, platform: string, number: number): Promise<PullDiffResult | undefined> => {
       try {
+        let diff: string;
         if (platform === 'GitHub') {
           const ghClient = clients[githubRound++ % clients.length];
-          const diff: any = await ghClient.rest.pulls.get({
+          const { data } = await ghClient.rest.pulls.get({
             owner: repo.split('/')[0],
             repo: repo.split('/')[1],
             pull_number: number,
@@ -139,18 +156,26 @@ const task: Task = {
               format: 'diff',
             },
           });
-          return diff.data.slice(0, config.task.configs.fetchPullDiff.maxDiffSize);
+          if (typeof data !== 'string') throw new Error('Expected a GitHub diff');
+          diff = data;
         } else if (platform === 'AtomGit') {
-          const data = await fetchAtomGitFiles(repo, number);
-          const diffText = buildAtomGitDiffText(data);
-          return diffText.slice(0, config.task.configs.fetchPullDiff.maxDiffSize);
+          diff = buildAtomGitDiffText(await fetchAtomGitFiles(repo, number));
         } else {
           logger.error('Platform not supported.', platform);
+          return;
         }
+        diff = diff.slice(0, settings.maxDiffSize);
+        return { status: diff ? 'normal' : 'not_found', diff };
       } catch (error: any) {
-        if ([404, 410, 451].includes(error.status)) return null;
-        logger.warn(`Deferred ${platform} diff ${repo}#${number}, status=${error.status ?? 'request failed'}`);
-        return undefined;
+        const status = error?.status;
+        if ([404, 410, 451].includes(status)) return { status: 'not_found', diff: '' };
+        const errors = error?.response?.data?.errors;
+        if (platform === 'GitHub' && status === 406 && Array.isArray(errors) && errors.some(entry =>
+          entry?.resource === 'PullRequest' && entry.field === 'diff' && entry.code === 'too_large')) {
+          logger.info(`GitHub diff ${repo}#${number} exceeds the API size limit`);
+          return { status: 'too_large', diff: '' };
+        }
+        logger.warn(`Deferred ${platform} diff ${repo}#${number}, status=${status ?? 'request failed'}`);
       }
     };
 
@@ -162,21 +187,14 @@ const task: Task = {
 
     const fetchOne = async (pull: any[]) => {
       const [repo, platform, number, id] = pull;
-      const diff = await getDiff(repo, platform, number);
-      if (diff === undefined) return null;
-      const item: any = {
+      const result = await getDiff(repo, platform, number);
+      if (!result) return null;
+      return {
         id: +id,
         platform,
-        updated_at: new Date().toISOString().replace('T', ' ').replace('Z', '').split('.')[0]
+        updated_at: new Date().toISOString().replace('T', ' ').replace('Z', '').split('.')[0],
+        ...result,
       };
-      if (!diff) {
-        item.status = 'not_found';
-        item.diff = '';
-      } else {
-        item.status = 'normal';
-        item.diff = diff;
-      }
-      return item;
     };
     for (let offset = 0; offset < pullRequests.length; offset += 50) {
       const tasks = pullRequests.slice(offset, offset + 50).map(pull => () => fetchOne(pull));

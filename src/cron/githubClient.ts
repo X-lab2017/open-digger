@@ -107,6 +107,8 @@ export async function writeBatch(table: string, items: any[]): Promise<void> {
   if (!items.length) return;
   await insertRecords(items, table);
   const normal = items.filter(item => item.status === 'normal').length;
-  logger.info(`Inserted ${items.length} rows into ${table}, normal=${normal}, not_found=${items.length - normal}`);
+  const tooLarge = items.filter(item => item.status === 'too_large').length;
+  const tooLargeSummary = tooLarge ? `, too_large=${tooLarge}` : '';
+  logger.info(`Inserted ${items.length} rows into ${table}, normal=${normal}, not_found=${items.length - normal - tooLarge}${tooLargeSummary}`);
   items.length = 0;
 }
