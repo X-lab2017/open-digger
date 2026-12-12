@@ -1,9 +1,44 @@
-import { inspect } from 'util';
+import { get } from 'https';
+import { HttpsProxyAgent } from 'https-proxy-agent';
 import { Task } from '..';
 import getConfig from '../../config';
 import { insertRecords, query } from '../../db/clickhouse';
-import { createClient as createGoogleClient } from '@google/maps';
 import { getLogger } from '../../utils';
+
+interface GeocodingResponse {
+  status: string;
+  results: Array<{
+    address_components: Array<{ types: string[]; long_name: string }>;
+    geometry: { location: { lat: number; lng: number } };
+  }>;
+}
+
+// The legacy Maps SDK patches https.request globally and breaks ClickHouse.
+// Use a per-request agent so local proxy settings only affect Google traffic.
+function geocode(url: URL, agent?: HttpsProxyAgent<string>): Promise<GeocodingResponse> {
+  return new Promise((resolve, reject) => {
+    const options = { agent, signal: AbortSignal.timeout(30_000) };
+    const req = get(url, options, res => {
+      res.on('error', reject);
+      if (res.statusCode !== 200) {
+        res.resume();
+        resolve({ status: `HTTP_${res.statusCode}`, results: [] });
+        return;
+      }
+      let body = '';
+      res.setEncoding('utf8');
+      res.on('data', chunk => { body += chunk; });
+      res.on('end', () => {
+        try {
+          resolve(JSON.parse(body));
+        } catch (err) {
+          reject(err);
+        }
+      });
+    });
+    req.on('error', reject);
+  });
+}
 
 /**
  * This task is used to update user location to standard address
@@ -13,8 +48,11 @@ const task: Task = {
   singleInstance: true,
   callback: async () => {
     const config = await getConfig();
-    const googleClient = createGoogleClient({ key: config.google.map.key, timeout: 30000 });
     const logger = getLogger('updateLocation');
+    const key = config.google.map.key;
+    if (!key) throw new Error('Google Maps API key is missing');
+    const proxy = process.env.https_proxy || process.env.http_proxy;
+    const agent = proxy ? new HttpsProxyAgent(proxy) : undefined;
 
     // create info table
     const createTableQuery = `
@@ -34,62 +72,50 @@ const task: Task = {
     SETTINGS index_granularity = 8192`;
     await query(createTableQuery);
 
-    const getParsedLocation = (address: string): Promise<any> => {
-      return new Promise(resolve => {
-        googleClient.geocode({ address }, (err, resp) => {
-          const ret: any = {};
-          if (err) {
-            if (err?.json?.status == 'INVALID_REQUEST') {
-              ret.status = 'invalid';
-            } else {
-              console.log(`Error on parsing ${address}, err: ${inspect(err, false, 2)}`);
-              resolve(undefined);
-              return;
-            }
-          } else if (resp?.json?.status !== 'OK') {
-            if (resp?.json?.status == 'ZERO_RESULTS') {
-              ret.status = 'invalid';
-            } else {
-              console.log(`Status error on parsing ${address}, status: ${resp?.json?.status}`);
-              resolve(undefined);
-              return;
-            }
-          } else {
-            ret.status = 'normal';
-            const data = resp.json.results[0];
-            ['country', 'administrative_area_level_1', 'administrative_area_level_2', 'locality'].forEach(k => {
-              const value = data.address_components.find(i => i.types[0] === k);
-              if (value) {
-                ret[k] = value.long_name;
-              }
-            });
-            if (data?.geometry?.location) {
-              ret.latitude = data.geometry.location.lat;
-              ret.longitude = data.geometry.location.lng;
-            }
-          }
-          resolve(ret);
-        });
-      });
-    };
-
     const locationQuery = `SELECT DISTINCT(location) FROM gh_user_info
       WHERE location != '' AND location NOT IN (SELECT location FROM location_info) LIMIT 10`;
     const results = await query<string[]>(locationQuery);
 
-    const items: any[] = [];
-    for (const loc of results) {
-      const location = loc[0];
-      const parsedLocation = await getParsedLocation(location);
-      if (parsedLocation) {
-        items.push({ location, ...parsedLocation });
+    // Request URLs contain both an API key and a user-supplied address.
+    const items: Array<Record<string, string | number>> = [];
+    for (const [location] of results) {
+      const url = new URL('https://maps.googleapis.com/maps/api/geocode/json');
+      url.search = new URLSearchParams({ address: location, key }).toString();
+      try {
+        const { status, results: matches } = await geocode(url, agent);
+        if (status === 'ZERO_RESULTS' || status === 'INVALID_REQUEST') {
+          items.push({ location, status: 'invalid' });
+          continue;
+        }
+        if (status !== 'OK') {
+          logger.warn(`Geocoding deferred, status=${status}`);
+          if (['HTTP_401', 'HTTP_403', 'HTTP_429', 'REQUEST_DENIED', 'OVER_DAILY_LIMIT', 'OVER_QUERY_LIMIT'].includes(status)) break;
+          continue;
+        }
+        const match = matches?.[0];
+        const point = match?.geometry?.location;
+        if (!Number.isFinite(point?.lat) || !Number.isFinite(point?.lng)) {
+          logger.warn('Geocoding deferred, missing coordinates');
+          continue;
+        }
+        const item: Record<string, string | number> = {
+          location, status: 'normal', latitude: point.lat, longitude: point.lng,
+        };
+        for (const field of ['country', 'administrative_area_level_1', 'administrative_area_level_2', 'locality']) {
+          const component = match.address_components.find(c => c.types.includes(field));
+          if (component) item[field] = component.long_name;
+        }
+        items.push(item);
+      } catch {
+        logger.warn('Geocoding deferred, request failed or response was unreadable');
       }
     }
 
     if (items.length > 0) {
-      logger.info(`Inserting ${items.length} location info`);
       await insertRecords(items, 'location_info');
     }
+    const normal = items.filter(item => item.status === 'normal').length;
+    logger.info(`Locations selected=${results.length}, inserted=${items.length}, normal=${normal}, invalid=${items.length - normal}, deferred=${results.length - items.length}`);
   }
 };
 
