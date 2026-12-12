@@ -1,9 +1,12 @@
-import { request as httpsRequest } from 'https';
-import { URL } from 'url';
 import { Task } from '..';
 import getConfig from '../../config';
 import { insertRecords, query } from '../../db/clickhouse';
-import { getLogger, waitFor } from '../../utils';
+import { getLogger } from '../../utils';
+import {
+  clickhouseDateTime, createDecisionClient, DeadlineReachedError, DecisionConfig, getDecisionQuota,
+  positiveInteger, positiveNumber, probability, requireAnswer, resolveDecisionConfig,
+  runDecisionWorkers, scoreLevel, validateDecisionConfig,
+} from '../decisionModel';
 
 const RESULT_TABLE = 'issue_info';
 const LEGACY_RESULT_TABLE = 'issue_info_legacy';
@@ -13,17 +16,9 @@ const NEXT_RUN_SAFETY_MS = 5 * 60 * 1000;
 
 type SourceScope = 'label' | 'export_repo';
 
-interface IssueAnalysisConfig {
-  apiKey: string;
-  endpoint: string;
-  model: string;
-  concurrency: number;
-  requestsPerSecond: number;
+interface IssueAnalysisConfig extends DecisionConfig {
   candidateBatchSize: number;
   maxRunSeconds: number;
-  requestTimeoutMs: number;
-  requestAttempts: number;
-  retryBaseDelayMs: number;
   insertBatchSize: number;
   maxIssueFailures: number;
   maxBodyChars: number;
@@ -46,24 +41,6 @@ interface InputIssue {
   repoReadme: string;
   repoTopics: string[];
   sourceScope: SourceScope;
-}
-
-interface DecisionAnswer {
-  type?: string;
-  choice?: string;
-  noul?: number;
-  score?: number;
-  probabilities?: Record<string, number>;
-  confidence?: number;
-  legend?: Record<string, string>;
-}
-
-interface DecisionResponse {
-  model?: string;
-  request_id?: string;
-  answers?: Record<string, DecisionAnswer>;
-  usage?: { input_tokens?: number };
-  latency_ms?: number;
 }
 
 interface OutputIssue {
@@ -123,51 +100,12 @@ interface AnalysisFailure {
   error: string;
 }
 
-class DeadlineReachedError extends Error { }
-
-class HttpError extends Error {
-  constructor(readonly statusCode: number, message: string) {
-    super(message);
-  }
-}
-
-class FatalTaskError extends Error { }
-
-const positiveNumber = (value: any, fallback: number, maximum?: number): number => {
-  const parsed = Number(value);
-  if (!Number.isFinite(parsed) || parsed <= 0) return fallback;
-  return maximum === undefined ? parsed : Math.min(parsed, maximum);
-};
-
-const positiveInteger = (value: any, fallback: number, maximum?: number): number =>
-  Math.floor(positiveNumber(value, fallback, maximum));
-
-const probability = (value: any): number => {
-  const parsed = Number(value);
-  if (!Number.isFinite(parsed)) return 0;
-  return Math.max(0, Math.min(1, parsed));
-};
-
-const clickhouseDateTime = (): string =>
-  new Date().toISOString().slice(0, 19).replace('T', ' ');
-
 const resolveTaskConfig = (appConfig: any): IssueAnalysisConfig => {
   const raw = appConfig.task?.configs?.[TASK_CONFIG_KEY] ?? {};
-  const workspaceId = raw.workspaceId ?? '';
-  const endpoint = raw.endpoint ??
-    (workspaceId ? `https://${workspaceId}.cn-beijing.maas.aliyuncs.com/compatible-mode/v1/systemone` : '');
-
   return {
-    apiKey: raw.apiKey ?? '',
-    endpoint,
-    model: raw.model ?? 'decision-model-preview',
-    concurrency: positiveInteger(raw.concurrency, 20, 100),
-    requestsPerSecond: positiveNumber(raw.requestsPerSecond, 15, 20),
+    ...resolveDecisionConfig(raw),
     candidateBatchSize: positiveInteger(raw.candidateBatchSize, 50_000, 100_000),
     maxRunSeconds: positiveNumber(raw.maxRunSeconds, 55 * 60, 55 * 60),
-    requestTimeoutMs: positiveInteger(raw.requestTimeoutMs, 60_000, 120_000),
-    requestAttempts: positiveInteger(raw.requestAttempts, 3, 10),
-    retryBaseDelayMs: positiveInteger(raw.retryBaseDelayMs, 1_000, 30_000),
     insertBatchSize: positiveInteger(raw.insertBatchSize, 200, 2_000),
     maxIssueFailures: positiveInteger(raw.maxIssueFailures, 5, 100),
     maxBodyChars: positiveInteger(raw.maxBodyChars, 10_000, 30_000),
@@ -176,18 +114,6 @@ const resolveTaskConfig = (appConfig: any): IssueAnalysisConfig => {
     maxTopics: positiveInteger(raw.maxTopics, 30, 100),
     hostileThreshold: probability(raw.hostileThreshold ?? 0.5),
   };
-};
-
-const validateTaskConfig = (config: IssueAnalysisConfig): void => {
-  if (!config.apiKey) throw new Error('No API key configured. Set task.configs.issueAnalysis.apiKey in localConfig.');
-  if (!config.endpoint) {
-    throw new Error('No decision endpoint configured. Set task.configs.issueAnalysis.workspaceId or endpoint in localConfig.');
-  }
-  const endpoint = new URL(config.endpoint);
-  if (endpoint.protocol !== 'https:') throw new Error('The decision model endpoint must use HTTPS.');
-  if (!endpoint.pathname.endsWith('/systemone')) {
-    throw new Error('The decision model endpoint must end with /systemone.');
-  }
 };
 
 const tableExists = async (table: string): Promise<boolean> => {
@@ -454,111 +380,11 @@ const getCandidates = async (
   };
 };
 
-const createRateLimiter = (requestsPerSecond: number) => {
-  const intervalMs = 1000 / requestsPerSecond;
-  let nextRequestAt = 0;
-  return async (deadline: number): Promise<void> => {
-    const scheduledAt = Math.max(Date.now(), nextRequestAt);
-    nextRequestAt = scheduledAt + intervalMs;
-    if (scheduledAt >= deadline) throw new DeadlineReachedError('Task deadline reached.');
-    if (scheduledAt > Date.now()) await waitFor(scheduledAt - Date.now());
-    if (Date.now() >= deadline) throw new DeadlineReachedError('Task deadline reached.');
-  };
-};
-
-const postDecisionRequest = async (
-  config: IssueAnalysisConfig,
-  payload: object,
-  deadline: number,
-): Promise<DecisionResponse> => {
-  const remainingMs = deadline - Date.now();
-  if (remainingMs <= 0) throw new DeadlineReachedError('Task deadline reached.');
-  const body = JSON.stringify(payload);
-  const endpoint = new URL(config.endpoint);
-
-  return new Promise<DecisionResponse>((resolve, reject) => {
-    let settled = false;
-    let deadlineTimer: NodeJS.Timeout;
-    const finish = (fn: () => void) => {
-      if (settled) return;
-      settled = true;
-      clearTimeout(deadlineTimer);
-      fn();
-    };
-
-    const req = httpsRequest({
-      protocol: endpoint.protocol,
-      hostname: endpoint.hostname,
-      port: endpoint.port || undefined,
-      path: `${endpoint.pathname}${endpoint.search}`,
-      method: 'POST',
-      headers: {
-        Authorization: `Bearer ${config.apiKey}`,
-        'Content-Type': 'application/json',
-        'Content-Length': Buffer.byteLength(body),
-      },
-      timeout: config.requestTimeoutMs < remainingMs ? config.requestTimeoutMs : undefined,
-    }, response => {
-      const chunks: Buffer[] = [];
-      response.on('data', chunk => chunks.push(Buffer.isBuffer(chunk) ? chunk : Buffer.from(chunk)));
-      response.on('end', () => {
-        const responseBody = Buffer.concat(chunks).toString('utf8');
-        if (!response.statusCode || response.statusCode < 200 || response.statusCode >= 300) {
-          const compactBody = responseBody.replace(/\s+/g, ' ').slice(0, 1_000);
-          finish(() => reject(new HttpError(response.statusCode ?? 0, `Decision API returned HTTP ${response.statusCode ?? 0}: ${compactBody}`)));
-          return;
-        }
-        try {
-          finish(() => resolve(JSON.parse(responseBody)));
-        } catch (error: any) {
-          finish(() => reject(new Error(`Invalid JSON returned by decision API: ${error.message}`)));
-        }
-      });
-    });
-
-    deadlineTimer = setTimeout(() => {
-      req.destroy(new DeadlineReachedError('Task deadline reached during decision request.'));
-    }, remainingMs);
-
-    req.on('timeout', () => req.destroy(new Error(`Decision request timed out after ${config.requestTimeoutMs}ms.`)));
-    req.on('error', error => finish(() => reject(error)));
-    req.end(body);
-  });
-};
-
-const selectQuality = (answer: DecisionAnswer): string => {
-  const qualities = ['Very Low', 'Low', 'Medium', 'High', 'Very High'];
-  const entries = Object.entries(answer.probabilities ?? {})
-    .map(([key, value]) => [Number(key), Number(value)] as const)
-    .filter(([key, value]) => Number.isInteger(key) && key >= 0 && key < qualities.length && Number.isFinite(value));
-  const index = entries.length > 0
-    ? entries.sort((a, b) => b[1] - a[1])[0][0]
-    : Math.max(0, Math.min(qualities.length - 1, Math.round(Number(answer.score))));
-  return qualities[index];
-};
-
-const requireAnswer = (response: DecisionResponse, key: string, type: string): DecisionAnswer => {
-  const answer = response.answers?.[key];
-  if (!answer || answer.type !== type) throw new Error(`Decision response is missing a valid ${key} answer.`);
-  if (type === 'choice' && typeof answer.choice !== 'string') {
-    throw new Error(`Decision response contains an invalid ${key} choice.`);
-  }
-  if (type === 'noul' && !Number.isFinite(Number(answer.noul))) {
-    throw new Error(`Decision response contains an invalid ${key} probability.`);
-  }
-  if (type === 'score') {
-    const hasScore = Number.isFinite(Number(answer.score));
-    const hasProbabilities = Object.values(answer.probabilities ?? {}).some(value => Number.isFinite(Number(value)));
-    if (!hasScore && !hasProbabilities) throw new Error(`Decision response contains an invalid ${key} score.`);
-  }
-  return answer;
-};
-
 const analyzeIssue = async (
   issue: InputIssue,
   config: IssueAnalysisConfig,
   deadline: number,
-  waitForRateSlot: (deadline: number) => Promise<void>,
+  decide: ReturnType<typeof createDecisionClient>,
 ): Promise<OutputIssue> => {
   const hasRepositoryContext = issue.repoDescription.trim() !== '' ||
     issue.repoReadme.trim() !== '' ||
@@ -725,156 +551,139 @@ const analyzeIssue = async (
     delete (payload.questions as Record<string, any>).repository_relevance;
   }
 
-  let lastError: Error | undefined;
-  for (let attempt = 1; attempt <= config.requestAttempts; attempt++) {
-    try {
-      await waitForRateSlot(deadline);
-      const response = await postDecisionRequest(config, payload, deadline);
-      const quality = requireAnswer(response, 'information_quality', 'score');
-      const automatic = requireAnswer(response, 'automatically_generated', 'choice');
-      const abusive = requireAnswer(response, 'hostile_or_abusive', 'noul');
-      const issueIntent = requireAnswer(response, 'issue_intent', 'choice');
-      const severity = requireAnswer(response, 'severity', 'choice');
-      const triageReadiness = requireAnswer(response, 'triage_readiness', 'choice');
-      const reproducibility = requireAnswer(response, 'reproducibility', 'choice');
-      const repositoryRelevance = hasRepositoryContext
-        ? requireAnswer(response, 'repository_relevance', 'choice')
-        : undefined;
-      const primaryArea = requireAnswer(response, 'primary_area', 'choice');
-      const securityOrPrivacy = requireAnswer(response, 'security_or_privacy_related', 'noul');
-      const performanceOrScalability = requireAnswer(response, 'performance_or_scalability_related', 'noul');
-      const reliabilityOrDataIntegrity = requireAnswer(response, 'reliability_or_data_integrity_related', 'noul');
-      const compatibilityOrPortability = requireAnswer(response, 'compatibility_or_portability_related', 'noul');
-      const usabilityOrAccessibility = requireAnswer(response, 'usability_or_accessibility_related', 'noul');
+  return decide(payload, deadline, response => {
+    const quality = requireAnswer(response, 'information_quality', 'score');
+    const automatic = requireAnswer(response, 'automatically_generated', 'choice');
+    const abusive = requireAnswer(response, 'hostile_or_abusive', 'noul');
+    const issueIntent = requireAnswer(response, 'issue_intent', 'choice');
+    const severity = requireAnswer(response, 'severity', 'choice');
+    const triageReadiness = requireAnswer(response, 'triage_readiness', 'choice');
+    const reproducibility = requireAnswer(response, 'reproducibility', 'choice');
+    const repositoryRelevance = hasRepositoryContext
+      ? requireAnswer(response, 'repository_relevance', 'choice')
+      : undefined;
+    const primaryArea = requireAnswer(response, 'primary_area', 'choice');
+    const securityOrPrivacy = requireAnswer(response, 'security_or_privacy_related', 'noul');
+    const performanceOrScalability = requireAnswer(response, 'performance_or_scalability_related', 'noul');
+    const reliabilityOrDataIntegrity = requireAnswer(response, 'reliability_or_data_integrity_related', 'noul');
+    const compatibilityOrPortability = requireAnswer(response, 'compatibility_or_portability_related', 'noul');
+    const usabilityOrAccessibility = requireAnswer(response, 'usability_or_accessibility_related', 'noul');
 
-      const automaticValues: Record<string, string> = { yes: 'Yes', uncertain: 'Uncertain', no: 'No' };
-      const issueIntentValues: Record<string, string> = {
-        defect_report: 'Defect Report',
-        change_request: 'Change Request',
-        question_support: 'Question / Support',
-        work_item_task: 'Work Item / Task',
-        discussion_feedback: 'Discussion / Feedback',
-        other: 'Other',
-      };
-      const severityValues: Record<string, string> = {
-        critical: 'Critical',
-        high: 'High',
-        medium: 'Medium',
-        low: 'Low',
-        unknown_not_applicable: 'Unknown / Not Applicable',
-      };
-      const triageReadinessValues: Record<string, string> = {
-        ready_for_action: 'Ready for Action',
-        needs_more_information: 'Needs More Information',
-        needs_reproduction: 'Needs Reproduction',
-        needs_clarification: 'Needs Clarification',
-        non_actionable: 'Non-actionable',
-      };
-      const reproducibilityValues: Record<string, string> = {
-        complete: 'Complete',
-        partial: 'Partial',
-        absent: 'Absent',
-        not_applicable: 'Not Applicable',
-      };
-      const repositoryRelevanceValues: Record<string, string> = {
-        relevant: 'Relevant',
-        uncertain: 'Uncertain',
-        not_relevant: 'Not Relevant',
-      };
-      const primaryAreaValues: Record<string, string> = {
-        frontend_ui: 'Frontend / UI',
-        backend_core: 'Backend / Core',
-        api_sdk: 'API / SDK',
-        cli_desktop_ide: 'CLI / Desktop / IDE',
-        data_storage: 'Data / Storage',
-        test_ci_build_release: 'Test / CI / Build / Release',
-        infrastructure_deployment: 'Infrastructure / Deployment',
-        documentation_content: 'Documentation / Content',
-        dependencies: 'Dependencies',
-        cross_cutting_unknown: 'Cross-cutting / Unknown',
-      };
-      const automaticValue = automaticValues[String(automatic.choice)];
-      const issueIntentValue = issueIntentValues[String(issueIntent.choice)];
-      const severityValue = severityValues[String(severity.choice)];
-      const triageReadinessValue = triageReadinessValues[String(triageReadiness.choice)];
-      const reproducibilityValue = reproducibilityValues[String(reproducibility.choice)];
-      const repositoryRelevanceValue = hasRepositoryContext
-        ? repositoryRelevanceValues[String(repositoryRelevance?.choice)]
-        : 'Insufficient Repository Context';
-      const primaryAreaValue = primaryAreaValues[String(primaryArea.choice)];
-      if (!automaticValue) throw new Error(`Unknown automatically_generated choice: ${automatic.choice}`);
-      if (!issueIntentValue) throw new Error(`Unknown issue_intent choice: ${issueIntent.choice}`);
-      if (!severityValue) throw new Error(`Unknown severity choice: ${severity.choice}`);
-      if (!triageReadinessValue) throw new Error(`Unknown triage_readiness choice: ${triageReadiness.choice}`);
-      if (!reproducibilityValue) throw new Error(`Unknown reproducibility choice: ${reproducibility.choice}`);
-      if (!repositoryRelevanceValue) throw new Error(`Unknown repository_relevance choice: ${repositoryRelevance?.choice}`);
-      if (!primaryAreaValue) throw new Error(`Unknown primary_area choice: ${primaryArea.choice}`);
+    const automaticValues: Record<string, string> = { yes: 'Yes', uncertain: 'Uncertain', no: 'No' };
+    const issueIntentValues: Record<string, string> = {
+      defect_report: 'Defect Report',
+      change_request: 'Change Request',
+      question_support: 'Question / Support',
+      work_item_task: 'Work Item / Task',
+      discussion_feedback: 'Discussion / Feedback',
+      other: 'Other',
+    };
+    const severityValues: Record<string, string> = {
+      critical: 'Critical',
+      high: 'High',
+      medium: 'Medium',
+      low: 'Low',
+      unknown_not_applicable: 'Unknown / Not Applicable',
+    };
+    const triageReadinessValues: Record<string, string> = {
+      ready_for_action: 'Ready for Action',
+      needs_more_information: 'Needs More Information',
+      needs_reproduction: 'Needs Reproduction',
+      needs_clarification: 'Needs Clarification',
+      non_actionable: 'Non-actionable',
+    };
+    const reproducibilityValues: Record<string, string> = {
+      complete: 'Complete',
+      partial: 'Partial',
+      absent: 'Absent',
+      not_applicable: 'Not Applicable',
+    };
+    const repositoryRelevanceValues: Record<string, string> = {
+      relevant: 'Relevant',
+      uncertain: 'Uncertain',
+      not_relevant: 'Not Relevant',
+    };
+    const primaryAreaValues: Record<string, string> = {
+      frontend_ui: 'Frontend / UI',
+      backend_core: 'Backend / Core',
+      api_sdk: 'API / SDK',
+      cli_desktop_ide: 'CLI / Desktop / IDE',
+      data_storage: 'Data / Storage',
+      test_ci_build_release: 'Test / CI / Build / Release',
+      infrastructure_deployment: 'Infrastructure / Deployment',
+      documentation_content: 'Documentation / Content',
+      dependencies: 'Dependencies',
+      cross_cutting_unknown: 'Cross-cutting / Unknown',
+    };
+    const automaticValue = automaticValues[String(automatic.choice)];
+    const issueIntentValue = issueIntentValues[String(issueIntent.choice)];
+    const severityValue = severityValues[String(severity.choice)];
+    const triageReadinessValue = triageReadinessValues[String(triageReadiness.choice)];
+    const reproducibilityValue = reproducibilityValues[String(reproducibility.choice)];
+    const repositoryRelevanceValue = hasRepositoryContext
+      ? repositoryRelevanceValues[String(repositoryRelevance?.choice)]
+      : 'Insufficient Repository Context';
+    const primaryAreaValue = primaryAreaValues[String(primaryArea.choice)];
+    if (!automaticValue) throw new Error(`Unknown automatically_generated choice: ${automatic.choice}`);
+    if (!issueIntentValue) throw new Error(`Unknown issue_intent choice: ${issueIntent.choice}`);
+    if (!severityValue) throw new Error(`Unknown severity choice: ${severity.choice}`);
+    if (!triageReadinessValue) throw new Error(`Unknown triage_readiness choice: ${triageReadiness.choice}`);
+    if (!reproducibilityValue) throw new Error(`Unknown reproducibility choice: ${reproducibility.choice}`);
+    if (!repositoryRelevanceValue) throw new Error(`Unknown repository_relevance choice: ${repositoryRelevance?.choice}`);
+    if (!primaryAreaValue) throw new Error(`Unknown primary_area choice: ${primaryArea.choice}`);
 
-      return {
-        id: issue.id,
-        platform: issue.platform,
-        repoId: issue.repoId,
-        issueNumber: issue.number,
-        informationQuality: selectQuality(quality),
-        informationQualityScore: Number(quality.score) || 0,
-        informationQualityConfidence: probability(quality.confidence),
-        informationQualityProbabilities: JSON.stringify(quality.probabilities ?? {}),
-        isAutomaticallyGenerated: automaticValue,
-        automaticallyGeneratedConfidence: probability(automatic.confidence),
-        automaticallyGeneratedProbabilities: JSON.stringify(automatic.probabilities ?? {}),
-        hostileOrAbusive: probability(abusive.noul) >= config.hostileThreshold ? 'Yes' : 'No',
-        hostileOrAbusiveProbability: probability(abusive.noul),
-        issueIntent: issueIntentValue,
-        issueIntentConfidence: probability(issueIntent.confidence),
-        issueIntentProbabilities: JSON.stringify(issueIntent.probabilities ?? {}),
-        severity: severityValue,
-        severityConfidence: probability(severity.confidence),
-        severityProbabilities: JSON.stringify(severity.probabilities ?? {}),
-        triageReadiness: triageReadinessValue,
-        triageReadinessConfidence: probability(triageReadiness.confidence),
-        triageReadinessProbabilities: JSON.stringify(triageReadiness.probabilities ?? {}),
-        reproducibility: reproducibilityValue,
-        reproducibilityConfidence: probability(reproducibility.confidence),
-        reproducibilityProbabilities: JSON.stringify(reproducibility.probabilities ?? {}),
-        repositoryRelevance: repositoryRelevanceValue,
-        repositoryRelevanceConfidence: hasRepositoryContext ? probability(repositoryRelevance?.confidence) : 1,
-        repositoryRelevanceProbabilities: hasRepositoryContext
-          ? JSON.stringify(repositoryRelevance?.probabilities ?? {})
-          : JSON.stringify({ insufficient_context: 1 }),
-        repositoryContextAvailable: hasRepositoryContext ? 1 : 0,
-        primaryArea: primaryAreaValue,
-        primaryAreaConfidence: probability(primaryArea.confidence),
-        primaryAreaProbabilities: JSON.stringify(primaryArea.probabilities ?? {}),
-        isSecurityOrPrivacyRelated: probability(securityOrPrivacy.noul) >= 0.5 ? 1 : 0,
-        securityOrPrivacyProbability: probability(securityOrPrivacy.noul),
-        isPerformanceOrScalabilityRelated: probability(performanceOrScalability.noul) >= 0.5 ? 1 : 0,
-        performanceOrScalabilityProbability: probability(performanceOrScalability.noul),
-        isReliabilityOrDataIntegrityRelated: probability(reliabilityOrDataIntegrity.noul) >= 0.5 ? 1 : 0,
-        reliabilityOrDataIntegrityProbability: probability(reliabilityOrDataIntegrity.noul),
-        isCompatibilityOrPortabilityRelated: probability(compatibilityOrPortability.noul) >= 0.5 ? 1 : 0,
-        compatibilityOrPortabilityProbability: probability(compatibilityOrPortability.noul),
-        isUsabilityOrAccessibilityRelated: probability(usabilityOrAccessibility.noul) >= 0.5 ? 1 : 0,
-        usabilityOrAccessibilityProbability: probability(usabilityOrAccessibility.noul),
-        model: response.model ?? config.model,
-        requestId: response.request_id ?? '',
-        inputTokens: Math.max(0, Math.floor(Number(response.usage?.input_tokens) || 0)),
-        latencyMs: Math.max(0, Number(response.latency_ms) || 0),
-        sourceScope: issue.sourceScope,
-      };
-    } catch (error: any) {
-      if (error instanceof DeadlineReachedError) throw error;
-      if (error instanceof HttpError && (error.statusCode === 401 || error.statusCode === 403)) {
-        throw new FatalTaskError(`Decision API authentication failed with HTTP ${error.statusCode}.`);
-      }
-      lastError = error instanceof Error ? error : new Error(String(error));
-      if (attempt < config.requestAttempts) {
-        const delayMs = config.retryBaseDelayMs * Math.pow(2, attempt - 1);
-        if (Date.now() + delayMs >= deadline) throw new DeadlineReachedError('Task deadline reached during retry backoff.');
-        await waitFor(delayMs);
-      }
-    }
-  }
-  throw lastError ?? new Error('Decision request failed.');
+    return {
+      id: issue.id,
+      platform: issue.platform,
+      repoId: issue.repoId,
+      issueNumber: issue.number,
+      informationQuality: ['Very Low', 'Low', 'Medium', 'High', 'Very High'][scoreLevel(quality, 5)],
+      informationQualityScore: Number(quality.score) || 0,
+      informationQualityConfidence: probability(quality.confidence),
+      informationQualityProbabilities: JSON.stringify(quality.probabilities ?? {}),
+      isAutomaticallyGenerated: automaticValue,
+      automaticallyGeneratedConfidence: probability(automatic.confidence),
+      automaticallyGeneratedProbabilities: JSON.stringify(automatic.probabilities ?? {}),
+      hostileOrAbusive: probability(abusive.noul) >= config.hostileThreshold ? 'Yes' : 'No',
+      hostileOrAbusiveProbability: probability(abusive.noul),
+      issueIntent: issueIntentValue,
+      issueIntentConfidence: probability(issueIntent.confidence),
+      issueIntentProbabilities: JSON.stringify(issueIntent.probabilities ?? {}),
+      severity: severityValue,
+      severityConfidence: probability(severity.confidence),
+      severityProbabilities: JSON.stringify(severity.probabilities ?? {}),
+      triageReadiness: triageReadinessValue,
+      triageReadinessConfidence: probability(triageReadiness.confidence),
+      triageReadinessProbabilities: JSON.stringify(triageReadiness.probabilities ?? {}),
+      reproducibility: reproducibilityValue,
+      reproducibilityConfidence: probability(reproducibility.confidence),
+      reproducibilityProbabilities: JSON.stringify(reproducibility.probabilities ?? {}),
+      repositoryRelevance: repositoryRelevanceValue,
+      repositoryRelevanceConfidence: hasRepositoryContext ? probability(repositoryRelevance?.confidence) : 1,
+      repositoryRelevanceProbabilities: hasRepositoryContext
+        ? JSON.stringify(repositoryRelevance?.probabilities ?? {})
+        : JSON.stringify({ insufficient_context: 1 }),
+      repositoryContextAvailable: hasRepositoryContext ? 1 : 0,
+      primaryArea: primaryAreaValue,
+      primaryAreaConfidence: probability(primaryArea.confidence),
+      primaryAreaProbabilities: JSON.stringify(primaryArea.probabilities ?? {}),
+      isSecurityOrPrivacyRelated: probability(securityOrPrivacy.noul) >= 0.5 ? 1 : 0,
+      securityOrPrivacyProbability: probability(securityOrPrivacy.noul),
+      isPerformanceOrScalabilityRelated: probability(performanceOrScalability.noul) >= 0.5 ? 1 : 0,
+      performanceOrScalabilityProbability: probability(performanceOrScalability.noul),
+      isReliabilityOrDataIntegrityRelated: probability(reliabilityOrDataIntegrity.noul) >= 0.5 ? 1 : 0,
+      reliabilityOrDataIntegrityProbability: probability(reliabilityOrDataIntegrity.noul),
+      isCompatibilityOrPortabilityRelated: probability(compatibilityOrPortability.noul) >= 0.5 ? 1 : 0,
+      compatibilityOrPortabilityProbability: probability(compatibilityOrPortability.noul),
+      isUsabilityOrAccessibilityRelated: probability(usabilityOrAccessibility.noul) >= 0.5 ? 1 : 0,
+      usabilityOrAccessibilityProbability: probability(usabilityOrAccessibility.noul),
+      model: response.model ?? config.model,
+      requestId: response.request_id ?? '',
+      inputTokens: Math.max(0, Math.floor(Number(response.usage?.input_tokens) || 0)),
+      latencyMs: Math.max(0, Number(response.latency_ms) || 0),
+      sourceScope: issue.sourceScope,
+    };
+  });
 };
 
 const saveResults = async (results: OutputIssue[]): Promise<void> => {
@@ -944,71 +753,6 @@ const saveFailures = async (failures: AnalysisFailure[]): Promise<void> => {
   })), FAILURE_TABLE);
 };
 
-const runWorkers = async (
-  issues: InputIssue[],
-  config: IssueAnalysisConfig,
-  deadline: number,
-  logger: any,
-): Promise<{ completed: number; failed: number; deadlineReached: boolean }> => {
-  const waitForRateSlot = createRateLimiter(config.requestsPerSecond);
-  let cursor = 0;
-  let completed = 0;
-  let failed = 0;
-  let deadlineReached = false;
-  let fatalError: Error | undefined;
-
-  const worker = async (): Promise<void> => {
-    const resultBuffer: OutputIssue[] = [];
-    const failureBuffer: AnalysisFailure[] = [];
-
-    const flush = async (): Promise<void> => {
-      if (resultBuffer.length > 0) await saveResults(resultBuffer.splice(0));
-      if (failureBuffer.length > 0) await saveFailures(failureBuffer.splice(0));
-    };
-
-    try {
-      while (!fatalError && Date.now() < deadline) {
-        const issueIndex = cursor++;
-        if (issueIndex >= issues.length) break;
-        const issue = issues[issueIndex];
-        try {
-          resultBuffer.push(await analyzeIssue(issue, config, deadline, waitForRateSlot));
-          completed++;
-        } catch (error: any) {
-          if (error instanceof DeadlineReachedError) {
-            deadlineReached = true;
-            break;
-          }
-          if (error instanceof FatalTaskError) {
-            fatalError = error;
-            break;
-          }
-          failed++;
-          failureBuffer.push({
-            id: issue.id,
-            platform: issue.platform,
-            sourceScope: issue.sourceScope,
-            error: error instanceof Error ? error.message : String(error),
-          });
-          logger.warn(`Issue analysis failed for ${issue.platform}/${issue.id}: ${error}`);
-        }
-        if (resultBuffer.length + failureBuffer.length >= config.insertBatchSize) await flush();
-      }
-    } finally {
-      await flush();
-    }
-  };
-
-  await Promise.all(Array.from(
-    { length: Math.min(config.concurrency, issues.length) },
-    () => worker(),
-  ));
-
-  if (fatalError) throw fatalError;
-  if (Date.now() >= deadline && cursor < issues.length) deadlineReached = true;
-  return { completed, failed, deadlineReached };
-};
-
 const task: Task = {
   cron: '0 * * * *',
   singleInstance: true,
@@ -1017,9 +761,12 @@ const task: Task = {
     const startedAt = Date.now();
     const appConfig: any = await getConfig();
     const config = resolveTaskConfig(appConfig);
+    const quota = getDecisionQuota(appConfig.task.configs);
 
+    let decide: ReturnType<typeof createDecisionClient>;
     try {
-      validateTaskConfig(config);
+      const endpoint = validateDecisionConfig(config, `task.configs.${TASK_CONFIG_KEY}`);
+      decide = createDecisionClient(config, endpoint, quota, 'issue');
     } catch (error: any) {
       logger.error(`Invalid Issue analysis configuration: ${error.message}`);
       return;
@@ -1056,8 +803,22 @@ const task: Task = {
       return;
     }
 
-    logger.info(`Loaded ${candidates.issues.length} ${candidates.scope} Issue candidates; concurrency=${config.concurrency}, requestsPerSecond=${config.requestsPerSecond}.`);
-    const summary = await runWorkers(candidates.issues, config, deadline, logger);
+    logger.info(`Loaded ${candidates.issues.length} ${candidates.scope} Issue candidates; model=${config.model}, sharedConcurrency=${quota.concurrency}.`);
+    const summary = await runDecisionWorkers({
+      candidates: candidates.issues,
+      concurrency: quota.concurrency,
+      insertBatchSize: config.insertBatchSize,
+      deadline,
+      logger,
+      analyze: issue => analyzeIssue(issue, config, deadline, decide),
+      saveResults,
+      saveFailures: failures => saveFailures(failures.map(({ candidate, error }) => ({
+        id: candidate.id,
+        platform: candidate.platform,
+        sourceScope: candidate.sourceScope,
+        error,
+      }))),
+    });
     const elapsedSeconds = Math.round((Date.now() - startedAt) / 1000);
     logger.info(`Issue analysis round finished: scope=${candidates.scope}, completed=${summary.completed}, failed=${summary.failed}, queued=${candidates.issues.length}, deadlineReached=${summary.deadlineReached}, elapsedSeconds=${elapsedSeconds}.`);
   },
