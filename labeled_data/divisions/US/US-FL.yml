@@ -12,4 +12,5 @@ meta:
 data:
   labels:
     - ':companies/citrix'
+    - ':companies/hermes_labs'
     - ':companies/pentaho'

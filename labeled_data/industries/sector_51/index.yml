@@ -336,6 +336,7 @@ data:
     - ':companies/hashicorp/vault'
     - ':companies/headroomlabs/headroom'
     - ':companies/heartex/label_studio'
+    - ':companies/hermes_labs/lintlang'
     - ':companies/horizon_robotics/alf'
     - ':companies/hpc_ai/colossalai'
     - ':companies/huanjiyun/fastgpt'
