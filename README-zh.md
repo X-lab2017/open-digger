@@ -1,6 +1,6 @@
 # OpenDigger
 
-[![apache2](https://img.shields.io/badge/license-Apache%202-blue)](LICENSE) [![](https://img.shields.io/badge/Data-OpenDigger-2097FF)](https://github.com/X-lab2017/open-digger) [![Node.js CI](https://github.com/X-lab2017/open-digger/actions/workflows/node_ci.yml/badge.svg?branch=master)](https://github.com/X-lab2017/open-digger/actions/workflows/node_ci.yml)
+[![apache2](https://img.shields.io/badge/code-Apache%202-blue)](LICENSE) [![Data CC0 1.0](https://img.shields.io/badge/data-CC0%201.0-2097FF)](https://creativecommons.org/publicdomain/zero/1.0/) [![Node.js CI](https://github.com/X-lab2017/open-digger/actions/workflows/node_ci.yml/badge.svg?branch=master)](https://github.com/X-lab2017/open-digger/actions/workflows/node_ci.yml)
 
 🌍 **语言**: [English](./README.md) | 中文
 
@@ -22,4 +22,14 @@ OpenDigger 是一个由 [X-lab](https://x-lab.info) 发起的 **开源数据分�
 
 ### 许可证
 
-本项目代码部分使用 [Apache-2.0 开源许可证](LICENSE)，使用时请确保遵守相关协议。
+项目代码采用 [Apache-2.0 许可证](LICENSE)。
+
+#### 数据许可
+
+OpenDigger 采用 [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/)，在法律允许的最大范围内，放弃其对所发布数据享有的著作权及相关权利（包括数据库权利），将这些数据贡献给公有领域。适用范围包括 OpenDigger 在 `gharchive.open-digger.net` 发布的 GitHub 公开事件日志（GHArchive 格式），以及仓库、用户和标签等维度的指标数据。
+
+任何人都可以自由复制、修改、再分发这些数据或将其用于商业用途，无需向 OpenDigger 申请许可。我们建议在应用中注明数据来源，署名完全自愿。例如：
+
+> 数据来源：[OpenDigger](https://open-digger.cn/)
+
+CC0 仅适用于 OpenDigger 有权处置的部分。事件日志中可能包含第三方内容，相关权利和个人隐私权不受本声明影响。
