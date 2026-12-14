@@ -1,0 +1,13 @@
+name: Hermes Labs
+description: AI reliability engineering company based in Miami, Florida, focused on the evaluation of AI agents and the diagnosis of failures in production workflows.
+description_zh: 位于美国佛罗里达州迈阿密的人工智能可靠性工程公司，专注于智能体评估和生产工作流中的故障诊断。
+type: Company
+data:
+  labels:
+    - lintlang
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 268484395
+          name: hermes-labs-ai

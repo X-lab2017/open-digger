@@ -1,0 +1,11 @@
+name: LintLang
+description: Static analysis tool from Hermes Labs that checks AI agent instructions, tool descriptions and schemas for conflicts and missing constraints before execution.
+description_zh: Hermes Labs 开发的静态分析工具，在运行前检查智能体指令、工具描述和参数模式中的冲突及约束缺失。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1168980518
+          name: hermes-labs-ai/lintlang
