@@ -1,0 +1,7 @@
+name: Codenotary
+description: A software company providing data integrity and software supply chain security technology.
+description_zh: 提供数据完整性和软件供应链安全技术的软件公司。
+type: Company
+data:
+  labels:
+    - immudb

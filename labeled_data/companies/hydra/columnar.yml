@@ -1,0 +1,11 @@
+name: Hydra Columnar
+description: A PostgreSQL extension from Hydra that stores tables in columnar format for analytical workloads.
+description_zh: Hydra 开发的 PostgreSQL 扩展，以列式格式存储数据表，面向分析场景。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 516821813
+          name: hydradatabase/columnar

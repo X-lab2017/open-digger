@@ -1,0 +1,7 @@
+name: Gel
+description: A software company specializing in database systems and application development tools.
+description_zh: 专注于数据库系统和应用开发工具的软件公司。
+type: Company
+data:
+  labels:
+    - gel

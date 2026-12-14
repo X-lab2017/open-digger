@@ -3,5 +3,11 @@ name_zh: 多模数据库
 type: Tech-1
 data:
   labels:
+    - ':companies/arcade_data/arcadedb'
     - ':companies/cockroachlabs/cockroachdb'
     - ':companies/inspur/kwdb'
+    - ':companies/openlink/virtuoso'
+    - ':companies/triagens/arangodb'
+    - ':projects/nodedb'
+    - ':projects/orientdb'
+    - ':universities/basel/polypheny'

@@ -3,35 +3,54 @@ name_zh: 图数据库
 type: Tech-1
 data:
   labels:
+    - ':companies/alibaba/neug'
+    - ':companies/antfly/antfly'
+    - ':companies/antgroup/tugraph'
+    - ':companies/arcade_data/arcadedb'
+    - ':companies/baidu/hugegraph'
+    - ':companies/bitnine/age'
+    - ':companies/bitnine/agensgraph'
+    - ':companies/dgraph/dgraph'
+    - ':companies/falkordb/falkordb'
+    - ':companies/fluree/fluree'
+    - ':companies/helixdb/helixdb'
+    - ':companies/hydradb/hydradb'
+    - ':companies/jetbrains/youtrackdb'
+    - ':companies/memgraph/memgraph'
     - ':companies/neo4j/neo4j'
     - ':companies/surrealdb/surrealdb'
+    - ':companies/triagens/arangodb'
+    - ':companies/typedb/typedb'
+    - ':companies/vesoft/nebula_graph'
     - ':foundations/linux_foundation/lfai/janusgraph'
+    - ':institutions/lanl/tinkerpop'
+    - ':projects/eliasdb'
+    - ':projects/graphlite'
+    - ':projects/gun'
+    - ':projects/ladybugdb'
+    - ':projects/mentedb'
+    - ':projects/namidb'
+    - ':projects/nodedb'
+    - ':projects/nornicdb'
+    - ':projects/orientdb'
+    - ':projects/oxigraph'
+    - ':projects/rushdb'
+    - ':projects/stromadb'
+    - ':projects/yantrikdb'
+    - ':universities/basel/polypheny'
+    - ':universities/freiburg/qlever'
+    - ':universities/qmul/raphtory'
+    - ':universities/trinity_college_dublin/terminusdb'
   platforms:
     - name: GitHub
       type: Code Hosting
       repos:
-        - id: 396867188
-          name: ArcadeData/arcadedb
         - id: 1832551
           name: CulturePlex/Sylva
         - id: 8799170
           name: DevrexLabs/OrigoDB
-        - id: 1096820313
-          name: GraphLite-AI/GraphLite
-        - id: 893031915
-          name: HelixDB/helix-db
         - id: 1244916331
           name: IssunDB/issun-db
-        - id: 77385607
-          name: JanusGraph/janusgraph
-        - id: 759929648
-          name: JetBrains/youtrackdb
-        - id: 1071734040
-          name: LadybugDB/ladybug
-        - id: 1183612568
-          name: NodeDB-Lab/nodedb
-        - id: 92834468
-          name: Pometry/Raphtory
         - id: 45098765
           name: PureSolTechnologies/DuctileDB
         - id: 84458512
@@ -42,26 +61,8 @@ data:
           name: Relatude/Relatude.DB
         - id: 43494700
           name: SparsityTechnologies/sparksee-server
-        - id: 528766495
-          name: TuGraph-family/tugraph-db
-        - id: 27594187
-          name: ad-freiburg/qlever
-        - id: 1170374747
-          name: alibaba/neug
-        - id: 22475123
-          name: amark/gun
-        - id: 1182753977
-          name: antflydb/antfly
-        - id: 276293034
-          name: apache/age
         - id: 2282376
           name: apache/giraph
-        - id: 141376301
-          name: apache/hugegraph
-        - id: 30449481
-          name: apache/tinkerpop
-        - id: 2649214
-          name: arangodb/arangodb
         - id: 1237465314
           name: ayoubnabil/aiondb
         - id: 48451041
@@ -72,70 +73,38 @@ data:
           name: cosh/fallen-8
         - id: 41946572
           name: degdb/degdb
-        - id: 41349039
-          name: dgraph-io/dgraph
         - id: 402209532
           name: dyedgreen/cqlite
         - id: 590923204
           name: estebanrfp/gdb
-        - id: 668673665
-          name: falkordb/falkordb
         - id: 74678263
           name: fanjinfei/grapheekdb
-        - id: 305513242
-          name: fluree/db
         - id: 47973088
           name: gchq/Gaffer
         - id: 207484782
           name: gurneyalex/cubicweb
-        - id: 1287908540
-          name: hydra-db/hydradb
         - id: 38727503
           name: hypergraphdb/hypergraphdb
         - id: 166429903
           name: jssmith/stigdb
         - id: 1230283259
           name: katehonz/barabaDB
-        - id: 1278216455
-          name: katsut/stromadb
-        - id: 65619619
-          name: krotik/eliasdb
         - id: 298763623
           name: kuzudb/kuzu
         - id: 85236158
           name: lambdazen/bitsy
-        - id: 297302063
-          name: memgraph/memgraph
         - id: 81411018
           name: microsoft/GraphEngine
-        - id: 1201033913
-          name: nambok/mentedb
-        - id: 1242792159
-          name: namidb/namidb
-        - id: 6650539
-          name: neo4j/neo4j
-        - id: 7083240
-          name: orientechnologies/orientdb
-        - id: 1111263109
-          name: orneryd/NornicDB
-        - id: 133687025
-          name: oxigraph/oxigraph
         - id: 26917250
           name: pkumod/gStore
-        - id: 166387176
-          name: polypheny/Polypheny-DB
         - id: 131763823
           name: quoll/asami
         - id: 383927661
           name: ragedb/ragedb
         - id: 73235061
           name: rayokota/hgraphdb
-        - id: 903680048
-          name: rush-db/rushdb
         - id: 1051002990
           name: sanonone/kektordb
-        - id: 57401138
-          name: skaiworldwide-oss/agensgraph
         - id: 1126115972
           name: sochdb/sochdb
         - id: 1169046116
@@ -146,17 +115,7 @@ data:
           name: stellardb/StellarDB
         - id: 238509
           name: stevedekorte/vertexdb
-        - id: 436658287
-          name: surrealdb/surrealdb
-        - id: 198466472
-          name: terminusdb/terminusdb
         - id: 3548254
           name: thinkaurelius/titan
         - id: 605999
           name: twitter-archive/flockdb
-        - id: 63110867
-          name: typedb/typedb
-        - id: 146459443
-          name: vesoft-inc/nebula
-        - id: 1164482810
-          name: yantrikos/yantrikdb

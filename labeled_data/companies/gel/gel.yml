@@ -1,0 +1,11 @@
+name: Gel
+description: A database developed by Gel, formerly EdgeDB, that adds a graph-based data model and query language to PostgreSQL.
+description_zh: Gel（原 EdgeDB）基于 PostgreSQL 开发的数据库，提供图数据模型和查询语言。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 14262913
+          name: geldata

@@ -1,0 +1,14 @@
+name: Eclipse RDF4J
+description: A Java framework for storing and querying RDF graphs. Aduna started the project as OpenRDF Sesame before it moved to the Eclipse Foundation.
+description_zh: 用于存储和查询 RDF 图的 Java 框架，前身为 Aduna 发起的 OpenRDF Sesame，现由 Eclipse 基金会托管。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 141718810
+          name: eclipse-rdf4j
+      repos:
+        - id: 49670957
+          name: eclipse-rdf4j/rdf4j

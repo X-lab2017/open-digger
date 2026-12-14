@@ -1,0 +1,7 @@
+name: Scratch Data
+description: A company providing data ingestion and analytical query services.
+description_zh: 提供数据采集和分析查询服务的公司。
+type: Company
+data:
+  labels:
+    - scratch_data

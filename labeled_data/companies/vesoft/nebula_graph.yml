@@ -1,0 +1,11 @@
+name: NebulaGraph
+description: A distributed graph database developed by Vesoft for querying large, interconnected datasets.
+description_zh: 悦数科技开发的分布式图数据库，用于查询大规模关联数据。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 42441426
+          name: vesoft-inc

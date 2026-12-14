@@ -1,0 +1,14 @@
+name: Raphtory
+description: A temporal graph analytics system that originated at Queen Mary University of London.
+description_zh: 源于伦敦玛丽女王大学的时序图分析系统。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 89028534
+          name: Pometry
+      repos:
+        - id: 92834468
+          name: Pometry/Raphtory

@@ -5,6 +5,7 @@ data:
   labels:
     - java
     - netbeans
+    - nosql_java_sdk
   platforms:
     - name: GitHub
       type: Code Hosting

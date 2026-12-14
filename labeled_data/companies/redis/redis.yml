@@ -9,3 +9,6 @@ data:
       orgs:
         - id: 1529926
           name: redis
+      repos:
+        - id: 156018
+          name: redis/redis

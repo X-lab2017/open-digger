@@ -1,0 +1,11 @@
+name: Garnet
+description: A remote cache and key-value store from Microsoft Research that supports the Redis serialization protocol.
+description_zh: 微软研究院开发的远程缓存和键值存储系统，支持 Redis 序列化协议。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 681372871
+          name: microsoft/garnet

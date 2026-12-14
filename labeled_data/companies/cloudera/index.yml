@@ -3,6 +3,8 @@ type: Company
 data:
   labels:
     - hadoop
+    - impala
+    - kudu
   platforms:
     - name: GitHub
       type: Code Hosting

@@ -1,6 +1,8 @@
 name: EnterpriseDB
 type: Company
 data:
+  labels:
+    - warehousepg
   platforms:
     - name: GitHub
       type: Code Hosting

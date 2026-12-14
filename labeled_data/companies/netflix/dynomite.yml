@@ -1,0 +1,11 @@
+name: Dynomite
+description: A distributed replication and partitioning layer developed by Netflix for key-value storage engines.
+description_zh: Netflix 为键值存储引擎开发的分布式复制与分区层。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 13484625
+          name: Netflix/dynomite

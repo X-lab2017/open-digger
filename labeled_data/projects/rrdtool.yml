@@ -1,0 +1,11 @@
+name: RRDtool
+description: A time series storage and graphing tool created by Tobias Oetiker that uses round-robin databases.
+description_zh: Tobias Oetiker 创建的时序数据存储和绘图工具，使用环形数据库。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 5761553
+          name: oetiker/rrdtool-1.x

@@ -1,0 +1,11 @@
+name: KeyDB
+description: A multithreaded fork of Redis developed by EQ Alpha Technology and later acquired by Snap.
+description_zh: EQ Alpha Technology 开发的多线程 Redis 分支，后由 Snap 收购。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 168712350
+          name: Snapchat/KeyDB

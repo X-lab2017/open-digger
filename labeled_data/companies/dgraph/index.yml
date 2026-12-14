@@ -1,0 +1,8 @@
+name: Dgraph Labs
+description: A software company specializing in distributed graph databases.
+description_zh: 专注于分布式图数据库的软件公司。
+type: Company
+data:
+  labels:
+    - badger
+    - dgraph

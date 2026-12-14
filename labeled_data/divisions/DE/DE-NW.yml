@@ -11,3 +11,6 @@ meta:
     - north rhine-westphalia
     - 北莱茵-威斯特法伦州
   category: LAND
+data:
+  labels:
+    - ':companies/triagens'

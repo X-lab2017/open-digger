@@ -9,3 +9,6 @@ meta:
     - wi
     - wisconsin state
   category: STATE
+data:
+  labels:
+    - ':universities/uw_madison'

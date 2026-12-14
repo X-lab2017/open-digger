@@ -2,13 +2,12 @@ name: Database - Native XML
 name_zh: 原生XML数据库
 type: Tech-1
 data:
+  labels:
+    - ':projects/exist_db'
+    - ':universities/konstanz/basex'
   platforms:
     - name: GitHub
       type: Code Hosting
       repos:
-        - id: 1374129
-          name: BaseXdb/basex
-        - id: 11695619
-          name: eXist-db/exist
         - id: 5841618
           name: sedna/sedna

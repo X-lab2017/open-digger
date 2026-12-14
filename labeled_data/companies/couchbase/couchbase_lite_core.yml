@@ -1,0 +1,11 @@
+name: Couchbase Lite Core
+description: The cross-platform C++ storage and replication library for Couchbase Lite, developed by Couchbase.
+description_zh: Couchbase 为 Couchbase Lite 开发的跨平台 C++ 存储和复制库。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 66783145
+          name: couchbase/couchbase-lite-core

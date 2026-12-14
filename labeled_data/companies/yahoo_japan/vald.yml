@@ -1,0 +1,11 @@
+name: Vald
+description: A distributed vector search engine developed at Yahoo Japan for Kubernetes environments.
+description_zh: 雅虎日本开发的分布式向量搜索引擎，面向 Kubernetes 环境。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 195619075
+          name: vdaas/vald

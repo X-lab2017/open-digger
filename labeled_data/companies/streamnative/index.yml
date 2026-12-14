@@ -4,3 +4,4 @@ type: Company
 data:
   labels:
     - ':companies/yahoo/pulsar'
+    - oxia

@@ -12,4 +12,5 @@ meta:
 data:
   labels:
     - ':companies/cvat_ai'
+    - ':companies/ferretdb'
     - ':companies/vectorize_io'

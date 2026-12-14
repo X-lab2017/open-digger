@@ -1,0 +1,7 @@
+name: Source, Inc.
+description: A software company specializing in decentralized data infrastructure and synchronization.
+description_zh: 专注于去中心化数据基础设施和数据同步的软件公司。
+type: Company
+data:
+  labels:
+    - defradb

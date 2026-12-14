@@ -1,0 +1,11 @@
+name: SplinterDB
+description: An embedded key-value store developed at VMware for use with solid-state storage.
+description_zh: VMware 开发的嵌入式键值存储系统，针对固态存储设备设计。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 385356389
+          name: vmware/splinterdb

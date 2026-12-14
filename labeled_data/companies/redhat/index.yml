@@ -9,6 +9,7 @@ data:
     - cri_o
     - debezium
     - etcd
+    - infinispan
     - kubevirt
     - metal3
     - openshift

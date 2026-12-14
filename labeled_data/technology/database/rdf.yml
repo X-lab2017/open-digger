@@ -2,6 +2,13 @@ name: Database - RDF
 name_zh: 资源描述框架数据库
 type: Tech-1
 data:
+  labels:
+    - ':companies/aduna/rdf4j'
+    - ':companies/fluree/fluree'
+    - ':companies/hp/jena'
+    - ':projects/oxigraph'
+    - ':universities/freiburg/qlever'
+    - ':universities/trinity_college_dublin/terminusdb'
   platforms:
     - name: GitHub
       type: Code Hosting
@@ -10,12 +17,8 @@ data:
           name: 4store/4store
         - id: 8335020
           name: BrightstarDB/BrightstarDB
-        - id: 27594187
-          name: ad-freiburg/qlever
         - id: 6235870
           name: ansell/openrdf-sesame
-        - id: 7437073
-          name: apache/jena
         - id: 43734923
           name: apache/rya
         - id: 111333972
@@ -30,19 +33,11 @@ data:
           name: dydra/dydra
         - id: 179586596
           name: eBay/akutan
-        - id: 49670957
-          name: eclipse/rdf4j
         - id: 31719727
           name: esarbanis/strabon
-        - id: 305513242
-          name: fluree/db
         - id: 207484782
           name: gurneyalex/cubicweb
         - id: 754873
           name: njh/redstore
-        - id: 133687025
-          name: oxigraph/oxigraph
         - id: 16710751
           name: quoll/mulgara
-        - id: 198466472
-          name: terminusdb/terminusdb

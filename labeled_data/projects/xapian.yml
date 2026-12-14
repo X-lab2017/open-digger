@@ -1,0 +1,11 @@
+name: Xapian
+description: A search engine library derived in part from Open Muscat that provides full-text indexing and retrieval.
+description_zh: 部分源自 Open Muscat 的搜索引擎库，提供全文索引和检索功能。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 312861
+          name: xapian

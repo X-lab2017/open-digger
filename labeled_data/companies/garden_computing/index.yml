@@ -1,0 +1,7 @@
+name: Garden Computing
+description: A software company building data synchronization tools for collaborative applications.
+description_zh: 为协作应用开发数据同步工具的软件公司。
+type: Company
+data:
+  labels:
+    - jazz

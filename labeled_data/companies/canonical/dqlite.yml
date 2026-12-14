@@ -1,0 +1,11 @@
+name: Dqlite
+description: An embedded SQL database developed by Canonical that replicates SQLite transactions using Raft.
+description_zh: Canonical 开发的嵌入式 SQL 数据库，使用 Raft 复制 SQLite 事务。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 92329433
+          name: canonical/dqlite

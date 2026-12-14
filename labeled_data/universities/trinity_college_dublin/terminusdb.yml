@@ -1,0 +1,11 @@
+name: TerminusDB
+description: A versioned knowledge graph database that originated in a research project at Trinity College Dublin.
+description_zh: 源于都柏林圣三一大学研究项目的知识图谱数据库，支持数据版本管理。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 53230339
+          name: terminusdb

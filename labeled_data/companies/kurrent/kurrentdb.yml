@@ -1,0 +1,11 @@
+name: KurrentDB
+description: An event store from Kurrent, formerly Event Store, that records state changes as ordered streams of events.
+description_zh: Kurrent（原 Event Store）开发的事件存储数据库，使用有序事件流记录状态变化。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 1628864
+          name: kurrent-io

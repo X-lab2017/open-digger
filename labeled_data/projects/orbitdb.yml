@@ -1,0 +1,14 @@
+name: OrbitDB
+description: A peer-to-peer database that uses content-addressed storage and conflict-free replicated data types.
+description_zh: 采用内容寻址存储和无冲突复制数据类型的点对点数据库。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 25079463
+          name: orbitdb
+      repos:
+        - id: 48617634
+          name: orbitdb/orbitdb

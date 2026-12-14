@@ -1,0 +1,11 @@
+name: Apache TinkerPop
+description: A graph computing framework that originated at Los Alamos National Laboratory and provides the Gremlin traversal language.
+description_zh: 起源于洛斯阿拉莫斯国家实验室的图计算框架，提供 Gremlin 图遍历语言。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 30449481
+          name: apache/tinkerpop

@@ -14,3 +14,4 @@ data:
   labels:
     - ':companies/langfuse'
     - ':companies/n8n'
+    - ':companies/serenedb'

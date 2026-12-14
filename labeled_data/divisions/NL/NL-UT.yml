@@ -9,3 +9,6 @@ meta:
     - ut
     - utrecht province
   category: PROVINCE
+data:
+  labels:
+    - ':companies/aduna'

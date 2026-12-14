@@ -1,0 +1,7 @@
+name: Danga Interactive
+description: A software company that built online publishing and social networking services.
+description_zh: 曾开发网络出版与社交服务的软件公司。
+type: Company
+data:
+  labels:
+    - memcached

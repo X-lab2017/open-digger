@@ -1,0 +1,11 @@
+name: Datahike
+description: A versioned Datalog database for applications that query current and historical data.
+description_zh: 支持版本管理的 Datalog 数据库，可查询当前及历史数据。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 116407410
+          name: replikativ/datahike

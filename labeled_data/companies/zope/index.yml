@@ -1,0 +1,7 @@
+name: Zope Corporation
+description: An American software company originally named Digital Creations that provided web application and digital publishing services.
+description_zh: 原名 Digital Creations 的美国软件公司，提供网络应用和数字出版服务。
+type: Company
+data:
+  labels:
+    - zodb

@@ -1,0 +1,11 @@
+name: Fongo
+description: An in-memory Java implementation of MongoDB behavior for testing applications.
+description_zh: 用 Java 实现的内存数据库，用于在应用测试中模拟 MongoDB 行为。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 14143348
+          name: fakemongo/fongo

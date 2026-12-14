@@ -9,3 +9,6 @@ meta:
     - ra
     - ravenna province
   category: PROVINCE
+data:
+  labels:
+    - ':companies/diennea'

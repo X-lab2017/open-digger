@@ -11,3 +11,6 @@ meta:
     - uppsala county
     - 乌普萨拉县
   category: COUNTY
+data:
+  labels:
+    - ':companies/mysql_ab'

@@ -1,6 +1,8 @@
 name: Salesforce
 type: Company
 data:
+  labels:
+    - phoenix
   platforms:
     - name: GitHub
       type: Code Hosting

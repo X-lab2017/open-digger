@@ -1,0 +1,7 @@
+name: Meilisearch
+description: A French software company specializing in search infrastructure.
+description_zh: 专注于搜索基础设施的法国软件公司。
+type: Company
+data:
+  labels:
+    - meilisearch

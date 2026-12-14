@@ -9,3 +9,6 @@ data:
       orgs:
         - id: 80994548
           name: databendlabs
+      repos:
+        - id: 302827809
+          name: databendlabs/databend

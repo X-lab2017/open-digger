@@ -1,0 +1,11 @@
+name: openGemini
+description: A distributed time series database open sourced by Huawei Cloud for monitoring and IoT workloads.
+description_zh: 华为云开源的分布式时序数据库，面向监控和物联网场景。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 107411240
+          name: openGemini

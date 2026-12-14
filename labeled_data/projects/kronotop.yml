@@ -1,0 +1,11 @@
+name: Kronotop
+description: A distributed document database built on FoundationDB with support for transactions.
+description_zh: 基于 FoundationDB 构建的分布式文档数据库，支持事务处理。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 70548098
+          name: kronotop

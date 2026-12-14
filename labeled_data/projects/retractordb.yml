@@ -1,0 +1,11 @@
+name: RetractorDB
+description: An edge data processing engine created by Michal Widera for real-time signal processing.
+description_zh: Michal Widera 创建的边缘数据处理引擎，用于实时信号处理。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 226077652
+          name: michalwidera/retractordb

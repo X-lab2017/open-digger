@@ -1,0 +1,11 @@
+name: ShannonBase
+description: A database engine from Shannon Data that integrates analytics, machine learning and vector search with MySQL.
+description_zh: Shannon Data 开发的数据库引擎，将分析、机器学习和向量检索集成到 MySQL 中。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 143793924
+          name: Shannon-Data

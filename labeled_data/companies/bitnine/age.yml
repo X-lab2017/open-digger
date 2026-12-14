@@ -1,0 +1,11 @@
+name: Apache AGE
+description: A PostgreSQL extension for graph queries originally developed by Bitnine from AgensGraph.
+description_zh: Bitnine 基于 AgensGraph 开发的 PostgreSQL 图查询扩展。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 276293034
+          name: apache/age

@@ -1,6 +1,8 @@
 name: Eclipse Foundation
 type: Foundation
 data:
+  labels:
+    - ':companies/aduna/rdf4j'
   platforms:
     - name: GitHub
       type: Code Hosting

@@ -1,0 +1,7 @@
+name: FalkorDB
+description: A software company specializing in graph databases and knowledge graph applications.
+description_zh: 专注于图数据库和知识图谱应用的软件公司。
+type: Company
+data:
+  labels:
+    - falkordb

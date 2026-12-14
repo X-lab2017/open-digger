@@ -1,0 +1,8 @@
+name: Plone Foundation
+name_zh: Plone 基金会
+description: A nonprofit foundation providing legal, financial and community support for open source content management and application infrastructure.
+description_zh: 为开源内容管理和应用基础设施提供法律、财务与社区支持的非营利基金会。
+type: Foundation
+data:
+  labels:
+    - ':companies/zope/zodb'

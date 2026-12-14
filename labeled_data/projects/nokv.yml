@@ -1,0 +1,11 @@
+name: NoKV
+description: A storage engine and file system for shared workspaces used by AI agents.
+description_zh: 面向智能体共享工作区的存储引擎和文件系统。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 841059560
+          name: NoKV-Lab/NoKV

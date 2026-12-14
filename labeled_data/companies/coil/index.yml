@@ -1,0 +1,7 @@
+name: Coil
+description: A technology company that developed internet payment and web monetization services.
+description_zh: 曾提供互联网支付和网络内容变现服务的科技公司。
+type: Company
+data:
+  labels:
+    - tigerbeetle

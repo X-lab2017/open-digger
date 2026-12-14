@@ -1,0 +1,11 @@
+name: Comdb2
+description: A distributed relational database developed at Bloomberg for transactional workloads.
+description_zh: 彭博开发的分布式关系型数据库，面向事务处理场景。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 91593042
+          name: bloomberg/comdb2

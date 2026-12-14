@@ -1,0 +1,7 @@
+name: VillageSQL
+description: A database software company specializing in extensible relational database systems.
+description_zh: 专注于可扩展关系型数据库系统的软件公司。
+type: Company
+data:
+  labels:
+    - villagesql

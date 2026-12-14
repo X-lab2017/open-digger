@@ -1,0 +1,8 @@
+name: University of California, Irvine
+name_zh: 加州大学欧文分校
+description: A public research university in Irvine, California, United States.
+description_zh: 位于美国加利福尼亚州欧文的公立研究型大学。
+type: University-0
+data:
+  labels:
+    - asterixdb

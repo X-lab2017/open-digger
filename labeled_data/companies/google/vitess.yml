@@ -9,3 +9,6 @@ data:
       orgs:
         - id: 33043890
           name: vitessio
+      repos:
+        - id: 11008207
+          name: vitessio/vitess

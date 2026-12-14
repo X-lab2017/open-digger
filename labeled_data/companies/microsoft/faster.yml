@@ -1,0 +1,11 @@
+name: FASTER
+description: A key-value store and log developed by Microsoft Research for data spanning memory and persistent storage.
+description_zh: 微软研究院开发的键值存储和日志系统，用于管理跨内存和持久化存储的数据。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 143253020
+          name: microsoft/FASTER

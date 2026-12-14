@@ -1,0 +1,11 @@
+name: LingoDB
+description: An analytical database research project at the Technical University of Munich that uses compiler techniques to optimize queries.
+description_zh: 慕尼黑工业大学的分析型数据库研究项目，使用编译器技术优化查询。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 107859409
+          name: lingo-db

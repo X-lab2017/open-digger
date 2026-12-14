@@ -1,0 +1,11 @@
+name: EVCache
+description: A distributed caching library developed by Netflix on top of Memcached.
+description_zh: Netflix 基于 Memcached 开发的分布式缓存库。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 8103021
+          name: Netflix/EVCache

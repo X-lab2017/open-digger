@@ -1,0 +1,8 @@
+name: Meitu
+name_zh: 美图
+description: A Chinese technology company providing image and video editing software and services.
+description_zh: 提供图像和视频编辑软件与服务的中国科技企业。
+type: Company
+data:
+  labels:
+    - kvrocks

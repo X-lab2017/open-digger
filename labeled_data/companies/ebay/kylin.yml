@@ -1,0 +1,11 @@
+name: Apache Kylin
+description: A distributed analytical database originally developed at eBay for multidimensional SQL queries.
+description_zh: eBay 发起的分布式分析型数据库，支持多维 SQL 查询。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 28738447
+          name: apache/kylin

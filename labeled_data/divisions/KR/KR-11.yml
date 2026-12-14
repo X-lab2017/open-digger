@@ -13,3 +13,7 @@ meta:
     - 서울특별시
     - 首尔特别市
   category: SPECIAL CITY
+data:
+  labels:
+    - ':companies/bitnine'
+    - ':companies/machbase'

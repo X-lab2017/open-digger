@@ -1,0 +1,7 @@
+name: Typesense
+description: A software company providing search technology and hosted search services.
+description_zh: 提供搜索技术和托管搜索服务的软件公司。
+type: Company
+data:
+  labels:
+    - typesense

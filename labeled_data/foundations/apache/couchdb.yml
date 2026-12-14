@@ -1,0 +1,11 @@
+name: Apache CouchDB
+description: A document database created by Damien Katz that uses JSON, an HTTP API and multi-primary replication.
+description_zh: Damien Katz 创建的文档数据库，使用 JSON 和 HTTP 接口，支持多主复制。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 206417
+          name: apache/couchdb

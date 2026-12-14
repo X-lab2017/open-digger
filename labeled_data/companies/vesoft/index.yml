@@ -2,6 +2,8 @@ name: Vesoft
 name_zh: 悦数科技
 type: Company
 data:
+  labels:
+    - nebula_graph
   platforms:
     - name: GitHub
       type: Code Hosting

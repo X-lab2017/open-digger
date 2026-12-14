@@ -1,0 +1,11 @@
+name: Apache Kyuubi
+description: A distributed, multi-tenant SQL gateway for data warehouses and lakehouses, originally developed at NetEase.
+description_zh: 网易发起的分布式多租户 SQL 网关，用于访问数据仓库和数据湖仓。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 114619105
+          name: apache/kyuubi

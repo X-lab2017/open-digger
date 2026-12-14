@@ -1,0 +1,11 @@
+name: Jazz
+description: A local-first database and synchronization framework developed by Garden Computing for collaborative applications.
+description_zh: Garden Computing 开发的本地优先数据库与同步框架，用于构建协作应用。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 110299195
+          name: garden-co

@@ -1,0 +1,11 @@
+name: Manticore Search
+description: A search database forked from Sphinx by Manticore Software that supports full-text and vector search.
+description_zh: Manticore Software 基于 Sphinx 开发的搜索数据库，支持全文和向量检索。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 28798446
+          name: manticoresoftware

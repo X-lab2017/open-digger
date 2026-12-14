@@ -9,3 +9,6 @@ meta:
     - d
     - baile átha cliath county
   category: PROVINCE
+data:
+  labels:
+    - ':universities/trinity_college_dublin'

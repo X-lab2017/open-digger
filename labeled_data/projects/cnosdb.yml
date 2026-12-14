@@ -1,0 +1,11 @@
+name: CnosDB
+description: A distributed time series database written in Rust for ingesting and querying timestamped data.
+description_zh: 用 Rust 编写的分布式时序数据库，支持带时间戳数据的写入和查询。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 93124070
+          name: cnosdb

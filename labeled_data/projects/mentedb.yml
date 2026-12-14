@@ -1,0 +1,11 @@
+name: MenteDB
+description: A database that stores and retrieves long-term memories for AI agents.
+description_zh: 用于存储和检索智能体长期记忆的数据库。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1201033913
+          name: nambok/mentedb

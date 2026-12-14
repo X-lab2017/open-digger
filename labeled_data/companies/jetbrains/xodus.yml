@@ -1,0 +1,11 @@
+name: Xodus
+description: A transactional embedded database developed by JetBrains for JVM applications including YouTrack.
+description_zh: JetBrains 为 YouTrack 等 JVM 应用开发的事务型嵌入式数据库。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 19271154
+          name: JetBrains/xodus

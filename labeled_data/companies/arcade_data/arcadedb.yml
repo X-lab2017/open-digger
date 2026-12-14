@@ -1,0 +1,11 @@
+name: ArcadeDB
+description: A multi-model database created by Luca Garulli of Arcade Data for graphs, documents and key-value data.
+description_zh: Arcade Data 创始人 Luca Garulli 创建的多模数据库，支持图、文档和键值数据。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 396867188
+          name: ArcadeData/arcadedb

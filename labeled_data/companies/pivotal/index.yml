@@ -4,6 +4,7 @@ data:
   labels:
     - buildpacks
     - cloudfoundry
+    - geode
   platforms:
     - name: GitHub
       type: Code Hosting

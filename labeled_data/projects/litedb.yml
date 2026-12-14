@@ -1,0 +1,14 @@
+name: LiteDB
+description: An embedded document database for .NET that stores data in a single file.
+description_zh: 面向 .NET 的嵌入式文档数据库，使用单个文件存储数据。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 172976723
+          name: litedb-org
+      repos:
+        - id: 23315232
+          name: litedb-org/LiteDB

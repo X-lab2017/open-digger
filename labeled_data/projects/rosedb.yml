@@ -1,0 +1,11 @@
+name: RoseDB
+description: An embedded key-value database written in Go that uses a log-structured design inspired by Bitcask.
+description_zh: 使用 Go 编写的嵌入式键值数据库，采用借鉴 Bitcask 的日志结构设计。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 318972528
+          name: rosedblabs/rosedb

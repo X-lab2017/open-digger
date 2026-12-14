@@ -1,0 +1,7 @@
+name: Realm
+description: A software company that specialized in mobile databases and data synchronization.
+description_zh: 曾专注于移动数据库和数据同步的软件公司。
+type: Company
+data:
+  labels:
+    - realm_core

@@ -1,0 +1,7 @@
+name: Tonbo IO
+description: A software company building data storage and compute services for cloud applications.
+description_zh: 为云应用开发数据存储和计算服务的软件公司。
+type: Company
+data:
+  labels:
+    - tonbo

@@ -9,3 +9,6 @@ meta:
     - b
     - barcelona province
   category: PROVINCE
+data:
+  labels:
+    - ':companies/nuclia'

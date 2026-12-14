@@ -2,6 +2,7 @@ name: Expensify
 type: Company
 data:
   labels:
+    - bedrock
     - expensify
   platforms:
     - name: GitHub

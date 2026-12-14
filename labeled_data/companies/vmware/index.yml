@@ -4,6 +4,7 @@ data:
   labels:
     - contour
     - harbor
+    - splinterdb
   platforms:
     - name: GitHub
       type: Code Hosting

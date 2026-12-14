@@ -1,0 +1,11 @@
+name: ExtendDB
+description: A DynamoDB-compatible API layer for multiple database backends.
+description_zh: 兼容 DynamoDB API 的数据库访问层，支持多种后端存储。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 283372552
+          name: ExtendDB

@@ -1,0 +1,11 @@
+name: TinyDB
+description: A lightweight Python document database that stores records in JSON files by default.
+description_zh: 轻量级 Python 文档数据库，默认将记录保存在 JSON 文件中。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 11380094
+          name: msiemens/tinydb

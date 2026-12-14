@@ -11,3 +11,6 @@ meta:
     - stockholm county
     - 斯德哥尔摩县
   category: COUNTY
+data:
+  labels:
+    - ':companies/hopsworks'

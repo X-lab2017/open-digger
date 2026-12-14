@@ -1,0 +1,14 @@
+name: TigerBeetle
+description: A database for financial transactions that began as a project at Coil for the Interledger ecosystem.
+description_zh: 起源于 Coil 的金融交易数据库，最初面向 Interledger 生态。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 112812516
+          name: tigerbeetle
+      repos:
+        - id: 254418044
+          name: tigerbeetle/tigerbeetle

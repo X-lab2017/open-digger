@@ -1,0 +1,11 @@
+name: TidesDB
+description: An embedded transactional key-value database with a log-structured storage engine.
+description_zh: 采用日志结构存储引擎的嵌入式事务型键值数据库。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 184959755
+          name: tidesdb

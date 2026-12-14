@@ -9,3 +9,6 @@ data:
       orgs:
         - id: 41972792
           name: etcd-io
+      repos:
+        - id: 11225014
+          name: etcd-io/etcd

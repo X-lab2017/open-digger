@@ -1,0 +1,11 @@
+name: NeuG
+description: A graph database developed by Alibaba for graph queries and data analysis in AI applications.
+description_zh: 阿里巴巴开发的图数据库，面向人工智能应用中的图查询和数据分析。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1170374747
+          name: alibaba/neug

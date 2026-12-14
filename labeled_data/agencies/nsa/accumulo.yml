@@ -1,0 +1,11 @@
+name: Apache Accumulo
+description: A distributed sorted key-value store with cell-level access controls, contributed to Apache by the US National Security Agency.
+description_zh: 美国国家安全局贡献给 Apache 的分布式有序键值存储系统，支持单元格级访问控制。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 2524488
+          name: apache/accumulo

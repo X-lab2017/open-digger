@@ -1,0 +1,14 @@
+name: Fjall
+description: An embedded key-value engine written in Rust that uses log-structured merge trees.
+description_zh: 用 Rust 编写的嵌入式键值存储引擎，采用日志结构合并树。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 156854837
+          name: fjall-rs
+      repos:
+        - id: 719588139
+          name: fjall-rs/fjall

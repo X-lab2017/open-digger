@@ -1,0 +1,11 @@
+name: Apache Drill
+description: A distributed SQL engine for querying data across files, object stores and databases without a fixed schema.
+description_zh: 分布式 SQL 查询引擎，可跨文件、对象存储和数据库查询无固定模式的数据。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 5683653
+          name: apache/drill

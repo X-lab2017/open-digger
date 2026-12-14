@@ -1,0 +1,11 @@
+name: BaseX
+description: An XML database and XQuery processor that originated at the University of Konstanz.
+description_zh: 源于康斯坦茨大学的 XML 数据库和 XQuery 处理器。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 621314
+          name: BaseXdb

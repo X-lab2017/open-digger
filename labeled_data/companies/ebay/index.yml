@@ -1,0 +1,8 @@
+name: eBay
+name_zh: 易贝
+description: An American e-commerce company operating online marketplaces.
+description_zh: 经营在线交易市场的美国电子商务公司。
+type: Company
+data:
+  labels:
+    - kylin

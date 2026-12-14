@@ -11,3 +11,6 @@ meta:
     - basel city
     - 巴塞尔城市
   category: CANTON
+data:
+  labels:
+    - ':universities/basel'

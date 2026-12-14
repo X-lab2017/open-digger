@@ -1,0 +1,11 @@
+name: libSQL
+description: A fork of SQLite started by the Turso team, then known as ChiselStrike, to support open development and replication.
+description_zh: Turso 团队（原 ChiselStrike）发起的 SQLite 分支，支持开放协作开发和数据复制。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 543276238
+          name: tursodatabase/libsql

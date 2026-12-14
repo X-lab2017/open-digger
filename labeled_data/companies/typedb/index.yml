@@ -1,0 +1,7 @@
+name: TypeDB
+description: A database software company specializing in typed data models and query languages.
+description_zh: 专注于类型化数据模型和查询语言的数据库软件公司。
+type: Company
+data:
+  labels:
+    - typedb

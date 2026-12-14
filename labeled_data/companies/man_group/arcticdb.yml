@@ -1,0 +1,11 @@
+name: ArcticDB
+description: A DataFrame database developed at Man Group for storing and querying versioned time series data.
+description_zh: 英仕曼集团开发的 DataFrame 数据库，用于存储和查询带版本的时间序列数据。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 564689243
+          name: man-group/ArcticDB

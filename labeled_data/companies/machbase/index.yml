@@ -1,0 +1,7 @@
+name: Machbase
+description: A South Korean company developing time series databases for industrial applications.
+description_zh: 为工业应用开发时序数据库的韩国公司。
+type: Company
+data:
+  labels:
+    - machbase_neo

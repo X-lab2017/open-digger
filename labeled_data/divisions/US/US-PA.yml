@@ -9,3 +9,6 @@ meta:
     - pa
     - pennsylvania state
   category: STATE
+data:
+  labels:
+    - ':universities/cmu'

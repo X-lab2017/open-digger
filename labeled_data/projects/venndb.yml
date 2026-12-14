@@ -1,0 +1,11 @@
+name: VennDB
+description: An in-memory Rust database that filters records by combining sets of matching values.
+description_zh: 用 Rust 编写的内存数据库，通过组合匹配值集合筛选记录。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 618452402
+          name: plabayo/venndb

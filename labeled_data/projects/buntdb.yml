@@ -1,0 +1,11 @@
+name: BuntDB
+description: An embedded in-memory key-value database for Go with secondary indexes and spatial queries.
+description_zh: 面向 Go 的嵌入式内存键值数据库，支持二级索引和空间查询。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 63731386
+          name: tidwall/buntdb

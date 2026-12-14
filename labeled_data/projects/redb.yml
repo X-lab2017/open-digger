@@ -1,0 +1,11 @@
+name: redb
+description: An embedded transactional key-value database written in Rust by Christopher Berner.
+description_zh: Christopher Berner 用 Rust 编写的嵌入式事务型键值数据库。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 150013328
+          name: cberner/redb

@@ -1,0 +1,11 @@
+name: ParadeDB
+description: A PostgreSQL extension developed by ParadeDB for full-text search, ranking and aggregation.
+description_zh: ParadeDB 开发的 PostgreSQL 扩展，提供全文检索、相关性排序和聚合功能。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 124464601
+          name: paradedb

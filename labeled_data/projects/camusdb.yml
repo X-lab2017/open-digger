@@ -1,0 +1,11 @@
+name: CamusDB
+description: A distributed SQL database written in C# for the .NET platform.
+description_zh: 使用 C# 编写的分布式 SQL 数据库，运行于 .NET 平台。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 432666326
+          name: camusdb/camusdb

@@ -1,0 +1,11 @@
+name: Firebird
+description: A relational database derived from the InterBase 6 source code and supported by the Firebird Foundation.
+description_zh: 源自 InterBase 6 源代码的关系型数据库，由 Firebird 基金会提供支持。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 6057940
+          name: FirebirdSQL

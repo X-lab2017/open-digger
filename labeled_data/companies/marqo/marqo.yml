@@ -1,0 +1,11 @@
+name: Marqo
+description: A search engine developed by Marqo that indexes text and images using vector embeddings.
+description_zh: Marqo 开发的搜索引擎，使用向量嵌入为文本和图像建立索引。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 520096046
+          name: marqo-ai/marqo

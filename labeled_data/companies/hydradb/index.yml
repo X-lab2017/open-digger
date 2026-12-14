@@ -1,0 +1,7 @@
+name: HydraDB
+description: A company developing graph data infrastructure for AI applications.
+description_zh: 为人工智能应用开发图数据基础设施的公司。
+type: Company
+data:
+  labels:
+    - hydradb

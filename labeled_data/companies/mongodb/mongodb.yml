@@ -1,0 +1,11 @@
+name: MongoDB
+description: A document database developed by MongoDB, originally 10gen, that supports replication and sharding.
+description_zh: MongoDB 公司（原 10gen）开发的文档数据库，支持复制和分片。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 108110
+          name: mongodb/mongo

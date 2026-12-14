@@ -2,13 +2,7 @@ name: Database - Hierarchical
 name_zh: 层次数据库
 type: Tech-1
 data:
-  platforms:
-    - name: GitHub
-      type: Code Hosting
-      repos:
-        - id: 158975124
-          name: apache/iotdb
-        - id: 160999
-          name: apache/zookeeper
-        - id: 1128123594
-          name: volcengine/OpenViking
+  labels:
+    - ':companies/bytedance/openviking'
+    - ':companies/timecho/iotdb'
+    - ':companies/yahoo/zookeeper'

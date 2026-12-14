@@ -1,0 +1,11 @@
+name: NodeDB
+description: A multi-model database from NodeDB Lab that combines graph, vector and relational queries for AI agents.
+description_zh: NodeDB Lab 开发的多模数据库，为智能体提供图、向量和关系查询。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 268709754
+          name: NodeDB-Lab

@@ -1,0 +1,11 @@
+name: HydraDB
+description: A graph database from HydraDB that stores graph data in object storage and supports Cypher queries.
+description_zh: HydraDB 开发的图数据库，使用对象存储保存图数据，支持 Cypher 查询。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 244433600
+          name: hydra-db

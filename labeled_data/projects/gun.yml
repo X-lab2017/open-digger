@@ -1,0 +1,11 @@
+name: GUN
+description: A decentralized graph database and synchronization protocol for JavaScript applications.
+description_zh: 面向 JavaScript 应用的去中心化图数据库和同步协议。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 22475123
+          name: amark/gun

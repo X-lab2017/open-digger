@@ -1,0 +1,11 @@
+name: OpenLink Virtuoso
+description: A multi-model database from OpenLink Software that combines relational data, RDF graphs and data integration.
+description_zh: OpenLink Software 开发的多模数据库，支持关系数据、RDF 图和数据集成。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 3788366
+          name: openlink/virtuoso-opensource

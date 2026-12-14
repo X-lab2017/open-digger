@@ -11,3 +11,6 @@ meta:
     - bavaria
     - 巴伐利亚州
   category: LAND
+data:
+  labels:
+    - ':universities/tum'

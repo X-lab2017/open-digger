@@ -3,45 +3,32 @@ name_zh: 宽列数据库
 type: Tech-1
 data:
   labels:
+    - ':agencies/nsa/accumulo'
     - ':companies/databricks/delta_lake'
     - ':companies/imply/druid'
     - ':companies/influxdata/influxdb'
     - ':companies/meta/cassandra'
     - ':companies/meta/prestodb'
     - ':companies/microsoft/hbase'
+    - ':companies/polarsignals/frostdb'
+    - ':companies/scylladb/scylladb'
+    - ':companies/starrocks/starrocks'
     - ':companies/victoriametrics/victoriametrics'
+    - ':foundations/apache/drill'
+    - ':institutions/cwi/monetdb'
+    - ':projects/tidesdb'
   platforms:
     - name: GitHub
       type: Code Hosting
       repos:
-        - id: 316690542
-          name: MonetDB/MonetDB
-        - id: 402945349
-          name: StarRocks/StarRocks
-        - id: 150954997
-          name: VictoriaMetrics/VictoriaMetrics
         - id: 926191450
           name: ankur-anand/unisondb
-        - id: 2524488
-          name: apache/accumulo
-        - id: 206424
-          name: apache/cassandra
-        - id: 5683653
-          name: apache/drill
-        - id: 6358188
-          name: apache/druid
-        - id: 20089857
-          name: apache/hbase
         - id: 36349344
           name: apache/trafodion
         - id: 18129915
           name: baidu/tera
-        - id: 182849188
-          name: delta-io/delta
         - id: 1584552
           name: hypertable/hypertable
-        - id: 13124802
-          name: influxdata/influxdb
         - id: 8039659
           name: kairosdb/kairosdb
         - id: 191442206
@@ -50,15 +37,7 @@ data:
           name: katehonz/barabaDB
         - id: 191676087
           name: lindb/lindb
-        - id: 473235285
-          name: polarsignals/frostdb
-        - id: 5349565
-          name: prestodb/presto
         - id: 10081109
           name: rax-maas/blueflood
-        - id: 28449431
-          name: scylladb/scylladb
         - id: 41209174
           name: strapdata/elassandra
-        - id: 872645739
-          name: tidesdb/tidesdb

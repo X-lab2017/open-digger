@@ -2,6 +2,8 @@ name: Netflix
 type: Company
 data:
   labels:
+    - dynomite
+    - evcache
     - iceberg
   platforms:
     - name: GitHub

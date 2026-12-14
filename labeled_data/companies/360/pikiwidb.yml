@@ -8,4 +8,4 @@ data:
       type: Code Hosting
       repos:
         - id: 26127968
-          name: OpenAtomFoundation/pika
+          name: OpenAtomFoundation/pikiwidb

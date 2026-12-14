@@ -1,0 +1,7 @@
+name: Launix
+description: A German provider of software development and data processing services.
+description_zh: 提供软件开发与数据处理服务的德国企业。
+type: Company
+data:
+  labels:
+    - memcp

@@ -1,0 +1,11 @@
+name: Apache Impala
+description: A distributed SQL query engine developed at Cloudera for interactive analytics on large datasets.
+description_zh: Cloudera 开发的分布式 SQL 查询引擎，用于大规模数据的交互式分析。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 56128733
+          name: apache/impala

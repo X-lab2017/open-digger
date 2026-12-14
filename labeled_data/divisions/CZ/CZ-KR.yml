@@ -31,3 +31,6 @@ meta:
     - hradec králové region
     - 赫拉德茨克拉洛韦地区
   category: REGION
+data:
+  labels:
+    - ':universities/uhk'

@@ -1,0 +1,11 @@
+name: Aerospike
+description: A distributed NoSQL database developed by Aerospike for low-latency access to data in memory and on flash storage.
+description_zh: Aerospike 开发的分布式 NoSQL 数据库，支持低延迟访问内存和闪存中的数据。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 2214313
+          name: aerospike

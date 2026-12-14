@@ -1,0 +1,11 @@
+name: FlashDB
+description: A lightweight database for embedded devices that supports key-value and time series storage.
+description_zh: 面向嵌入式设备的轻量级数据库，支持键值和时序存储。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 266515876
+          name: armink/FlashDB

@@ -1,0 +1,11 @@
+name: HyperbyteDB
+description: A time series database written in Rust that supports the InfluxDB v1 API.
+description_zh: 用 Rust 编写的时序数据库，兼容 InfluxDB v1 API。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 92673767
+          name: hyperbyte-cloud

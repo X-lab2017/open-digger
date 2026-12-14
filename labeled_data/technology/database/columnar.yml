@@ -2,11 +2,11 @@ name: Database - Columnar
 name_zh: 列式数据库
 type: Tech-1
 data:
+  labels:
+    - ':companies/yandex/clickhouse'
   platforms:
     - name: GitHub
       type: Code Hosting
       repos:
-        - id: 60246359
-          name: ClickHouse/ClickHouse
         - id: 170496871
           name: gridgain/gridgain

@@ -1,0 +1,11 @@
+name: OrioleDB
+description: A PostgreSQL storage engine initiated by Alexander Korotkov that uses undo logs for multi-version concurrency control.
+description_zh: Alexander Korotkov 发起的 PostgreSQL 存储引擎，使用回滚日志实现多版本并发控制。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 35042193
+          name: orioledb

@@ -1,0 +1,11 @@
+name: Chronicle Map
+description: A persistent, off-heap key-value store developed by Chronicle Software for JVM applications.
+description_zh: Chronicle Software 为 JVM 应用开发的堆外键值存储系统，支持数据持久化。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 21985130
+          name: OpenHFT/Chronicle-Map

@@ -1,0 +1,7 @@
+name: Marqo
+description: A software company providing multimodal search technology for e-commerce.
+description_zh: 为电子商务提供多模态搜索技术的软件公司。
+type: Company
+data:
+  labels:
+    - marqo

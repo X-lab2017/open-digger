@@ -1,0 +1,11 @@
+name: Quickwit
+description: A distributed search engine developed by Quickwit for querying logs and traces stored in object storage.
+description_zh: Quickwit 开发的分布式搜索引擎，用于查询对象存储中的日志和链路追踪数据。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 357707809
+          name: quickwit-oss/quickwit

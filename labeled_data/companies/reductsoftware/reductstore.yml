@@ -1,0 +1,11 @@
+name: ReductStore
+description: A time-indexed object store from ReductSoftware for sensor data, images and other binary data.
+description_zh: ReductSoftware 开发的按时间索引的对象存储系统，用于保存传感器数据、图像等二进制数据。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 96732293
+          name: reductstore

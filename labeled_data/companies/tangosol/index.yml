@@ -1,0 +1,7 @@
+name: Tangosol
+description: A software company that specialized in distributed caching and in-memory data management.
+description_zh: 曾专注于分布式缓存和内存数据管理的软件公司。
+type: Company
+data:
+  labels:
+    - coherence

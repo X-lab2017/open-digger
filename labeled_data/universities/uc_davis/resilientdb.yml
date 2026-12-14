@@ -1,0 +1,11 @@
+name: Apache ResilientDB
+description: A distributed ledger platform that began as a research project at the University of California, Davis.
+description_zh: 起源于加州大学戴维斯分校研究项目的分布式账本平台。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 223462217
+          name: apache/resilientdb

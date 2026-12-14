@@ -1,0 +1,11 @@
+name: Oracle Coherence
+description: A distributed in-memory data grid developed by Tangosol and later acquired by Oracle.
+description_zh: Tangosol 开发的分布式内存数据网格，后由甲骨文收购。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 242776849
+          name: oracle/coherence

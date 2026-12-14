@@ -1,0 +1,14 @@
+name: Oxia
+description: A distributed metadata store and coordination system developed by StreamNative.
+description_zh: StreamNative 开发的分布式元数据存储和协调系统。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 216569308
+          name: oxia-db
+      repos:
+        - id: 454981666
+          name: oxia-db/oxia

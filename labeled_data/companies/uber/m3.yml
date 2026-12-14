@@ -1,0 +1,11 @@
+name: M3
+description: A distributed time series platform developed at Uber for storing, aggregating and querying metrics.
+description_zh: 优步开发的分布式时序数据平台，用于存储、聚合和查询监控指标。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 19937171
+          name: m3db

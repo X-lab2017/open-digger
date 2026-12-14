@@ -1,0 +1,11 @@
+name: MapDB
+description: A Java storage library providing concurrent maps, sets and queues backed by memory or disk.
+description_zh: 提供内存或磁盘存储的并发映射、集合与队列的 Java 存储库。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 5453989
+          name: jankotek/mapdb

@@ -1,0 +1,7 @@
+name: TopK
+description: A software company providing search and retrieval infrastructure for AI applications.
+description_zh: 为人工智能应用提供搜索和检索基础设施的软件公司。
+type: Company
+data:
+  labels:
+    - topk

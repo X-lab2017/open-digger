@@ -1,0 +1,15 @@
+name: Sirius
+description: A GPU-native SQL engine developed at the University of Wisconsin–Madison with support from NVIDIA.
+description_zh: 威斯康星大学麦迪逊分校在英伟达支持下开发的 GPU 原生 SQL 引擎。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 817507312
+          name: sirius-db/sirius
+        - id: 895642547
+          name: sirius-db/sirius-db.github.io
+        - id: 1352705198
+          name: sirius-db/sirius-stats

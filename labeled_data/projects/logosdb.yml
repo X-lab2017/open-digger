@@ -1,0 +1,11 @@
+name: LogosDB
+description: An embedded database for storing and searching vectors in AI agent and retrieval applications.
+description_zh: 面向智能体和检索应用的嵌入式数据库，支持向量存储与搜索。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1210826829
+          name: jose-compu/logosdb

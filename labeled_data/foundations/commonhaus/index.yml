@@ -1,0 +1,9 @@
+name: Commonhaus Foundation
+name_zh: Commonhaus 基金会
+description: A nonprofit foundation that provides governance, legal and financial support for open source software communities.
+description_zh: 为开源软件社区提供治理、法律和财务支持的非营利基金会。
+type: Foundation
+data:
+  labels:
+    - ':companies/redhat/infinispan'
+    - slatedb

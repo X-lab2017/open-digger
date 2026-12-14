@@ -11,4 +11,5 @@ meta:
   category: STATE
 data:
   labels:
+    - ':companies/danga'
     - ':companies/puppet_labs'

@@ -1,0 +1,11 @@
+name: SylvieJS
+description: An in-memory JavaScript document database maintained as a fork of LokiJS.
+description_zh: 基于 LokiJS 独立维护的 JavaScript 内存文档数据库。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 639434928
+          name: cfu288/SylvieJS

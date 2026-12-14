@@ -1,0 +1,11 @@
+name: SlateDB
+description: An embedded key-value storage engine built on object storage and hosted by the Commonhaus Foundation.
+description_zh: 基于对象存储的嵌入式键值存储引擎，由 Commonhaus 基金会托管。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 165073571
+          name: slatedb

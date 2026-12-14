@@ -1,0 +1,8 @@
+name: French National Centre for Scientific Research
+name_zh: 法国国家科学研究中心
+description: A French public research organization supporting scientific work across disciplines.
+description_zh: 开展和支持多学科科学研究的法国公共研究机构。
+type: Institution-0
+data:
+  labels:
+    - h2gis

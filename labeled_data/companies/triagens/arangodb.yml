@@ -1,0 +1,11 @@
+name: ArangoDB
+description: A multi-model database created by triAGENS that supports documents, graphs and key-value data.
+description_zh: triAGENS 创建的多模数据库，支持文档、图和键值数据。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 5547849
+          name: arangodb

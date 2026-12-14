@@ -2,17 +2,15 @@ name: Database - Spatial
 name_zh: 空间数据库
 type: Tech-1
 data:
+  labels:
+    - ':companies/refractions_research/postgis'
+    - ':institutions/cnrs/h2gis'
+    - ':universities/asu/sedona'
   platforms:
     - name: GitHub
       type: Code Hosting
       repos:
-        - id: 34533675
-          name: apache/sedona
         - id: 93667206
           name: geomesa/geomesa-geoserver
         - id: 7171304
           name: illarionov/SpatiaLite
-        - id: 9074548
-          name: orbisgis/h2gis
-        - id: 4407129
-          name: postgis/postgis

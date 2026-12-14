@@ -1,0 +1,11 @@
+name: TopK
+description: A retrieval engine developed by TopK that combines vector search, keyword search and structured filters.
+description_zh: TopK 开发的检索引擎，结合向量搜索、关键词搜索和结构化过滤。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 187120437
+          name: topk-io

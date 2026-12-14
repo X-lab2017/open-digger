@@ -1,0 +1,11 @@
+name: H2GIS
+description: A spatial extension of the H2 database developed by the OrbisGIS team at CNRS.
+description_zh: 法国国家科学研究中心 OrbisGIS 团队开发的 H2 数据库空间扩展。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 9074548
+          name: orbisgis/h2gis

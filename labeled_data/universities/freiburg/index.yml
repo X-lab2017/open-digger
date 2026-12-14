@@ -1,0 +1,8 @@
+name: University of Freiburg
+name_zh: 弗赖堡大学
+description: A public research university in Freiburg im Breisgau, Germany.
+description_zh: 位于德国巴登-符腾堡州弗赖堡的公立研究型大学。
+type: University-0
+data:
+  labels:
+    - qlever

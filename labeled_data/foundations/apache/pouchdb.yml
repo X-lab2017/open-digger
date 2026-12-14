@@ -1,0 +1,11 @@
+name: PouchDB
+description: A JavaScript document database that works offline and synchronizes with Apache CouchDB.
+description_zh: 支持离线运行并可与 Apache CouchDB 同步的 JavaScript 文档数据库。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 714074
+          name: apache/pouchdb

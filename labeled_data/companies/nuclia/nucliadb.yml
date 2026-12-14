@@ -1,0 +1,11 @@
+name: NucliaDB
+description: A database developed by Nuclia for indexing and searching unstructured data with text and vector queries.
+description_zh: Nuclia 开发的非结构化数据索引和检索数据库，支持文本与向量查询。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 478288303
+          name: nuclia/nucliadb

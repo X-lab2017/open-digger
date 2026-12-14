@@ -1,0 +1,7 @@
+name: Arcade Data
+description: A software company specializing in multi-model databases and graph analytics.
+description_zh: 专注于多模数据库和图分析的软件公司。
+type: Company
+data:
+  labels:
+    - arcadedb

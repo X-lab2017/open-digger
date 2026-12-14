@@ -1,0 +1,7 @@
+name: Hazelcast
+description: A company providing in-memory data management and stream processing software.
+description_zh: 提供内存数据管理与流处理软件的公司。
+type: Company
+data:
+  labels:
+    - hazelcast

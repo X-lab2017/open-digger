@@ -1,0 +1,14 @@
+name: DocumentDB
+description: A PostgreSQL-based document database engine open sourced by Microsoft and contributed to the Linux Foundation.
+description_zh: 微软开源并贡献给 Linux 基金会的文档数据库引擎，基于 PostgreSQL 构建。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 204920982
+          name: documentdb
+      repos:
+        - id: 920805662
+          name: documentdb/documentdb

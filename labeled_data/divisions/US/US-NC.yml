@@ -11,4 +11,6 @@ meta:
   category: STATE
 data:
   labels:
+    - ':companies/fluree'
+    - ':companies/percona'
     - ':companies/redhat'

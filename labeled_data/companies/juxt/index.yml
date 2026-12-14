@@ -1,0 +1,7 @@
+name: JUXT
+description: A software consultancy specializing in functional programming and data systems.
+description_zh: 专注于函数式编程和数据系统的软件咨询公司。
+type: Company
+data:
+  labels:
+    - xtdb

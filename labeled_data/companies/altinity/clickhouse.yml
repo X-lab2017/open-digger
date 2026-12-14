@@ -1,0 +1,11 @@
+name: Altinity Builds for ClickHouse
+description: Altinity's distribution of ClickHouse, with tested releases and extended maintenance.
+description_zh: Altinity 基于 ClickHouse 开发的发行版，提供经测试的版本和长期维护。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 159717931
+          name: Altinity/ClickHouse

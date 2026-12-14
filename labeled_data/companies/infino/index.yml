@@ -1,0 +1,7 @@
+name: Infino AI
+description: A software company providing search and data retrieval infrastructure.
+description_zh: 提供搜索和数据检索基础设施的软件公司。
+type: Company
+data:
+  labels:
+    - infino

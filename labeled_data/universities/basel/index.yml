@@ -1,0 +1,8 @@
+name: University of Basel
+name_zh: 巴塞尔大学
+description: A public research university in Basel, Switzerland.
+description_zh: 位于瑞士巴塞尔的公立研究型大学。
+type: University-0
+data:
+  labels:
+    - polypheny

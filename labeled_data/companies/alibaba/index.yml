@@ -32,6 +32,7 @@ data:
     - modelscope
     - ms_swift
     - nacos
+    - neug
     - noslate
     - ocm
     - open_code_review
@@ -57,6 +58,7 @@ data:
     - teambition
     - vineyard
     - weex
+    - zvec
   platforms:
     - name: GitHub
       type: Code Hosting

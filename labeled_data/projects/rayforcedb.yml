@@ -1,0 +1,11 @@
+name: RayforceDB
+description: An embedded columnar database developed by Anton Kundenko in C that uses SIMD instructions for analytical queries.
+description_zh: Anton Kundenko 用 C 开发的嵌入式列式数据库，使用 SIMD 指令加速分析查询。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 605546193
+          name: RayforceDB/rayforce

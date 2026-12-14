@@ -13,3 +13,4 @@ meta:
 data:
   labels:
     - ':companies/jetbrains'
+    - ':institutions/cwi'

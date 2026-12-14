@@ -1,0 +1,11 @@
+name: Berkeley DB libdb archive
+description: An independent archive and fork of the Berkeley DB embedded key-value library.
+description_zh: 独立维护的 Berkeley DB 嵌入式键值存储库归档和分支。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 2380364
+          name: berkeleydb/libdb

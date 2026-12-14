@@ -1,0 +1,7 @@
+name: Timeplus
+description: A company providing stream processing and real-time data analytics software.
+description_zh: 提供流处理和实时数据分析软件的公司。
+type: Company
+data:
+  labels:
+    - proton

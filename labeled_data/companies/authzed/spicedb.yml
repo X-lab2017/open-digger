@@ -1,0 +1,11 @@
+name: SpiceDB
+description: An authorization database created by AuthZed to store relationships and evaluate fine-grained permissions.
+description_zh: AuthZed 创建的授权数据库，用于存储关系并执行细粒度权限检查。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 396856161
+          name: authzed/spicedb

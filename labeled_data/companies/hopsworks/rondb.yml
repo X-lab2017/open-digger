@@ -1,0 +1,11 @@
+name: RonDB
+description: A distribution of NDB Cluster developed by Hopsworks for low-latency data serving.
+description_zh: Hopsworks 开发的 NDB Cluster 发行版，面向低延迟数据服务。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 323389945
+          name: logicalclocks/rondb

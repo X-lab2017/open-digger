@@ -1,0 +1,8 @@
+name: Turso
+description: A database software company providing embedded database technology and cloud services.
+description_zh: 提供嵌入式数据库技术和云服务的数据库软件公司。
+type: Company
+data:
+  labels:
+    - libsql
+    - turso

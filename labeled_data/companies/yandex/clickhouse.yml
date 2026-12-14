@@ -8,4 +8,7 @@ data:
       type: Code Hosting
       orgs:
         - id: 54801242
-          name: clickhouse
+          name: ClickHouse
+      repos:
+        - id: 60246359
+          name: ClickHouse/ClickHouse

@@ -1,0 +1,11 @@
+name: SlothDB
+description: An experimental embedded SQL engine written in C++ that queries data in Parquet, CSV and JSON files.
+description_zh: 用 C++ 编写的实验性嵌入式 SQL 引擎，可查询 Parquet、CSV 和 JSON 文件中的数据。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1211492976
+          name: SouravRoy-ETL/slothdb

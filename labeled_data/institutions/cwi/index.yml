@@ -1,0 +1,8 @@
+name: Centrum Wiskunde & Informatica
+name_zh: 荷兰国家数学与计算机科学研究中心
+description: The Dutch national research institute for mathematics and computer science in Amsterdam.
+description_zh: 位于阿姆斯特丹的荷兰国家数学与计算机科学研究机构。
+type: Institution-0
+data:
+  labels:
+    - monetdb

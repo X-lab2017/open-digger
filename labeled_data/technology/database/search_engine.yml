@@ -4,26 +4,12 @@ type: Tech-1
 data:
   labels:
     - ':companies/amazon/opensearch'
+    - ':companies/cnet_networks/solr'
     - ':companies/elastic/elasticsearch'
+    - ':companies/manticore_software/manticore_search'
+    - ':companies/marqo/marqo'
+    - ':companies/meilisearch/meilisearch'
+    - ':companies/typesense/typesense'
     - ':companies/vespa/vespa'
     - ':foundations/apache/lucene'
-  platforms:
-    - name: GitHub
-      type: Code Hosting
-      repos:
-        - id: 341374920
-          name: apache/solr
-        - id: 507775
-          name: elastic/elasticsearch
-        - id: 95614931
-          name: manticoresoftware/manticoresearch
-        - id: 520096046
-          name: marqo-ai/marqo
-        - id: 130688011
-          name: meilisearch/meilisearch
-        - id: 79317191
-          name: typesense/typesense
-        - id: 60377070
-          name: vespa-engine/vespa
-        - id: 735981
-          name: xapian/xapian
+    - ':projects/xapian'

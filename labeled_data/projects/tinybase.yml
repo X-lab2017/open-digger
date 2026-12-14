@@ -1,0 +1,11 @@
+name: TinyBase
+description: A reactive data store and synchronization library for local-first JavaScript applications.
+description_zh: 面向本地优先 JavaScript 应用的响应式数据存储和同步库。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 443220240
+          name: tinyplex/tinybase

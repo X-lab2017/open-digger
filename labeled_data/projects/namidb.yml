@@ -1,0 +1,11 @@
+name: NamiDB
+description: An embedded graph database that stores data in object storage and supports vector and full-text search.
+description_zh: 基于对象存储的嵌入式图数据库，支持向量和全文检索。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 285520845
+          name: namidb

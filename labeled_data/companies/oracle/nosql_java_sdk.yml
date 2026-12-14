@@ -1,0 +1,11 @@
+name: Oracle NoSQL Database Java SDK
+description: Oracle's Java client library for accessing Oracle NoSQL Database and its cloud service.
+description_zh: 甲骨文开发的 Java 客户端库，用于访问 Oracle NoSQL Database 及其云服务。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 298920362
+          name: oracle/nosql-java-sdk

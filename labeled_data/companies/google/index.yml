@@ -24,6 +24,7 @@ data:
     - keras
     - knative
     - kubeflow
+    - leveldb
     - mcp_toolbox
     - opentelemetry
     - openxla

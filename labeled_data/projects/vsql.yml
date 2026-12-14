@@ -1,0 +1,11 @@
+name: vsql
+description: A relational database written in V that supports embedded use and the PostgreSQL wire protocol.
+description_zh: 使用 V 编写的关系型数据库，支持嵌入式运行和 PostgreSQL 通信协议。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 387622288
+          name: elliotchance/vsql

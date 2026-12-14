@@ -1,0 +1,11 @@
+name: Apache AsterixDB
+description: A distributed database for semi-structured data developed jointly at the University of California campuses in Irvine and Riverside.
+description_zh: 加州大学欧文分校和河滨分校共同开发的分布式半结构化数据库。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 31976266
+          name: apache/asterixdb

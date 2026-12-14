@@ -1,0 +1,11 @@
+name: RushDB
+description: A database that supports graph traversal, vector search and analytics over the same records.
+description_zh: 支持在同一组记录上进行图遍历、向量检索和分析的数据库。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 191751138
+          name: rush-db

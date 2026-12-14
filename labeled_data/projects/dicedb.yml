@@ -1,0 +1,11 @@
+name: DiceDB
+description: A key-value database based on Valkey that lets clients subscribe to changes in query results.
+description_zh: 基于 Valkey 的键值数据库，支持客户端订阅查询结果的变化。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 112580013
+          name: dicedb

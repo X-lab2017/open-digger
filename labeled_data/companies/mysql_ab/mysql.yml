@@ -1,0 +1,11 @@
+name: MySQL
+description: A relational database developed by MySQL AB and now maintained by Oracle.
+description_zh: MySQL AB 开发的关系型数据库，现由甲骨文维护。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 2452804
+          name: mysql

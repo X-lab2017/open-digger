@@ -1,0 +1,11 @@
+name: FalkorDB
+description: A graph database built by the original RedisGraph team that uses sparse matrices for graph operations.
+description_zh: RedisGraph 原团队开发的图数据库，通过稀疏矩阵实现图运算。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 140048192
+          name: FalkorDB

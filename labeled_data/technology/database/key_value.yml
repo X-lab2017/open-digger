@@ -3,21 +3,82 @@ name_zh: 键值数据库
 type: Tech-1
 data:
   labels:
+    - ':companies/360/pikiwidb'
+    - ':companies/aerospike/aerospike'
     - ':companies/apple/foundationdb'
+    - ':companies/arcade_data/arcadedb'
+    - ':companies/bitnine/agensgraph'
+    - ':companies/chronicle_software/chronicle_map'
+    - ':companies/cockroachlabs/pebble'
+    - ':companies/codenotary/immudb'
+    - ':companies/confluent/ksqldb'
+    - ':companies/couchbase/couchbase_lite_core'
+    - ':companies/danga/memcached'
+    - ':companies/dgraph/badger'
     - ':companies/dragonflydb/dragonflydb'
+    - ':companies/ebay/kylin'
+    - ':companies/eq_alpha/keydb'
+    - ':companies/google/leveldb'
     - ':companies/gridgain/ignite'
     - ':companies/gridgain/ignite3'
+    - ':companies/hazelcast/hazelcast'
+    - ':companies/hopsworks/rondb'
+    - ':companies/meitu/kvrocks'
     - ':companies/meta/cassandra'
     - ':companies/meta/prestodb'
     - ':companies/meta/rocksdb'
+    - ':companies/microsoft/faster'
+    - ':companies/microsoft/garnet'
     - ':companies/mongodb/wiredtiger'
+    - ':companies/netflix/dynomite'
+    - ':companies/netflix/evcache'
+    - ':companies/oracle/nosql_java_sdk'
+    - ':companies/pingcap/tidb'
+    - ':companies/pingcap/tikv'
+    - ':companies/pivotal/geode'
     - ':companies/ravendb/ravendb'
     - ':companies/redhat/etcd'
+    - ':companies/redhat/infinispan'
     - ':companies/redis/redis'
+    - ':companies/reductsoftware/reductstore'
     - ':companies/scylladb/scylladb'
+    - ':companies/soundcloud/prometheus'
+    - ':companies/streamnative/oxia'
+    - ':companies/stumbleupon/opentsdb'
+    - ':companies/tencent/mmkv'
+    - ':companies/tencent/tendis'
+    - ':companies/tonbo/tonbo'
+    - ':companies/triagens/arangodb'
     - ':companies/vk/tarantool'
+    - ':companies/vmware/splinterdb'
     - ':companies/yandex/ydb'
+    - ':companies/yandex/ytsaurus'
+    - ':companies/yugabyte/yugabytedb'
+    - ':companies/zope/zodb'
+    - ':foundations/commonhaus/slatedb'
     - ':foundations/linux_foundation/valkey'
+    - ':projects/bbolt'
+    - ':projects/berkeleydb_libdb'
+    - ':projects/buntdb'
+    - ':projects/camusdb'
+    - ':projects/datahike'
+    - ':projects/dicedb'
+    - ':projects/extenddb'
+    - ':projects/fjall'
+    - ':projects/flashdb'
+    - ':projects/halodb_outr'
+    - ':projects/icefiredb'
+    - ':projects/libmdbx'
+    - ':projects/mapdb'
+    - ':projects/nokv'
+    - ':projects/nutsdb'
+    - ':projects/orbitdb'
+    - ':projects/orientdb'
+    - ':projects/redb'
+    - ':projects/rosedb'
+    - ':projects/rushdb'
+    - ':projects/velarixdb'
+    - ':projects/yantrikdb'
   platforms:
     - name: GitHub
       type: Code Hosting
@@ -34,22 +95,14 @@ data:
           name: Amaury/FineDB
         - id: 17826843
           name: AntidoteDB/antidote
-        - id: 396867188
-          name: ArcadeData/arcadedb
         - id: 681142
           name: Bobris/BTDB
         - id: 1922333
           name: BohuTANG/nessDB
         - id: 8799170
           name: DevrexLabs/OrigoDB
-        - id: 1234582852
-          name: ExtendDB/extenddb
         - id: 1199943658
           name: GNS-Foundation/mobydb
-        - id: 840308148
-          name: Gifted-s/velarixdb
-        - id: 344711168
-          name: IceFireDB/IceFireDB
         - id: 3019304
           name: Incubaid/arakoon
         - id: 34406933
@@ -60,32 +113,16 @@ data:
           name: LuaDist/tokyocabinet
         - id: 7085128
           name: Nanolat/nldb
-        - id: 8103021
-          name: Netflix/EVCache
-        - id: 13484625
-          name: Netflix/dynomite
-        - id: 26127968
-          name: OpenAtomFoundation/pikiwidb
-        - id: 21985130
-          name: OpenHFT/Chronicle-Map
-        - id: 865412
-          name: OpenTSDB/opentsdb
         - id: 80648455
           name: PumpkinDB/PumpkinDB
         - id: 18409684
           name: RichardHightower/slumberdb
         - id: 31363586
           name: STSSoft/STSdb4
-        - id: 168712350
-          name: Snapchat/KeyDB
         - id: 6427744
           name: Softmotions/ejdb
         - id: 64182745
           name: SparrowDb/sparrowdb
-        - id: 149111813
-          name: Tencent/MMKV
-        - id: 321853986
-          name: Tencent/Tendis
         - id: 415886839
           name: TieredMemDB/TieredMemDB
         - id: 13677899
@@ -94,8 +131,6 @@ data:
           name: YosiSF/EinsteinDB
         - id: 96138741
           name: YottaDB/YDB
-        - id: 124315604
-          name: aerospike/aerospike-server
         - id: 116522453
           name: akrylysov/pogreb
         - id: 161674141
@@ -104,22 +139,6 @@ data:
           name: ankur-anand/unisondb
         - id: 1034637202
           name: antithesishq/valthree
-        - id: 206424
-          name: apache/cassandra
-        - id: 34839383
-          name: apache/geode
-        - id: 31006158
-          name: apache/ignite
-        - id: 202483348
-          name: apache/kvrocks
-        - id: 28738447
-          name: apache/kylin
-        - id: 114187903
-          name: apple/foundationdb
-        - id: 2649214
-          name: arangodb/arangodb
-        - id: 266515876
-          name: armink/FlashDB
         - id: 457763204
           name: avinassh/py-caskdb
         - id: 632037
@@ -130,8 +149,6 @@ data:
           name: basho/riak_kv
         - id: 88422672
           name: bergdb/bergdb
-        - id: 2380364
-          name: berkeleydb/libdb
         - id: 51290852
           name: bigchaindb/bigchaindb
         - id: 15345331
@@ -140,24 +157,12 @@ data:
           name: bytedance/terarkdb
         - id: 33275300
           name: cachelot/cachelot
-        - id: 432666326
-          name: camusdb/camusdb
         - id: 1196286
           name: cbd/edis
-        - id: 150013328
-          name: cberner/redb
         - id: 747399975
           name: chromodb/chromodb
         - id: 26826806
           name: cloudflarearchive/kyotocabinet
-        - id: 141339868
-          name: cockroachdb/pebble
-        - id: 220186120
-          name: codenotary/immudb
-        - id: 69400326
-          name: confluentinc/ksql
-        - id: 66783145
-          name: couchbase/couchbase-lite-core
         - id: 12497058
           name: couchbase/forestdb
         - id: 811881
@@ -170,16 +175,10 @@ data:
           name: deroproject/graviton
         - id: 132499340
           name: developit/histore
-        - id: 80087836
-          name: dgraph-io/badger
-        - id: 531220682
-          name: dicedb/dicedb
         - id: 3115025
           name: dlitz/resin
         - id: 789424265
           name: dmarro89/dare-db
-        - id: 437245741
-          name: dragonflydb/dragonfly
         - id: 722854801
           name: edwinkys/oasysdb
         - id: 17224514
@@ -188,32 +187,18 @@ data:
           name: engula/engula
         - id: 6768410
           name: ennorehling/ennodb
-        - id: 44061596
-          name: erthink/libmdbx
         - id: 278320002
           name: estraier/tkrzw
-        - id: 94593596
-          name: etcd-io/bbolt
-        - id: 11225014
-          name: etcd-io/etcd
-        - id: 6934395
-          name: facebook/rocksdb
         - id: 70541093
           name: facebookarchive/beringei
         - id: 74678263
           name: fanjinfei/grapheekdb
-        - id: 841059560
-          name: feichai0017/NoKV
         - id: 606800919
           name: firstbatchxyz/hollowdb
-        - id: 719588139
-          name: fjall-rs/fjall
         - id: 292049131
           name: genderev/assassin
         - id: 67936193
           name: gfredericks/quinedb
-        - id: 23405758
-          name: google/leveldb
         - id: 21800722
           name: goossaert/kingdb
         - id: 52420005
@@ -224,8 +209,6 @@ data:
           name: gstrauss/mcdb
         - id: 879526764
           name: guycipher/k4
-        - id: 3786237
-          name: hazelcast/hazelcast
         - id: 12050336
           name: hhblaze/DBreeze
         - id: 1202421
@@ -238,8 +221,6 @@ data:
           name: hydraide/hydraide
         - id: 7561862
           name: ideawu/ssdb
-        - id: 1050944
-          name: infinispan/infinispan
         - id: 15625555
           name: infoforcefeed/OlegDB
         - id: 31342455
@@ -248,8 +229,6 @@ data:
           name: isar/hive
         - id: 265390281
           name: jakekgrog/GhostDB
-        - id: 5453989
-          name: jankotek/mapdb
         - id: 3914539
           name: jbarham/cdb
         - id: 547593
@@ -272,8 +251,6 @@ data:
           name: linkedin/PalDB
         - id: 1198485229
           name: lispking/kvdb
-        - id: 323389945
-          name: logicalclocks/rondb
         - id: 438128602
           name: lotusdblabs/lotusdb
         - id: 1066389431
@@ -284,14 +261,8 @@ data:
           name: mbdavid/FileDB
         - id: 5494148
           name: mchidk/BinaryRage
-        - id: 184981
-          name: memcached/memcached
         - id: 331747853
           name: microsoft/Extensible-Storage-Engine
-        - id: 143253020
-          name: microsoft/FASTER
-        - id: 681372871
-          name: microsoft/garnet
         - id: 143239
           name: mitchellh/lightcloud
         - id: 1372117
@@ -302,22 +273,10 @@ data:
           name: nextgres/oss-haildb
         - id: 858384155
           name: nubskr/nubmq
-        - id: 160784930
-          name: nutsdb/nutsdb
         - id: 4211523
           name: oleiade/Elevator
         - id: 12106192
           name: oleiade/trousseau
-        - id: 298920362
-          name: oracle/nosql-java-sdk
-        - id: 48617634
-          name: orbitdb/orbitdb
-        - id: 7083240
-          name: orientechnologies/orientdb
-        - id: 891723751
-          name: outr/HaloDB
-        - id: 454981666
-          name: oxia-db/oxia
         - id: 606125384
           name: paypal/junodb
         - id: 6714651
@@ -326,32 +285,18 @@ data:
           name: photondb/photondb
         - id: 37285717
           name: pilgr/Paper
-        - id: 41986369
-          name: pingcap/tidb
         - id: 12843155
           name: pmwkaa/sophia
         - id: 411333835
           name: prakis/keyval
-        - id: 5349565
-          name: prestodb/presto
-        - id: 6838921
-          name: prometheus/prometheus
         - id: 1001530708
           name: raptodb/rapto
-        - id: 542714
-          name: ravendb/ravendb
         - id: 10081109
           name: rax-maas/blueflood
-        - id: 156018
-          name: redis/redis
-        - id: 441299511
-          name: reductstore/reductstore
         - id: 210997817
           name: redwood/redwood
         - id: 494545073
           name: reesporte/bugfruit
-        - id: 116407410
-          name: replikativ/datahike
         - id: 76373812
           name: rescrv/Consus
         - id: 3493103
@@ -364,10 +309,6 @@ data:
           name: robmerrell/hipsterdb
         - id: 345739
           name: roma/roma
-        - id: 318972528
-          name: rosedblabs/rosedb
-        - id: 903680048
-          name: rush-db/rushdb
         - id: 779811016
           name: sabledb-io/sabledb
         - id: 34056205
@@ -378,20 +319,14 @@ data:
           name: scalaris-team/scalaris
         - id: 715589
           name: scalien/scaliendb
-        - id: 28449431
-          name: scylladb/scylladb
         - id: 1499938
           name: shino/kai
         - id: 121126549
           name: simerplaha/SwayDB
-        - id: 57401138
-          name: skaiworldwide-oss/agensgraph
         - id: 942380667
           name: sklad-dev/Sklad
         - id: 276042304
           name: skytable/skytable
-        - id: 777912773
-          name: slatedb/slatedb
         - id: 49401416
           name: spacejam/sled
         - id: 462329984
@@ -412,12 +347,8 @@ data:
           name: surrealdb/echodb
         - id: 22761491
           name: symisc/unqlite
-        - id: 911980
-          name: tarantool/tarantool
         - id: 426652249
           name: thetarby/helindb
-        - id: 63731386
-          name: tidwall/buntdb
         - id: 1023788092
           name: tidwall/pogocache
         - id: 64404140
@@ -426,43 +357,25 @@ data:
           name: tidwall/summitdb
         - id: 184227406
           name: tikv/agatedb
-        - id: 48833910
-          name: tikv/tikv
         - id: 3114475
           name: tomp2p/TomP2P
-        - id: 828742634
-          name: tonbo-io/tonbo
         - id: 18800032
           name: tonsky/datascript
         - id: 274611759
           name: topling/toplingdb
         - id: 223895357
           name: tuxmonk/pupdb
-        - id: 775743011
-          name: valkey-io/valkey
         - id: 179588377
           name: vinniefalco/NuDB
-        - id: 385356389
-          name: vmware/splinterdb
         - id: 879826699
           name: voidDB/voidDB
         - id: 214605
           name: voldemort/voldemort
         - id: 30828379
           name: willemt/pearldb
-        - id: 2944302
-          name: wiredtiger/wiredtiger
         - id: 20433978
           name: xtreemfs/babudb
         - id: 137792810
           name: yahoo/HaloDB
-        - id: 1164482810
-          name: yantrikos/yantrikdb
         - id: 9048279
           name: yinqiwen/ardb
-        - id: 574588439
-          name: ytsaurus/ytsaurus
-        - id: 105944401
-          name: yugabyte/yugabyte-db
-        - id: 7357595
-          name: zopefoundation/ZODB

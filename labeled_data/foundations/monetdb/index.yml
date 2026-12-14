@@ -1,0 +1,8 @@
+name: MonetDB Foundation
+name_zh: MonetDB 基金会
+description: An independent nonprofit organization that supports development and community governance of the MonetDB database.
+description_zh: 支持 MonetDB 数据库开发与社区治理的独立非营利组织。
+type: Foundation
+data:
+  labels:
+    - ':institutions/cwi/monetdb'

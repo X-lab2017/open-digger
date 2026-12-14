@@ -1,0 +1,14 @@
+name: AlaSQL
+description: A JavaScript SQL engine for querying in-memory data in browsers and Node.js.
+description_zh: 用于在浏览器和 Node.js 中查询内存数据的 JavaScript SQL 引擎。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 18397742
+          name: AlaSQL
+      repos:
+        - id: 25780780
+          name: AlaSQL/alasql

@@ -1,0 +1,7 @@
+name: EQ Alpha Technology
+description: A Canadian software company specializing in in-memory database technology.
+description_zh: 专注于内存数据库技术的加拿大软件公司。
+type: Company
+data:
+  labels:
+    - keydb

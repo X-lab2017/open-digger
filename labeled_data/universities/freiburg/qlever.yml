@@ -1,0 +1,14 @@
+name: QLever
+description: An RDF graph database and SPARQL query engine developed by the University of Freiburg's Algorithms and Data Structures group.
+description_zh: 弗赖堡大学算法与数据结构团队开发的 RDF 图数据库和 SPARQL 查询引擎。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 27594187
+          name: ad-freiburg/qlever
+      orgs:
+        - id: 207557392
+          name: qlever-dev

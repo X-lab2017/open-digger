@@ -4,9 +4,11 @@ type: Company
 data:
   labels:
     - cubesandbox
+    - mmkv
     - opencloudos
     - opentenbase
     - ozone
+    - tendis
     - tkestack
     - tobudos
     - weknora

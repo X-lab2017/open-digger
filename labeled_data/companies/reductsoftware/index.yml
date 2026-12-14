@@ -1,0 +1,7 @@
+name: ReductSoftware
+description: A German software company specializing in storage for industrial and robotics data.
+description_zh: 专注于工业和机器人数据存储的德国软件公司。
+type: Company
+data:
+  labels:
+    - reductstore

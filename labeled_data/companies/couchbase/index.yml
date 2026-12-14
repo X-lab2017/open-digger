@@ -1,6 +1,9 @@
 name: Couchbase
 type: Company
 data:
+  labels:
+    - bleve
+    - couchbase_lite_core
   platforms:
     - name: GitHub
       type: Code Hosting

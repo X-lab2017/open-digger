@@ -1,0 +1,11 @@
+name: DefraDB
+description: A peer-to-peer document database developed by Source Network for distributed applications.
+description_zh: Source Network 为分布式应用开发的点对点文档数据库。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 192631273
+          name: sourcenetwork/defradb

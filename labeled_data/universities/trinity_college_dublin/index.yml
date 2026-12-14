@@ -1,0 +1,8 @@
+name: Trinity College Dublin
+name_zh: 都柏林圣三一大学
+description: A research university in Dublin, Ireland.
+description_zh: 位于爱尔兰都柏林的研究型大学。
+type: University-0
+data:
+  labels:
+    - terminusdb

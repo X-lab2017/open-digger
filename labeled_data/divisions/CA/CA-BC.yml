@@ -12,3 +12,6 @@ meta:
     - colombie-britannique province
     - 不列颠哥伦比亚省
   category: PROVINCE
+data:
+  labels:
+    - ':companies/refractions_research'
