@@ -7,7 +7,7 @@ import getConfig from '../config';
 export interface Task {
   cron: string;
   singleInstance: boolean;
-  callback: (date: Date | 'manual' | 'init') => Promise<void>;
+  callback: (date: Date | 'manual' | 'init', args?: string[]) => Promise<void>;
 }
 
 (async () => {
@@ -41,9 +41,10 @@ export interface Task {
     }
     logger.info(`Manually run task: ${normalizedName}`);
     try {
-      await task.callback('manual');
+      await task.callback('manual', process.argv.slice(3));
       logger.info(`Task ${normalizedName} finished.`);
     } catch (e) {
+      process.exitCode = 1;
       logger.error(`Error on running ${normalizedName}, e=${e}`);
     }
     return;

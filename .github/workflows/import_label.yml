@@ -1,6 +1,7 @@
-name: Import labels and publish leaderboard
+name: Import labels and publish leaderboard and label metrics
 
 on:
+  workflow_dispatch:
   push:
     branches: [ master ]
     paths:
@@ -10,18 +11,23 @@ permissions:
   contents: read
 
 concurrency:
-  group: import-label-and-publish-leaderboard
-  cancel-in-progress: false
+  group: ${{ github.ref == 'refs/heads/master' && 'import-label-and-publish-leaderboard' || github.run_id }}
+  cancel-in-progress: true
+
+env:
+  CLICKHOUSE_REQUEST_TIMEOUT: '600000'
 
 jobs:
   import-label-to-database:
+    if: github.ref == 'refs/heads/master'
     runs-on: ubuntu-latest
     timeout-minutes: 120
-    env:
-      CLICKHOUSE_REQUEST_TIMEOUT: '600000'
+    outputs:
+      revision: ${{ steps.checkout.outputs.commit }}
 
     steps:
       - uses: actions/checkout@v4
+        id: checkout
         with:
           # A queued or rerun job should publish the current master branch.
           ref: ${{ github.ref }}
@@ -42,13 +48,41 @@ jobs:
           CLICKHOUSE_USERNAME: ${{ secrets.CLICKHOUSE_USERNAME }}
           CLICKHOUSE_PASSWORD: ${{ secrets.CLICKHOUSE_PASSWORD }}
         run: npm run import-label-to-database
-      - name: Generate LeaderboardNext data
+
+  publish:
+    needs: import-label-to-database
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      matrix:
+        target: [leaderboard, labels]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.import-label-to-database.outputs.revision }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+        env:
+          npm_config_onnxruntime_node_install_cuda: skip
+      - run: npm run build
+      - name: Generate ${{ matrix.target }} data
         env:
           CLICKHOUSE_URL: ${{ secrets.CLICKHOUSE_URL }}
           CLICKHOUSE_USERNAME: ${{ secrets.CLICKHOUSE_USERNAME }}
           CLICKHOUSE_PASSWORD: ${{ secrets.CLICKHOUSE_PASSWORD }}
           TZ: Asia/Shanghai
-        run: node lib/scripts/leaderboardNext.js
+          LABEL_EXPORT_PATH: ${{ runner.temp }}/label-export
+        run: |
+          if [[ "${{ matrix.target }}" == labels ]]; then
+            node --max-old-space-size=6144 lib/cron/index.js monthlyExport --labels-only
+          else
+            node lib/scripts/leaderboardNext.js
+          fi
       - name: Install ossutil
         working-directory: ${{ runner.temp }}
         run: |
@@ -61,14 +95,15 @@ jobs:
           chmod +x "$package/ossutil"
           echo "$RUNNER_TEMP/$package" >> "$GITHUB_PATH"
       - name: Publish leaderboard to OSS
+        if: matrix.target == 'leaderboard'
         env:
-          OSS_REGION: ${{ vars.OSS_REGION }}
-          OSS_BUCKET: ${{ vars.OSS_BUCKET }}
+          OSS_REGION: ${{ vars.OSS_REGION || secrets.OSS_REGION }}
+          OSS_BUCKET: ${{ vars.OSS_BUCKET || secrets.OSS_BUCKET }}
           OSS_ACCESS_KEY_ID: ${{ secrets.OSS_ACCESS_KEY_ID }}
           OSS_ACCESS_KEY_SECRET: ${{ secrets.OSS_ACCESS_KEY_SECRET }}
         run: |
-          : "${OSS_REGION:?Set the OSS_REGION Actions variable}"
-          : "${OSS_BUCKET:?Set the OSS_BUCKET Actions variable}"
+          : "${OSS_REGION:?Set the OSS_REGION Actions variable or secret}"
+          : "${OSS_BUCKET:?Set the OSS_BUCKET Actions variable or secret}"
           : "${OSS_ACCESS_KEY_ID:?Set the OSS_ACCESS_KEY_ID Actions secret}"
           : "${OSS_ACCESS_KEY_SECRET:?Set the OSS_ACCESS_KEY_SECRET Actions secret}"
           source_dir=./local_files/open_leaderboard_next
@@ -77,3 +112,22 @@ jobs:
           test -n "$(find "$source_dir" -name data.json -type f -print -quit)"
           ossutil sync "$source_dir/" "$destination/" --force --exclude 'meta.json' --cache-control no-cache
           ossutil cp "$source_dir/meta.json" "$destination/meta.json" --force --cache-control no-cache
+
+      - name: Publish label metrics and metadata to OSS
+        if: matrix.target == 'labels'
+        env:
+          OSS_REGION: ${{ vars.OSS_LABEL_REGION || secrets.OSS_LABEL_REGION || vars.OSS_REGION || secrets.OSS_REGION }}
+          OSS_BUCKET: ${{ vars.OSS_LABEL_BUCKET || secrets.OSS_LABEL_BUCKET || 'open-digger-oss' }}
+          OSS_ACCESS_KEY_ID: ${{ secrets.OSS_ACCESS_KEY_ID }}
+          OSS_ACCESS_KEY_SECRET: ${{ secrets.OSS_ACCESS_KEY_SECRET }}
+        run: |
+          : "${OSS_REGION:?Set the OSS_LABEL_REGION or OSS_REGION Actions variable or secret}"
+          : "${OSS_ACCESS_KEY_ID:?Set the OSS_ACCESS_KEY_ID Actions secret}"
+          : "${OSS_ACCESS_KEY_SECRET:?Set the OSS_ACCESS_KEY_SECRET Actions secret}"
+          source_dir="$RUNNER_TEMP/label-export"
+          for file in meta.json openrank.json activity.json; do
+            test -n "$(find "$source_dir" -type f -name "$file" -size +0c -print -quit)"
+          done
+          for dir in "$source_dir"/*/; do
+            ossutil sync "$dir" "oss://$OSS_BUCKET/$(basename "$dir")/" --force --cache-control no-cache
+          done
