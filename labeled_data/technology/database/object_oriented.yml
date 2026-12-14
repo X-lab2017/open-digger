@@ -73,8 +73,6 @@ data:
           name: morecraf/Siaqodb
         - id: 242776849
           name: oracle/coherence
-        - id: 79901405
-          name: objectbox/objectbox-java
         - id: 7083240
           name: orientechnologies/orientdb
         - id: 37285717
