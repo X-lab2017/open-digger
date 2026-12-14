@@ -15,7 +15,7 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  CLICKHOUSE_REQUEST_TIMEOUT: '600000'
+  CLICKHOUSE_REQUEST_TIMEOUT: '400000000'
 
 jobs:
   import-label-to-database:
@@ -75,6 +75,8 @@ jobs:
           CLICKHOUSE_URL: ${{ secrets.CLICKHOUSE_URL }}
           CLICKHOUSE_USERNAME: ${{ secrets.CLICKHOUSE_USERNAME }}
           CLICKHOUSE_PASSWORD: ${{ secrets.CLICKHOUSE_PASSWORD }}
+          CLICKHOUSE_HTTP_PROGRESS_INTERVAL_MS: '10000'
+          CLICKHOUSE_READ_RETRIES: '3'
           TZ: Asia/Shanghai
           LABEL_EXPORT_PATH: ${{ runner.temp }}/label-export
         run: |

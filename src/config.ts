@@ -15,6 +15,12 @@ let config = {
       password: process.env.CLICKHOUSE_PASSWORD ?? '',
       database: process.env.CLICKHOUSE_DATABASE ?? 'opensource',
       request_timeout: Number(process.env.CLICKHOUSE_REQUEST_TIMEOUT ?? 30_000),
+      ...(process.env.CLICKHOUSE_HTTP_PROGRESS_INTERVAL_MS && {
+        clickhouse_settings: {
+          send_progress_in_http_headers: 1 as const,
+          http_headers_progress_interval_ms: process.env.CLICKHOUSE_HTTP_PROGRESS_INTERVAL_MS,
+        },
+      }),
     },
     neo4j: {
       url: process.env.NEO4J_URL ?? 'neo4j://localhost',

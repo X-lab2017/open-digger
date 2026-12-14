@@ -1,6 +1,7 @@
-import { ClickHouseClient, createClient, Row } from '@clickhouse/client';
+import { ClickHouseClient, createClient } from '@clickhouse/client';
 import getConfig from '../config';
 import { Readable } from 'stream';
+import { readWithRetry } from './clickhouseRead';
 
 let _client: ClickHouseClient;
 
@@ -18,39 +19,20 @@ export async function getNewClient() {
   return createClient((await getConfig()).db.clickhouse);
 }
 
+function executeQuery<T>(q: string, options: any, onRow?: (row: T) => void) {
+  const params = { query: q, format: 'JSONCompactEachRow', ...options };
+  return readWithRetry<T>(params.query, async () => {
+    const result = await (await getClient()).query(params);
+    return result.stream<T>();
+  }, Number(process.env.CLICKHOUSE_READ_RETRIES ?? 0), onRow);
+}
+
 export async function query<T = any[]>(q: string, options: any = {}): Promise<T[]> {
-  const result: T[] = [];
-  await queryStream(q, row => result.push(row), options);
-  return result;
+  return executeQuery<T>(q, options);
 }
 
 export async function queryStream<T = any>(q: string, onRow: (row: T) => void, options: any = {}): Promise<void> {
-  return new Promise(async (resolve, reject) => {
-    let settled = false;
-    const settle = (fn: () => void) => {
-      if (!settled) { settled = true; fn(); }
-    };
-    try {
-      const resultSet = await (await getClient()).query({ query: q, format: 'JSONCompactEachRow', ...options });
-      const stream: any = resultSet.stream();
-      stream.on('data', (rows: Row[]) => {
-        try {
-          rows.forEach(row => onRow(row.json()));
-        } catch (e) {
-          stream.destroy();
-          settle(() => reject(e));
-        }
-      });
-      stream.on('end', () => settle(() => resolve()));
-      stream.on('error', (err: any) => {
-        console.error(`Query stream error: ${err}`);
-        settle(() => reject(err));
-      });
-    } catch (e) {
-      console.error(`Caught error ${e} while query: ${q}`);
-      settle(() => reject(e));
-    }
-  });
+  await executeQuery(q, options, onRow);
 }
 
 export async function insertRecords(records: any[], table: string) {
