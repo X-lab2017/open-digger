@@ -268,10 +268,10 @@ FROM
     SUM(open_pull) AS open_pull,
     SUM(review_comment) AS review_comment,
     SUM(merged_pull) AS merged_pull
-    ${developerDetail === true ? `, arraySlice(arraySort(x -> -tupleElement(x, 2), groupArray(tuple(
-      actor_login, ROUND(activity, 2), events.actor_id, actor_platform,
-      events.open_issue, events.issue_comment, events.open_pull, events.review_comment, events.merged_pull
-    ))), 1, 100) AS details` : ''}
+    ${developerDetail === true ? `, arrayMap(x -> x.2, groupArraySorted(100)(tuple(
+      -ROUND(activity, 2), tuple(actor_login, ROUND(activity, 2), events.actor_id, actor_platform,
+        events.open_issue, events.issue_comment, events.open_pull, events.review_comment, events.merged_pull)
+    ))) AS details` : ''}
   FROM
   (
     SELECT
@@ -293,7 +293,12 @@ FROM
 GROUP BY id, platform
 ${getOutterOrderAndLimit(config, 'activity')}`;
 
-  const result: any = await clickhouse.query(sql);
+  // Label exports aggregate many years of per-repository, per-actor monthly states.
+  // Spill early so concurrent leaderboard queries have room to run.
+  const exportSettings = config.groupBy && config.groupBy !== 'org' && config.groupBy !== 'repo' && developerDetail
+    ? { clickhouse_settings: { max_bytes_before_external_group_by: '4294967296', max_threads: 6 } }
+    : {};
+  const result: any = await clickhouse.query(sql, exportSettings);
   return processQueryResult(result, ['activity', 'participants', 'issue_comment', 'open_issue', 'open_pull', 'review_comment', 'merged_pull', 'details']);
 }
 
