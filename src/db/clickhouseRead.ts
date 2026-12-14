@@ -1,4 +1,17 @@
+import { ClickHouseError } from '@clickhouse/client';
+
 const transientErrors = new Set(['ETIMEDOUT', 'ECONNRESET', 'EPIPE', 'EAI_AGAIN', 'ERR_STREAM_PREMATURE_CLOSE']);
+
+// After HTTP headers have been sent, ClickHouse can encode a server exception
+// as the last JSONCompactEachRow or JSONEachRow record of a successful response.
+function checkServerException(value: unknown) {
+  const message = Array.isArray(value)
+    ? value.length === 1 && value[0]
+    : value && typeof value === 'object' && 'exception' in value && Object.keys(value).length === 1 && value.exception;
+  if (typeof message !== 'string') return;
+  const match = /^Code: (\d+)\. DB::Exception: /.exec(message);
+  if (match) throw new ClickHouseError({ code: match[1], message });
+}
 
 export async function readWithRetry<T>(
   sql: string,
@@ -15,11 +28,13 @@ export async function readWithRetry<T>(
     try {
       for await (const rows of await request()) {
         for (const row of rows) {
+          const value = row.json();
+          checkServerException(value);
           if (onRow) {
             delivered = true;
-            onRow(row.json());
+            onRow(value);
           } else {
-            result.push(row.json());
+            result.push(value);
           }
         }
       }

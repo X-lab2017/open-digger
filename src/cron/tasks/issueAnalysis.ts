@@ -7,40 +7,18 @@ import {
   positiveInteger, positiveNumber, probability, requireAnswer, resolveDecisionConfig,
   runDecisionWorkers, scoreLevel, validateDecisionConfig,
 } from '../decisionModel';
+import {
+  CandidateConfig, FAILURE_TABLE, InputIssue, loadIssueCandidates, RESULT_TABLE, SourceScope,
+} from '../issueCandidates';
 
-const RESULT_TABLE = 'issue_info';
 const LEGACY_RESULT_TABLE = 'issue_info_legacy';
-const FAILURE_TABLE = 'issue_analysis_failures';
 const TASK_CONFIG_KEY = 'issueAnalysis';
 const NEXT_RUN_SAFETY_MS = 5 * 60 * 1000;
 
-type SourceScope = 'label' | 'export_repo';
-
-interface IssueAnalysisConfig extends DecisionConfig {
-  candidateBatchSize: number;
+interface IssueAnalysisConfig extends DecisionConfig, CandidateConfig {
   maxRunSeconds: number;
   insertBatchSize: number;
-  maxIssueFailures: number;
-  maxBodyChars: number;
-  maxReadmeChars: number;
-  maxDescriptionChars: number;
-  maxTopics: number;
   hostileThreshold: number;
-}
-
-interface InputIssue {
-  id: number;
-  platform: string;
-  repoId: number;
-  repoName: string;
-  number: number;
-  title: string;
-  body: string;
-  labels: string[];
-  repoDescription: string;
-  repoReadme: string;
-  repoTopics: string[];
-  sourceScope: SourceScope;
 }
 
 interface OutputIssue {
@@ -259,82 +237,6 @@ const migrateAndCreateTables = async (): Promise<void> => {
     SETTINGS index_granularity = 8192`);
 };
 
-const buildCandidateQuery = (
-  scope: SourceScope,
-  config: IssueAnalysisConfig,
-  hasRepoInfo: boolean,
-): string => {
-  const scopeCondition = scope === 'label'
-    ? `(platform, issue_id) IN (SELECT platform, id FROM issues_with_label)`
-    : `(platform, repo_id) IN (SELECT platform, id FROM export_repo)`;
-
-  const repoCte = hasRepoInfo ? `
-    WITH repo_latest AS
-    (
-      SELECT
-        platform,
-        id,
-        argMax(description, updated_at) AS description,
-        argMax(readme_text, updated_at) AS readme_text,
-        argMax(topics, updated_at) AS topics
-      FROM repo_info
-      GROUP BY platform, id
-      HAVING argMax(status, updated_at) = 'normal'
-    )` : '';
-
-  const repoColumns = hasRepoInfo ? `
-      substring(ifNull(repo.description, ''), 1, ${config.maxDescriptionChars}) AS repo_description,
-      substring(ifNull(repo.readme_text, ''), 1, ${config.maxReadmeChars}) AS repo_readme,
-      arraySlice(ifNull(repo.topics, []), 1, ${config.maxTopics}) AS repo_topics` : `
-      '' AS repo_description,
-      '' AS repo_readme,
-      [] AS repo_topics`;
-
-  const repoJoin = hasRepoInfo
-    ? 'LEFT JOIN repo_latest AS repo ON issue.platform = repo.platform AND issue.selected_repo_id = repo.id'
-    : '';
-
-  return `${repoCte}
-    SELECT
-      issue.platform,
-      issue.id,
-      issue.selected_repo_id AS repo_id,
-      issue.repo_name,
-      issue.issue_number,
-      issue.title,
-      issue.body,
-      issue.labels,
-      ${repoColumns}
-    FROM
-    (
-      SELECT
-        platform,
-        issue_id AS id,
-        argMax(repo_id, created_at) AS selected_repo_id,
-        argMax(repo_name, created_at) AS repo_name,
-        argMax(issue_number, created_at) AS issue_number,
-        argMax(issue_title, created_at) AS title,
-        substring(argMax(body, created_at), 1, ${config.maxBodyChars}) AS body,
-        argMax(\`issue_labels.name\`, created_at) AS labels
-      FROM events
-      WHERE type = 'IssuesEvent'
-        AND action = 'opened'
-        AND created_at >= '2020-01-01 00:00:00'
-        AND ${scopeCondition}
-        AND (platform, issue_id) NOT IN (SELECT platform, id FROM ${RESULT_TABLE})
-        AND (platform, issue_id) NOT IN
-        (
-          SELECT platform, id
-          FROM ${FAILURE_TABLE}
-          GROUP BY platform, id
-          HAVING count() >= ${config.maxIssueFailures}
-        )
-      GROUP BY platform, issue_id
-      LIMIT ${config.candidateBatchSize}
-    ) AS issue
-    ${repoJoin}`;
-};
-
 const getCandidates = async (
   config: IssueAnalysisConfig,
   deadline: number,
@@ -344,27 +246,7 @@ const getCandidates = async (
   const hasLabelView = await tableExists('issues_with_label');
   if (!hasRepoInfo) logger.warn('repo_info does not exist; repository context will be empty.');
 
-  const queryScope = async (scope: SourceScope): Promise<InputIssue[]> => {
-    const remainingSeconds = Math.floor((deadline - Date.now()) / 1000);
-    if (remainingSeconds <= 0) throw new DeadlineReachedError('Deadline reached before loading candidates.');
-    const rows = await query(buildCandidateQuery(scope, config, hasRepoInfo), {
-      clickhouse_settings: { max_execution_time: remainingSeconds },
-    });
-    return rows.map(row => ({
-      platform: String(row[0]),
-      id: Number(row[1]),
-      repoId: Number(row[2]),
-      repoName: String(row[3] ?? ''),
-      number: Number(row[4]),
-      title: String(row[5] ?? ''),
-      body: String(row[6] ?? ''),
-      labels: Array.isArray(row[7]) ? row[7].map(String) : [],
-      repoDescription: String(row[8] ?? ''),
-      repoReadme: String(row[9] ?? ''),
-      repoTopics: Array.isArray(row[10]) ? row[10].map(String) : [],
-      sourceScope: scope,
-    }));
-  };
+  const queryScope = (scope: SourceScope) => loadIssueCandidates(scope, config, hasRepoInfo, deadline);
 
   if (hasLabelView) {
     const labelIssues = await queryScope('label');

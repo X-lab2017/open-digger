@@ -46,6 +46,19 @@ describe('ClickHouse export read retries', () => {
     assert.deepStrictEqual(received, [1]);
   });
 
+  it('reports server exceptions embedded in either JSON stream format before delivering them', async () => {
+    const message = 'Code: 241. DB::Exception: memory limit exceeded (MEMORY_LIMIT_EXCEEDED)';
+    for (const exception of [[message], { exception: message }]) {
+      const received: unknown[] = [];
+      const request = async () => (async function* () {
+        yield [{ json: () => [1] }, { json: () => exception }];
+      })();
+      await assert.rejects(readWithRetry<unknown>('SELECT 1', request, 3, value => received.push(value)),
+        { code: '241', message });
+      assert.deepStrictEqual(received, [[1]]);
+    }
+  });
+
   it('does not retry writes, disabled retries or database errors', async () => {
     const failure = Object.assign(new Error('Syntax error'), { code: '62' });
     for (const [sql, retries, error] of [
