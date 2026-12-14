@@ -1,0 +1,7 @@
+name: StumbleUpon
+description: An internet company that operated a web content discovery and recommendation service.
+description_zh: 曾运营网络内容发现与推荐服务的互联网公司。
+type: Company
+data:
+  labels:
+    - opentsdb

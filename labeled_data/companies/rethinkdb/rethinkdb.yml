@@ -1,0 +1,11 @@
+name: RethinkDB
+description: A document database developed by RethinkDB that streams query results to applications as data changes.
+description_zh: RethinkDB 公司开发的文档数据库，可在数据变化时向应用推送查询结果。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 1229647
+          name: rethinkdb

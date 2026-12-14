@@ -1,0 +1,8 @@
+name: 4Paradigm
+name_zh: 第四范式
+description: A Chinese technology company providing enterprise AI software and services.
+description_zh: 提供企业人工智能软件和服务的中国科技公司。
+type: Company
+data:
+  labels:
+    - openmldb

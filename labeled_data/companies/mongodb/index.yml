@@ -2,6 +2,7 @@ name: MongoDB
 type: Company
 data:
   labels:
+    - mongodb
     - wiredtiger
   platforms:
     - name: GitHub

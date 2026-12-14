@@ -9,3 +9,6 @@ data:
       orgs:
         - id: 6882181
           name: prestodb
+      repos:
+        - id: 5349565
+          name: prestodb/presto

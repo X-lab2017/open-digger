@@ -1,0 +1,7 @@
+name: Canonical
+description: A software company providing Linux distributions, cloud infrastructure and enterprise support.
+description_zh: 提供 Linux 发行版、云基础设施和企业支持的软件公司。
+type: Company
+data:
+  labels:
+    - dqlite

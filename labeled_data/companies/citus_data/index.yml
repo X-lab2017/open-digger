@@ -1,0 +1,7 @@
+name: Citus Data
+description: A database software company specializing in distributed PostgreSQL systems.
+description_zh: 专注于分布式 PostgreSQL 系统的数据库软件公司。
+type: Company
+data:
+  labels:
+    - citus

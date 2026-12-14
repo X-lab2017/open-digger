@@ -3,6 +3,7 @@ name_zh: 美国国家安全局
 type: Agency-0
 data:
   labels:
+    - accumulo
     - nifi
   platforms:
     - name: GitHub

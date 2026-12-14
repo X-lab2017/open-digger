@@ -1,0 +1,11 @@
+name: MemCP
+description: A column-oriented SQL database from Launix that combines transaction processing, search and analytics.
+description_zh: Launix 开发的列式 SQL 数据库，结合事务处理、搜索和分析。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 591417438
+          name: launix-de/memcp

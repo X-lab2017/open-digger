@@ -4,6 +4,8 @@ data:
   labels:
     - koog
     - kotlin
+    - xodus
+    - youtrackdb
   platforms:
     - name: GitHub
       type: Code Hosting

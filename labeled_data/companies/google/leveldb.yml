@@ -1,0 +1,11 @@
+name: LevelDB
+description: An embedded library developed at Google for storing ordered key-value pairs on disk.
+description_zh: 谷歌开发的嵌入式存储库，用于在磁盘上保存有序键值对。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 23405758
+          name: google/leveldb

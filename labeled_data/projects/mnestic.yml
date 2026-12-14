@@ -1,0 +1,11 @@
+name: mnestic
+description: An independently maintained fork of CozoDB that uses Datalog for relational, graph and vector queries.
+description_zh: 独立维护的 CozoDB 分支，使用 Datalog 执行关系、图和向量查询。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1254385987
+          name: shuruheel/mnestic

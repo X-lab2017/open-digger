@@ -9,3 +9,6 @@ data:
       orgs:
         - id: 92418439
           name: ApsaraDB
+      repos:
+        - id: 370529505
+          name: polardb/PolarDB-for-PostgreSQL

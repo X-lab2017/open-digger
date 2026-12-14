@@ -3,24 +3,28 @@ name_zh: 面向对象数据库
 type: Tech-1
 data:
   labels:
+    - ':companies/arcade_data/arcadedb'
+    - ':companies/authzed/spicedb'
     - ':companies/databricks/neon'
+    - ':companies/log2n/typhon'
     - ':companies/naver/cubrid'
+    - ':companies/realm/realm_core'
+    - ':companies/tangosol/coherence'
+    - ':companies/zope/zodb'
+    - ':projects/mapdb'
+    - ':projects/orientdb'
   platforms:
     - name: GitHub
       type: Code Hosting
       repos:
         - id: 37905036
           name: Alachisoft/TayzGrid
-        - id: 396867188
-          name: ArcadeData/arcadedb
         - id: 681142
           name: Bobris/BTDB
         - id: 329729926
           name: CondensationDB/Condensation-java
         - id: 8799170
           name: DevrexLabs/OrigoDB
-        - id: 366298992
-          name: Log2n-io/Typhon
         - id: 1244027
           name: ModeShape/modeshape
         - id: 1040715058
@@ -37,8 +41,6 @@ data:
           name: apache/jackrabbit
         - id: 246343828
           name: atoti/atoti
-        - id: 396856161
-          name: authzed/spicedb
         - id: 95070401
           name: devrexlabs/memstate
         - id: 15001136
@@ -57,8 +59,6 @@ data:
           name: goshawkdb/server
         - id: 204261394
           name: iboxdb/db4o-gpl
-        - id: 5453989
-          name: jankotek/mapdb
         - id: 37340459
           name: jayhopeter/NDatabase
         - id: 1776883
@@ -71,21 +71,13 @@ data:
           name: mateusfreira/nun-db
         - id: 273564373
           name: morecraf/Siaqodb
-        - id: 242776849
-          name: oracle/coherence
-        - id: 7083240
-          name: orientechnologies/orientdb
         - id: 37285717
           name: pilgr/Paper
         - id: 90349373
           name: profanedb/ProfaneDB
-        - id: 1917262
-          name: realm/realm-core
         - id: 16457385
           name: sirlordt/NeoDatis
         - id: 3893984
           name: tzaeschke/zoodb
         - id: 107304517
           name: wware/FramerD
-        - id: 7357595
-          name: zopefoundation/ZODB

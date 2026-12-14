@@ -1,0 +1,7 @@
+name: Shannon Data AI
+description: A provider of software for data management, analytics and machine learning.
+description_zh: 提供数据管理、分析和机器学习软件的企业。
+type: Company
+data:
+  labels:
+    - shannonbase

@@ -1,0 +1,11 @@
+name: Firebolt Python SDK
+description: A Python client library developed by Firebolt for connecting to and querying its analytical database.
+description_zh: Firebolt 开发的 Python 客户端库，用于连接和查询其分析型数据库。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 392839612
+          name: firebolt-db/firebolt-python-sdk

@@ -1,0 +1,14 @@
+name: Typhon
+description: A transactional database engine from Log2n built around an entity-component-system data model.
+description_zh: Log2n 开发的事务型数据库引擎，采用实体组件系统数据模型。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 297903076
+          name: Log2n-io
+      repos:
+        - id: 366298992
+          name: Log2n-io/Typhon

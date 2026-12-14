@@ -1,0 +1,11 @@
+name: SDB
+description: A string-based key-value database from the radare community with support for arrays and JSON.
+description_zh: radare 社区开发的字符串键值数据库，支持数组和 JSON。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 5665061
+          name: radareorg/sdb

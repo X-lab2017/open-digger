@@ -1,0 +1,14 @@
+name: Oxigraph
+description: An RDF graph database written in Rust with a SPARQL query engine and bindings for multiple languages.
+description_zh: 用 Rust 编写的 RDF 图数据库，提供 SPARQL 查询引擎和多种语言绑定。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 64649343
+          name: oxigraph
+      repos:
+        - id: 133687025
+          name: oxigraph/oxigraph

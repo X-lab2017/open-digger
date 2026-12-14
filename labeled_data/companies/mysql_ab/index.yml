@@ -1,0 +1,7 @@
+name: MySQL AB
+description: A Swedish database software company acquired by Sun Microsystems in 2008.
+description_zh: 瑞典数据库软件公司，2008 年被 Sun Microsystems 收购。
+type: Company
+data:
+  labels:
+    - mysql

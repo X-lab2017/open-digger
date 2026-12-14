@@ -1,0 +1,7 @@
+name: FerretDB
+description: A database company specializing in document storage and database protocol compatibility.
+description_zh: 专注于文档存储和数据库协议兼容性的数据库公司。
+type: Company
+data:
+  labels:
+    - ferretdb

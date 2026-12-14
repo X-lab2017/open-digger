@@ -1,0 +1,11 @@
+name: BusTub
+description: An educational relational database developed at Carnegie Mellon University for its database systems course.
+description_zh: 卡内基梅隆大学为数据库系统课程开发的教学用关系型数据库。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 207663235
+          name: cmu-db/bustub

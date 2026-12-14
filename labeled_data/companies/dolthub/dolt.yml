@@ -1,0 +1,11 @@
+name: Dolt
+description: A SQL database developed by DoltHub that supports branching, merging and versioning of data and schemas.
+description_zh: DoltHub 开发的 SQL 数据库，支持对数据和表结构进行版本管理、分支和合并。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 198683574
+          name: dolthub/dolt

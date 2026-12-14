@@ -2,6 +2,7 @@ name: Mozilla
 type: Company
 data:
   labels:
+    - kinto
     - mdn
     - rust
   platforms:

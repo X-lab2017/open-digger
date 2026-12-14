@@ -1,0 +1,7 @@
+name: Manticore Software
+description: A software company specializing in search databases and related services.
+description_zh: 专注于搜索数据库及相关服务的软件公司。
+type: Company
+data:
+  labels:
+    - manticore_search

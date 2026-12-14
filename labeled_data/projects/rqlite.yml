@@ -1,0 +1,14 @@
+name: rqlite
+description: A distributed SQL database created by Philip O'Toole that replicates SQLite databases using Raft.
+description_zh: Philip O'Toole 创建的分布式 SQL 数据库，使用 Raft 复制 SQLite 数据。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 18683023
+          name: rqlite
+      repos:
+        - id: 23247808
+          name: rqlite/rqlite

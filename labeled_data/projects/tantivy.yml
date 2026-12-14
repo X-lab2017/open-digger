@@ -1,0 +1,11 @@
+name: Tantivy
+description: A Rust library for full-text indexing and search created by Paul Masurel and inspired by Apache Lucene.
+description_zh: Paul Masurel 借鉴 Apache Lucene 设计的 Rust 全文索引和搜索库。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 49412556
+          name: quickwit-oss/tantivy

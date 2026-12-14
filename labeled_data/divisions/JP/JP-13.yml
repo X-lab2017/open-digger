@@ -14,3 +14,6 @@ meta:
     - toukyou
     - 东京都
   category: PREFECTURE
+data:
+  labels:
+    - ':companies/yahoo_japan'

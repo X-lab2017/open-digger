@@ -1,0 +1,11 @@
+name: VillageSQL
+description: An extensible MySQL-compatible database server developed by VillageSQL.
+description_zh: VillageSQL 开发的数据库服务器，兼容 MySQL 并支持扩展插件。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 208695601
+          name: villagesql

@@ -1,0 +1,8 @@
+name: Technical University of Munich
+name_zh: 慕尼黑工业大学
+description: A public research university in Bavaria, Germany, focusing on science and engineering.
+description_zh: 位于德国巴伐利亚州、以理工科为重点的公立研究型大学。
+type: University-0
+data:
+  labels:
+    - lingodb

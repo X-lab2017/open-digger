@@ -1,0 +1,11 @@
+name: Open-GPDB
+description: A community fork of Greenplum Database that continues development of its parallel SQL engine.
+description_zh: Greenplum Database 的社区分支，延续其并行 SQL 引擎的开发。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 172290112
+          name: open-gpdb

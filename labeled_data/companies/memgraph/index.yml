@@ -1,0 +1,7 @@
+name: Memgraph
+description: A software company specializing in graph databases and real-time analytics.
+description_zh: 专注于图数据库和实时分析的软件公司。
+type: Company
+data:
+  labels:
+    - memgraph

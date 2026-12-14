@@ -5,6 +5,9 @@ data:
   labels:
     - ':companies/google/a2aproject'
     - ':companies/meta/spring_projects'
+    - ':companies/meta/velox'
+    - ':companies/microsoft/documentdb'
+    - ':companies/rethinkdb/rethinkdb'
     - aaif
     - sonic
     - valkey

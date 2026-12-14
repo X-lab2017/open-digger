@@ -9,3 +9,6 @@ data:
       orgs:
         - id: 41004122
           name: tikv
+      repos:
+        - id: 48833910
+          name: tikv/tikv

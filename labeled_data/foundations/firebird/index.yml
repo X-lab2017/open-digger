@@ -1,0 +1,8 @@
+name: Firebird Foundation
+name_zh: Firebird 基金会
+description: A nonprofit association that raises funds for the development and maintenance of the Firebird database.
+description_zh: 为 Firebird 数据库的开发与维护筹集资金的非营利组织。
+type: Foundation
+data:
+  labels:
+    - firebird

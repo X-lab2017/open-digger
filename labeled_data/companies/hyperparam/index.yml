@@ -1,0 +1,7 @@
+name: Hyperparam
+description: A software company providing tools to explore and curate machine learning datasets.
+description_zh: 提供机器学习数据集探索和整理工具的软件公司。
+type: Company
+data:
+  labels:
+    - squirreling

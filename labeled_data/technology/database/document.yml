@@ -3,55 +3,101 @@ name_zh: 文档数据库
 type: Tech-1
 data:
   labels:
+    - ':companies/aerospike/aerospike'
+    - ':companies/amazon/opensearch'
     - ':companies/apple/foundationdb'
+    - ':companies/arcade_data/arcadedb'
+    - ':companies/bitnine/agensgraph'
     - ':companies/chroma/chroma'
+    - ':companies/cnet_networks/solr'
+    - ':companies/couchbase/bleve'
+    - ':companies/couchbase/couchbase_lite_core'
     - ':companies/cratedb/cratedb'
     - ':companies/elastic/elasticsearch'
+    - ':companies/ferretdb/ferretdb'
+    - ':companies/fg_forrest/evitadb'
+    - ':companies/fluree/fluree'
+    - ':companies/jetbrains/xodus'
+    - ':companies/juxt/xtdb'
+    - ':companies/kurrent/kurrentdb'
     - ':companies/lancedb/lancedb'
     - ':companies/linkedin/venice'
+    - ':companies/marqo/marqo'
+    - ':companies/meilisearch/meilisearch'
     - ':companies/meta/prestodb'
+    - ':companies/microsoft/documentdb'
+    - ':companies/mongodb/mongodb'
+    - ':companies/mozilla/kinto'
+    - ':companies/openlink/virtuoso'
+    - ':companies/oracle/nosql_java_sdk'
+    - ':companies/percona/percona_server_for_mongodb'
+    - ':companies/quickwit/quickwit'
     - ':companies/ravendb/ravendb'
+    - ':companies/realm/realm_core'
+    - ':companies/rethinkdb/rethinkdb'
+    - ':companies/scratch_data/scratch_data'
+    - ':companies/source_network/defradb'
     - ':companies/surrealdb/surrealdb'
+    - ':companies/topk/topk'
+    - ':companies/triagens/arangodb'
     - ':companies/vespa/vespa'
     - ':companies/vk/tarantool'
+    - ':companies/yandex/ydb'
     - ':companies/yandex/ytsaurus'
+    - ':foundations/apache/couchdb'
+    - ':foundations/apache/drill'
     - ':foundations/apache/lucene'
+    - ':foundations/apache/pouchdb'
+    - ':foundations/openatom/vearch'
+    - ':projects/acebase'
+    - ':projects/alasql'
+    - ':projects/barrel'
+    - ':projects/berkeleydb_libdb'
+    - ':projects/datalevin'
+    - ':projects/exist_db'
+    - ':projects/extenddb'
+    - ':projects/fongo'
+    - ':projects/goatdb'
+    - ':projects/irmin'
+    - ':projects/kronotop'
+    - ':projects/litedb'
+    - ':projects/lowdb'
+    - ':projects/nodedb'
+    - ':projects/orbitdb'
+    - ':projects/orientdb'
+    - ':projects/rxdb'
+    - ':projects/sdb'
+    - ':projects/signaldb'
+    - ':projects/sirixdb'
+    - ':projects/sylviejs'
+    - ':projects/tantivy'
+    - ':projects/tinydb'
+    - ':projects/xapian'
+    - ':universities/basel/polypheny'
+    - ':universities/konstanz/basex'
+    - ':universities/trinity_college_dublin/terminusdb'
+    - ':universities/uc_davis/resilientdb'
+    - ':universities/uc_irvine/asterixdb'
   platforms:
     - name: GitHub
       type: Code Hosting
       repos:
         - id: 215532341
           name: 256dpi/lungo
-        - id: 25780780
-          name: AlaSQL/alasql
         - id: 61179047
           name: Alachisoft/NosDB
         - id: 32611526
           name: AnantLabs/terrastore
         - id: 522606931
           name: Anna-Team/AnnaDB
-        - id: 396867188
-          name: ArcadeData/arcadedb
-        - id: 1374129
-          name: BaseXdb/basex
         - id: 234091935
           name: DO-SAY-GO/sirdb
         - id: 8799170
           name: DevrexLabs/OrigoDB
-        - id: 1234582852
-          name: ExtendDB/extenddb
-        - id: 422821402
-          name: FerretDB/FerretDB
-        - id: 605189726
-          name: FgForrest/evitaDB
         - id: 404610048
           name: Fl1yd/LightDB
         - id: 10296238
           name: HouzuoGuo/tiedot
-        - id: 19271154
-          name: JetBrains/xodus
-        - id: 31315021
-          name: Kinto/kinto
         - id: 8313554
           name: Lazer-Database/Lazer-Database
         - id: 533032
@@ -62,8 +108,6 @@ data:
           name: MauricioPerera/LOKIVECTOR
         - id: 50098469
           name: Nexedi/neoppod
-        - id: 1183612568
-          name: NodeDB-Lab/nodedb
         - id: 284225188
           name: PoloDB/PoloDB
         - id: 836018246
@@ -84,28 +128,6 @@ data:
           name: VincentKaufmann/GitDB
         - id: 8428443
           name: X2rdas/easedb
-        - id: 124315604
-          name: aerospike/aerospike-server
-        - id: 31976266
-          name: apache/asterixdb
-        - id: 206417
-          name: apache/couchdb
-        - id: 5683653
-          name: apache/drill
-        - id: 223462217
-          name: apache/incubator-resilientdb
-        - id: 341631350
-          name: apache/lucene
-        - id: 714074
-          name: apache/pouchdb
-        - id: 341374920
-          name: apache/solr
-        - id: 114187903
-          name: apple/foundationdb
-        - id: 137869753
-          name: appy-one/acebase
-        - id: 2649214
-          name: arangodb/arangodb
         - id: 1085719788
           name: ashfromsky/yaradb
         - id: 36778364
@@ -114,64 +136,36 @@ data:
           name: aviondb/aviondb
         - id: 642912355
           name: awa-ai/awadb
-        - id: 1296163320
-          name: barrel-db/barrel
         - id: 141378316
           name: beardedeagle/mnesiac
         - id: 88422672
           name: bergdb/bergdb
-        - id: 2380364
-          name: berkeleydb/libdb
         - id: 51290852
           name: bigchaindb/bigchaindb
-        - id: 18893367
-          name: blevesearch/bleve
         - id: 127338417
           name: bluzi/jsonstore
         - id: 844591313
           name: capjamesg/jamesql
-        - id: 639434928
-          name: cfu288/SylvieJS
         - id: 138411034
           name: chaisql/chai
-        - id: 546206616
-          name: chroma-core/chroma
         - id: 13353426
           name: cinchapi/concourse
-        - id: 66783145
-          name: couchbase/couchbase-lite-core
-        - id: 9342529
-          name: crate/crate
         - id: 722117815
           name: cursusdb/cursusdb
-        - id: 270858421
-          name: datalevin/datalevin
         - id: 4732384
           name: dcramer/mangodb
         - id: 88777477
           name: dizitart/nitrite-database
-        - id: 920805662
-          name: documentdb/documentdb
         - id: 17684716
           name: dsukhoroslov/bagri
-        - id: 11695619
-          name: eXist-db/exist
         - id: 266444815
           name: earthstar-project/earthstar
-        - id: 507775
-          name: elastic/elasticsearch
         - id: 411979983
           name: elmarti/camadb
         - id: 587246478
           name: endatabas/endb
-        - id: 14143348
-          name: fakemongo/fongo
         - id: 679889516
           name: fireproof-storage/fireproof
-        - id: 305513242
-          name: fluree/db
-        - id: 897888926
-          name: goatplatform/goatdb
         - id: 852516379
           name: goshops-com/StormiDB
         - id: 285669400
@@ -206,141 +200,61 @@ data:
           name: katehonz/barabaDB
         - id: 1776883
           name: kimchy/compass
-        - id: 622856821
-          name: kronotop/kronotop
-        - id: 5844474
-          name: kurrent-io/KurrentDB
-        - id: 607441698
-          name: lancedb/lancedb
-        - id: 349172057
-          name: linkedin/venice
-        - id: 23315232
-          name: litedb-org/LiteDB
         - id: 376679845
           name: losfair/RefineDB
         - id: 9795883
           name: louischatriot/nedb
-        - id: 520096046
-          name: marqo-ai/marqo
-        - id: 661663226
-          name: maxnowack/signaldb
-        - id: 130688011
-          name: meilisearch/meilisearch
         - id: 26573806
           name: mgholam/RaptorDB-Document
-        - id: 9595928
-          name: mirage/irmin
         - id: 351190
           name: mmcgrana/fleetdb
-        - id: 108110
-          name: mongodb/mongo
-        - id: 11380094
-          name: msiemens/tinydb
         - id: 5912693
           name: ncannasse/castle
         - id: 47479424
           name: nucypher/zerodb
         - id: 33053071
           name: oberasoftware/jasdb
-        - id: 3788366
-          name: openlink/virtuoso-opensource
-        - id: 334274271
-          name: opensearch-project/OpenSearch
-        - id: 298920362
-          name: oracle/nosql-java-sdk
-        - id: 48617634
-          name: orbitdb/orbitdb
-        - id: 7083240
-          name: orientechnologies/orientdb
         - id: 453191009
           name: ostafen/clover
         - id: 207457900
           name: patx/kenobi
         - id: 2662146
           name: patx/pickledb
-        - id: 39519916
-          name: percona/percona-server-mongodb
-        - id: 166387176
-          name: polypheny/Polypheny-DB
-        - id: 5349565
-          name: prestodb/presto
         - id: 10153163
           name: priitj/whitedb
-        - id: 75425073
-          name: pubkey/rxdb
         - id: 416174776
           name: pysonDB/pysonDB-v2
-        - id: 357707809
-          name: quickwit-oss/quickwit
-        - id: 49412556
-          name: quickwit-oss/tantivy
-        - id: 5665061
-          name: radareorg/sdb
-        - id: 542714
-          name: ravendb/ravendb
-        - id: 1917262
-          name: realm/realm-core
-        - id: 6452529
-          name: rethinkdb/rethinkdb
         - id: 336867666
           name: ribelo/doxa
         - id: 34056205
           name: sachin-sinha/BangDB
-        - id: 664816265
-          name: scratchdata/scratchdata
         - id: 5841618
           name: sedna/sedna
         - id: 9525219
           name: sergeyksv/tingodb
-        - id: 4604367
-          name: sirixdb/sirix
-        - id: 57401138
-          name: skaiworldwide-oss/agensgraph
         - id: 295745510
           name: small-tech/jsdb
         - id: 1087408719
           name: sohzm/jasonisnthappy
-        - id: 192631273
-          name: sourcenetwork/defradb
         - id: 36992044
           name: sphinxsearch/sphinx
-        - id: 436658287
-          name: surrealdb/surrealdb
         - id: 22761491
           name: symisc/unqlite
-        - id: 911980
-          name: tarantool/tarantool
         - id: 3920536
           name: teamdev/densodb
         - id: 11654790
           name: techfort/LokiJS
-        - id: 198466472
-          name: terminusdb/terminusdb
         - id: 197858776
           name: textileio/go-threads
         - id: 449924556
           name: tigrisdata/tigris
         - id: 597066476
           name: tontinton/dbeel
-        - id: 922527165
-          name: topk-io/topk
         - id: 86339169
           name: torodb/server
         - id: 184711
           name: typicaljoe/taffydb
-        - id: 18351848
-          name: typicode/lowdb
-        - id: 186332888
-          name: vearch/vearch
         - id: 634656527
           name: vector5ai/vector5db
-        - id: 60377070
-          name: vespa-engine/vespa
-        - id: 735981
-          name: xapian/xapian
-        - id: 125824259
-          name: xtdb/xtdb
-        - id: 456549280
-          name: ydb-platform/ydb
         - id: 1242559745
           name: zaydmulani09/vecdb

@@ -1,0 +1,8 @@
+name: Queen Mary University of London
+name_zh: 伦敦玛丽女王大学
+description: A public research university in London, United Kingdom.
+description_zh: 位于英国伦敦的公立研究型大学。
+type: University-0
+data:
+  labels:
+    - raphtory

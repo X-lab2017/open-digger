@@ -13,3 +13,6 @@ data:
           name: neo4j-examples
         - id: 916372
           name: neo4j-contrib
+      repos:
+        - id: 6650539
+          name: neo4j/neo4j

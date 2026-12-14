@@ -16,6 +16,8 @@ data:
     - ':companies/ambassadorlabs'
     - ':companies/dynatrace'
     - ':companies/enterprisedb'
+    - ':companies/openlink'
     - ':companies/rapid7'
     - ':companies/solo_io'
+    - ':companies/tangosol'
     - ':universities/mit'

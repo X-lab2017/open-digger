@@ -1,0 +1,11 @@
+name: Multigres
+description: A system initiated at Supabase to manage and scale PostgreSQL clusters, drawing on Vitess.
+description_zh: Supabase 发起的 PostgreSQL 集群管理和扩展系统，借鉴了 Vitess 的设计。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 215042055
+          name: multigres

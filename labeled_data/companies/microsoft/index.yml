@@ -9,10 +9,13 @@ data:
     - azure
     - dapr
     - deepspeed
+    - documentdb
     - dotnet
     - fara
+    - faster
     - fluentui
     - fluid_framework
+    - garnet
     - graphrag
     - hbase
     - interpretml

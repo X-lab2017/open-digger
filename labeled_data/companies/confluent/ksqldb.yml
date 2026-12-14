@@ -1,0 +1,11 @@
+name: ksqlDB
+description: A streaming database from Confluent that uses SQL to process data in Apache Kafka.
+description_zh: Confluent 开发的流式数据库，使用 SQL 处理 Apache Kafka 中的数据。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 69400326
+          name: confluentinc/ksql

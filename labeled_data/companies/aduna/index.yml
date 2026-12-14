@@ -1,0 +1,7 @@
+name: Aduna
+description: A Dutch software company specializing in semantic web technology, search and data visualization.
+description_zh: 专注于语义网技术、搜索和数据可视化的荷兰软件公司。
+type: Company
+data:
+  labels:
+    - rdf4j

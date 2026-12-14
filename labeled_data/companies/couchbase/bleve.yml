@@ -1,0 +1,11 @@
+name: Bleve
+description: A Go library for text indexing and search that originated at Couchbase.
+description_zh: 起源于 Couchbase 的 Go 文本索引与搜索库。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 8562608
+          name: blevesearch

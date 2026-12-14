@@ -1,0 +1,11 @@
+name: GraphLite
+description: An embedded graph database designed to run within an application's process.
+description_zh: 在应用进程内运行的嵌入式图数据库。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 244112665
+          name: GraphLite-AI

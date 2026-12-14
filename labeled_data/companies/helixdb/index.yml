@@ -1,0 +1,7 @@
+name: HelixDB
+description: A company developing graph and vector database software.
+description_zh: 开发图数据库和向量数据库软件的公司。
+type: Company
+data:
+  labels:
+    - helixdb

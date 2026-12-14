@@ -1,0 +1,7 @@
+name: Log2n
+description: A software engineering company specializing in database systems.
+description_zh: 专注于数据库系统的软件工程公司。
+type: Company
+data:
+  labels:
+    - typhon

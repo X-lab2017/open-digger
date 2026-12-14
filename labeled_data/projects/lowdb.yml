@@ -1,0 +1,11 @@
+name: lowdb
+description: A small JavaScript database for reading and writing JSON data through storage adapters.
+description_zh: 通过存储适配器读写 JSON 数据的轻量级 JavaScript 数据库。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 18351848
+          name: typicode/lowdb

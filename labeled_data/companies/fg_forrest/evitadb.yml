@@ -1,0 +1,11 @@
+name: evitaDB
+description: A database for product catalogs and faceted search developed by FG Forrest with the University of Hradec Králové.
+description_zh: FG Forrest 与赫拉德茨-克拉洛韦大学合作开发的数据库，支持商品目录管理和分面检索。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 605189726
+          name: FgForrest/evitaDB

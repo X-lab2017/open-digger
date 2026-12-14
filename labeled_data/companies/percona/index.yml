@@ -1,0 +1,8 @@
+name: Percona
+description: A provider of database software, support and managed services.
+description_zh: 提供数据库软件、技术支持和托管服务的公司。
+type: Company
+data:
+  labels:
+    - percona_server
+    - percona_server_for_mongodb

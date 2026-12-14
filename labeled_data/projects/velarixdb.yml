@@ -1,0 +1,11 @@
+name: VelarixDB
+description: A Rust storage engine that uses log-structured merge trees to handle write-intensive workloads.
+description_zh: 用 Rust 编写的存储引擎，采用日志结构合并树处理写密集型负载。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 840308148
+          name: Gifted-s/velarixdb

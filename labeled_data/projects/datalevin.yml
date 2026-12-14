@@ -1,0 +1,14 @@
+name: Datalevin
+description: An embedded Datalog database that uses LMDB for persistent storage.
+description_zh: 使用 LMDB 持久化存储的嵌入式 Datalog 数据库。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 256017129
+          name: datalevin
+      repos:
+        - id: 270858421
+          name: datalevin/datalevin

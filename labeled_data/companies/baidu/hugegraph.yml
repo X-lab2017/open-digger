@@ -1,0 +1,11 @@
+name: Apache HugeGraph
+description: A distributed graph database originally developed at Baidu for storing and querying large property graphs.
+description_zh: 百度发起的分布式图数据库，用于存储和查询大规模属性图。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 141376301
+          name: apache/hugegraph

@@ -1,0 +1,11 @@
+name: SirixDB
+description: An embedded database that retains historical revisions of JSON and XML documents.
+description_zh: 保存 JSON 和 XML 文档历史版本的嵌入式数据库。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 4683432
+          name: sirixdb

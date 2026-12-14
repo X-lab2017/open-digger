@@ -1,0 +1,11 @@
+name: Badger
+description: An embedded transactional key-value database written in Go by Dgraph Labs.
+description_zh: Dgraph Labs 使用 Go 开发的嵌入式事务型键值数据库。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 80087836
+          name: dgraph-io/badger

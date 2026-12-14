@@ -6,6 +6,7 @@ type: Company
 data:
   labels:
     - ':companies/tetrate/agent_router'
+    - comdb2
   platforms:
     - name: GitHub
       type: Code Hosting

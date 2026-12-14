@@ -1,0 +1,11 @@
+name: Typesense
+description: A search engine developed by the Typesense team that supports typo-tolerant full-text search and vector retrieval.
+description_zh: Typesense 团队开发的搜索引擎，支持拼写容错、全文检索和向量检索。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 19822348
+          name: typesense

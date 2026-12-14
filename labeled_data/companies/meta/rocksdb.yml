@@ -8,4 +8,4 @@ data:
       type: Code Hosting
       repos:
         - id: 6934395
-          name: facebook/rocksdb
+          name: meta/rocksdb

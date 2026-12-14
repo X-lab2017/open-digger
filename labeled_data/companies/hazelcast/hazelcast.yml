@@ -1,0 +1,11 @@
+name: Hazelcast
+description: A distributed in-memory data platform developed by Hazelcast that combines data storage and stream processing.
+description_zh: Hazelcast 开发的分布式内存数据平台，结合数据存储和流处理。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 3786237
+          name: hazelcast/hazelcast

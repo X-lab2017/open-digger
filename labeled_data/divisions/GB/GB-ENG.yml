@@ -617,3 +617,14 @@ meta:
     - yor
     - york unitary authority
   category: COUNTRY
+data:
+  labels:
+    - ':companies/arcade_data'
+    - ':companies/canonical'
+    - ':companies/chronicle_software'
+    - ':companies/helixdb'
+    - ':companies/juxt'
+    - ':companies/manticore_software'
+    - ':companies/memgraph'
+    - ':companies/typedb'
+    - ':universities/qmul'

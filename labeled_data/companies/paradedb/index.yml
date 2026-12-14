@@ -1,0 +1,7 @@
+name: ParadeDB
+description: A software company specializing in search and analytics for PostgreSQL.
+description_zh: 专注于 PostgreSQL 搜索与分析技术的软件公司。
+type: Company
+data:
+  labels:
+    - paradedb

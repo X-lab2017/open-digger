@@ -1,0 +1,11 @@
+name: Percona Server for MongoDB
+description: A MongoDB distribution from Percona with additional security, backup and monitoring capabilities.
+description_zh: Percona 开发的 MongoDB 发行版，增强了安全、备份和监控功能。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 39519916
+          name: percona/percona-server-mongodb

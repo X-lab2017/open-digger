@@ -1,0 +1,7 @@
+name: Refractions Research
+description: A Canadian software consultancy specializing in geographic information systems.
+description_zh: 专注于地理信息系统的加拿大软件咨询公司。
+type: Company
+data:
+  labels:
+    - postgis

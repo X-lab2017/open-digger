@@ -1,0 +1,8 @@
+name: Bitnine
+description: A South Korean software company specializing in graph database technologies, later renamed SKAI Worldwide.
+description_zh: 专注于图数据库技术的韩国软件公司，后更名为 SKAI Worldwide。
+type: Company
+data:
+  labels:
+    - age
+    - agensgraph

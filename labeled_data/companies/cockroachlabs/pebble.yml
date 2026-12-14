@@ -1,0 +1,11 @@
+name: Pebble
+description: An embedded key-value engine written in Go by Cockroach Labs for use in CockroachDB.
+description_zh: Cockroach Labs 为 CockroachDB 开发的嵌入式键值存储引擎，使用 Go 编写。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 141339868
+          name: cockroachdb/pebble

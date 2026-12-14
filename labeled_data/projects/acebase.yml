@@ -1,0 +1,11 @@
+name: AceBase
+description: A real-time NoSQL database for JavaScript applications with synchronization and offline storage.
+description_zh: 面向 JavaScript 应用的实时 NoSQL 数据库，支持同步和离线存储。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 137869753
+          name: appy-one/acebase

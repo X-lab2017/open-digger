@@ -1,0 +1,8 @@
+name: University of California, Davis
+name_zh: 加州大学戴维斯分校
+description: A public research university in Davis, California, United States.
+description_zh: 位于美国加利福尼亚州戴维斯的公立研究型大学。
+type: University-0
+data:
+  labels:
+    - resilientdb

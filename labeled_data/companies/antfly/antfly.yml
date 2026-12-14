@@ -1,0 +1,11 @@
+name: Antfly
+description: A distributed document database developed by Antfly that combines full-text, vector and graph search.
+description_zh: Antfly 开发的分布式文档数据库，支持全文、向量和图检索。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1182753977
+          name: antflydb/antfly

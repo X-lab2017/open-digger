@@ -1,0 +1,7 @@
+name: OpenLink Software
+description: A software company providing database connectivity, data integration and linked data tools.
+description_zh: 提供数据库连接、数据集成和关联数据工具的软件公司。
+type: Company
+data:
+  labels:
+    - virtuoso

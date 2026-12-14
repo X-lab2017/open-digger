@@ -1,0 +1,11 @@
+name: WarehousePG
+description: A massively parallel analytical database developed by EDB as a fork of Greenplum Database.
+description_zh: EDB 基于 Greenplum Database 开发的大规模并行分析型数据库。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 200144483
+          name: warehouse-pg

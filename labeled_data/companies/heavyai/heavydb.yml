@@ -1,0 +1,11 @@
+name: HeavyDB
+description: A GPU-accelerated analytical database developed by HEAVY.AI, previously known as MapD and OmniSci.
+description_zh: HEAVY.AI 开发的 GPU 加速分析型数据库，该公司曾用名为 MapD 和 OmniSci。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 7553829
+          name: heavyai

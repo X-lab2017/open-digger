@@ -1,0 +1,8 @@
+name: Man Group
+name_zh: 英仕曼集团
+description: An investment management firm specializing in alternative investments.
+description_zh: 专注于另类投资的投资管理公司。
+type: Company
+data:
+  labels:
+    - arcticdb

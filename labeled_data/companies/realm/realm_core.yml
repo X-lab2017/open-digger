@@ -1,0 +1,11 @@
+name: Realm Core
+description: The database engine developed by Realm for its mobile database SDKs, now part of MongoDB.
+description_zh: Realm 为移动数据库 SDK 开发的核心引擎，现归属 MongoDB。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1917262
+          name: realm/realm-core

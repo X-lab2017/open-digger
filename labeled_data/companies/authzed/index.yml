@@ -1,0 +1,7 @@
+name: AuthZed
+description: A software company providing fine-grained authorization infrastructure and services.
+description_zh: 提供细粒度授权基础设施和服务的软件公司。
+type: Company
+data:
+  labels:
+    - spicedb

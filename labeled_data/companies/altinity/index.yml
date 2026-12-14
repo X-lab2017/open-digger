@@ -1,0 +1,7 @@
+name: Altinity
+description: A company providing analytical database software, managed services and technical support.
+description_zh: 提供分析型数据库软件、托管服务和技术支持的公司。
+type: Company
+data:
+  labels:
+    - clickhouse

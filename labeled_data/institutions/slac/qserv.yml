@@ -1,0 +1,11 @@
+name: Qserv
+description: A distributed SQL database developed at SLAC for the astronomical catalogs of the Vera C. Rubin Observatory.
+description_zh: SLAC 国家加速器实验室为薇拉·鲁宾天文台的天文星表开发的分布式 SQL 数据库。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 23013460
+          name: lsst/qserv

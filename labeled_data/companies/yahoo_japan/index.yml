@@ -1,0 +1,8 @@
+name: Yahoo Japan Corporation
+name_zh: 雅虎日本
+description: A Japanese internet company that provided search, news and e-commerce services.
+description_zh: 曾提供搜索、新闻和电子商务服务的日本互联网公司。
+type: Company
+data:
+  labels:
+    - vald

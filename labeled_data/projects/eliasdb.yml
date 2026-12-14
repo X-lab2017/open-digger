@@ -1,0 +1,11 @@
+name: EliasDB
+description: An embedded graph database written in Go with its own graph query language.
+description_zh: 用 Go 编写的嵌入式图数据库，提供图查询语言。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 65619619
+          name: krotik/eliasdb

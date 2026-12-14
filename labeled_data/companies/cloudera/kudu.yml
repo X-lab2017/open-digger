@@ -1,0 +1,11 @@
+name: Apache Kudu
+description: A distributed columnar storage engine developed at Cloudera for analytical queries and fast updates.
+description_zh: Cloudera 开发的分布式列式存储引擎，支持分析查询和快速更新。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 50647838
+          name: apache/kudu

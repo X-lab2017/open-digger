@@ -1,0 +1,14 @@
+name: Kinto
+description: A JSON document store created at Mozilla that supports sharing, synchronization and access control.
+description_zh: Mozilla 发起的 JSON 文档存储系统，支持数据共享、同步和访问控制。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 13413813
+          name: Kinto
+      repos:
+        - id: 31315021
+          name: Kinto/kinto

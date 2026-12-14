@@ -1,0 +1,11 @@
+name: Polypheny-DB
+description: A multi-model database developed at the University of Basel that integrates multiple data models and storage engines.
+description_zh: 巴塞尔大学开发的多模数据库，集成多种数据模型与存储引擎。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 47895858
+          name: polypheny

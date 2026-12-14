@@ -1,0 +1,11 @@
+name: SQLite
+description: An embedded SQL database engine created by D. Richard Hipp that stores a database in a single file.
+description_zh: D. Richard Hipp 创建的嵌入式 SQL 数据库引擎，可将数据库保存在单个文件中。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 176278485
+          name: sqlite/sqlite

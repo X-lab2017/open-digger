@@ -11,4 +11,6 @@ meta:
   category: PROVINCE
 data:
   labels:
+    - ':companies/meilisearch'
     - ':companies/mistral_ai'
+    - ':institutions/cnrs'

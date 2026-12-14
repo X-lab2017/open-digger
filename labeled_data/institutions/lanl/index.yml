@@ -1,0 +1,8 @@
+name: Los Alamos National Laboratory
+name_zh: 洛斯阿拉莫斯国家实验室
+description: A US national research laboratory in Los Alamos, New Mexico.
+description_zh: 位于美国新墨西哥州洛斯阿拉莫斯的国家研究实验室。
+type: Institution-0
+data:
+  labels:
+    - tinkerpop

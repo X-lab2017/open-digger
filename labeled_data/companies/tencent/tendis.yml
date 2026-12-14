@@ -1,0 +1,11 @@
+name: Tendis
+description: A distributed key-value store developed by Tencent that supports the Redis protocol.
+description_zh: 腾讯开发的分布式键值存储系统，兼容 Redis 协议。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 321853986
+          name: Tencent/Tendis

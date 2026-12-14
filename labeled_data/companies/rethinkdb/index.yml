@@ -1,0 +1,7 @@
+name: RethinkDB
+description: A database software company that specialized in real-time data management.
+description_zh: 曾专注于实时数据管理的数据库软件公司。
+type: Company
+data:
+  labels:
+    - rethinkdb

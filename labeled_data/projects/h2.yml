@@ -1,0 +1,11 @@
+name: H2 Database Engine
+description: An embeddable relational database written in Java and originally developed by Thomas Mueller.
+description_zh: Thomas Mueller 创建的嵌入式关系型数据库，使用 Java 编写。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 11459762
+          name: h2database

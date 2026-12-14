@@ -1,0 +1,8 @@
+name: University of California, Riverside
+name_zh: 加州大学河滨分校
+description: A public research university in Riverside, California, United States.
+description_zh: 位于美国加利福尼亚州河滨的公立研究型大学。
+type: University-0
+data:
+  labels:
+    - ':universities/uc_irvine/asterixdb'

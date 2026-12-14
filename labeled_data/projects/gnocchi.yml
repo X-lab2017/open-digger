@@ -1,0 +1,11 @@
+name: Gnocchi
+description: A time series database for metrics that originated in the OpenStack Telemetry project.
+description_zh: 起源于 OpenStack Telemetry 项目的时序数据库，用于存储和聚合监控指标。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 26142905
+          name: gnocchixyz

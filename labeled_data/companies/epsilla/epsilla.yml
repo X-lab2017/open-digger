@@ -1,0 +1,11 @@
+name: Epsilla
+description: A vector database developed by Epsilla for similarity search over high-dimensional data.
+description_zh: Epsilla 开发的向量数据库，用于高维数据相似性检索。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 664133375
+          name: epsilla-cloud/vectordb

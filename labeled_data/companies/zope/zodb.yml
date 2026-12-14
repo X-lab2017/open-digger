@@ -1,0 +1,11 @@
+name: ZODB
+description: A transactional object database for Python that originated in the Zope application server at Digital Creations, later known as Zope Corporation.
+description_zh: 面向 Python 的事务型对象数据库，源自 Digital Creations（后更名为 Zope Corporation）开发的 Zope 应用服务器。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 7357595
+          name: zopefoundation/ZODB

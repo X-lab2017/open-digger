@@ -9,3 +9,6 @@ meta:
     - nm
     - new mexico state
   category: STATE
+data:
+  labels:
+    - ':institutions/lanl'

@@ -11,3 +11,6 @@ meta:
     - saxony
     - 萨克森州
   category: LAND
+data:
+  labels:
+    - ':companies/launix'

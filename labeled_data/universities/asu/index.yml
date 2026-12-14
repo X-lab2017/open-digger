@@ -1,0 +1,8 @@
+name: Arizona State University
+name_zh: 亚利桑那州立大学
+description: A public research university in Arizona, United States.
+description_zh: 位于美国亚利桑那州的公立研究型大学。
+type: University-0
+data:
+  labels:
+    - sedona

@@ -1,0 +1,11 @@
+name: Fluree
+description: A graph database developed by Fluree that supports linked data, verifiable history and policy-based access control.
+description_zh: Fluree 开发的图数据库，支持关联数据、可验证的历史记录和基于策略的访问控制。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 20242579
+          name: fluree

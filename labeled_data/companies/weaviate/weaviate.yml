@@ -9,3 +9,6 @@ data:
       orgs:
         - id: 37794290
           name: weaviate
+      repos:
+        - id: 55072677
+          name: weaviate/weaviate

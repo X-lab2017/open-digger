@@ -1,0 +1,8 @@
+name: University of Hradec Králové
+name_zh: 赫拉德茨-克拉洛韦大学
+description: A public university in Hradec Králové, Czechia.
+description_zh: 位于捷克赫拉德茨-克拉洛韦的公立大学。
+type: University-0
+data:
+  labels:
+    - ':companies/fg_forrest/evitadb'

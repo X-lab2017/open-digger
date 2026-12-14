@@ -1,0 +1,11 @@
+name: YouTrackDB
+description: An object-oriented graph database developed by JetBrains with a storage format designed for graph traversal.
+description_zh: JetBrains 开发的面向对象图数据库，存储格式针对图遍历设计。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 759929648
+          name: JetBrains/youtrackdb

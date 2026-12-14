@@ -1,0 +1,11 @@
+name: bbolt
+description: An embedded key-value database for Go maintained by the etcd community as a fork of Bolt.
+description_zh: etcd 社区基于 Bolt 维护的 Go 嵌入式键值数据库。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 94593596
+          name: etcd-io/bbolt

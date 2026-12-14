@@ -1,0 +1,7 @@
+name: HEAVY.AI
+description: A software company specializing in GPU-accelerated analytics and visualization.
+description_zh: 专注于 GPU 加速数据分析和可视化的软件公司。
+type: Company
+data:
+  labels:
+    - heavydb

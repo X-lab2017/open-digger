@@ -9,3 +9,6 @@ meta:
     - az
     - arizona state
   category: STATE
+data:
+  labels:
+    - ':universities/asu'

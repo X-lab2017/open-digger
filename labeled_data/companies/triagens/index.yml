@@ -1,0 +1,7 @@
+name: triAGENS
+description: A German software company specializing in information systems and data management.
+description_zh: 专注于信息系统和数据管理的德国软件公司。
+type: Company
+data:
+  labels:
+    - arangodb

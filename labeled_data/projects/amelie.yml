@@ -1,0 +1,11 @@
+name: Amelie
+description: An in-memory relational database developed by Amelie Labs for parallel transaction processing.
+description_zh: Amelie Labs 开发的内存关系型数据库，支持并行事务处理。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 196354654
+          name: amelielabs

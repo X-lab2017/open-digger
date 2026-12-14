@@ -1,0 +1,11 @@
+name: Apache Sedona
+description: A distributed framework for geospatial data processing that began as GeoSpark at Arizona State University.
+description_zh: 分布式地理空间数据处理框架，前身是亚利桑那州立大学的 GeoSpark 项目。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 34533675
+          name: apache/sedona

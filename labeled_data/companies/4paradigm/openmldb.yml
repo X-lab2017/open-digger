@@ -1,0 +1,11 @@
+name: OpenMLDB
+description: A database developed by 4Paradigm for consistent feature computation in offline training and online inference.
+description_zh: 第四范式开发的机器学习数据库，支持离线训练和在线推理中的一致特征计算。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 346976717
+          name: 4paradigm/OpenMLDB

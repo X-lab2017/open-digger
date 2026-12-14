@@ -16,3 +16,8 @@ data:
           name: opengauss
         - id: 4438453
           name: opengaussmirror
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 66769316
+          name: opengauss-mirror

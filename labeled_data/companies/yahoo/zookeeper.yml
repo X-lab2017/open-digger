@@ -1,0 +1,11 @@
+name: Apache ZooKeeper
+description: A distributed coordination service originally built at Yahoo for configuration management, naming and synchronization.
+description_zh: 雅虎发起的分布式协调服务，用于配置管理、命名和同步。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 160999
+          name: apache/zookeeper

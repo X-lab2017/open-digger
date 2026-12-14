@@ -1,0 +1,11 @@
+name: OrientDB
+description: A multi-model database created by Luca Garulli that supports graph and document models.
+description_zh: 由 Luca Garulli 创建的多模数据库，支持图和文档模型。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 536828
+          name: orientechnologies

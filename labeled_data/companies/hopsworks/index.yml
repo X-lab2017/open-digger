@@ -1,0 +1,7 @@
+name: Hopsworks
+description: A Swedish company providing data infrastructure for machine learning.
+description_zh: 提供机器学习数据基础设施的瑞典公司。
+type: Company
+data:
+  labels:
+    - rondb

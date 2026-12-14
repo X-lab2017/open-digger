@@ -1,0 +1,11 @@
+name: Memgraph
+description: An in-memory graph database developed by Memgraph for real-time queries and graph analytics.
+description_zh: Memgraph 开发的内存图数据库，支持实时查询和图分析。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 17707542
+          name: memgraph

@@ -88,3 +88,6 @@ meta:
     - year: 2026
       quarter: 2
       count: 5457
+data:
+  labels:
+    - ':companies/man_group'

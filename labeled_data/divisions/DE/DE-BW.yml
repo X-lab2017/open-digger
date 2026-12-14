@@ -10,3 +10,7 @@ meta:
     - baden-württemberg land
     - 巴登-符腾堡州
   category: LAND
+data:
+  labels:
+    - ':universities/freiburg'
+    - ':universities/konstanz'

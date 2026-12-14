@@ -9,3 +9,6 @@ meta:
     - 'on'
     - ontario province
   category: PROVINCE
+data:
+  labels:
+    - ':companies/eq_alpha'

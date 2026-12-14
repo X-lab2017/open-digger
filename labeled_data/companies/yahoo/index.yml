@@ -4,6 +4,7 @@ data:
   labels:
     - pulsar
     - trafficserver
+    - zookeeper
   platforms:
     - name: GitHub
       type: Code Hosting

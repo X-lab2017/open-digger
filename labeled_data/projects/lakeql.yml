@@ -1,0 +1,11 @@
+name: LakeQL
+description: A JavaScript query engine for Parquet, Iceberg and Lance data in object storage.
+description_zh: 用于查询对象存储中 Parquet、Iceberg 和 Lance 数据的 JavaScript 引擎。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1268325095
+          name: earonesty/lakeql

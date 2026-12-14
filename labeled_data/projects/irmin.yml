@@ -1,0 +1,11 @@
+name: Irmin
+description: A library from the MirageOS community for building distributed, versioned stores using Git-like data structures.
+description_zh: MirageOS 社区开发的存储库，使用类似 Git 的数据结构构建分布式版本化存储。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 9595928
+          name: mirage/irmin

@@ -1,6 +1,8 @@
 name: Confluent
 type: Company
 data:
+  labels:
+    - ksqldb
   platforms:
     - name: GitHub
       type: Code Hosting

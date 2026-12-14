@@ -1,0 +1,11 @@
+name: ReifyDB
+description: A database for storing, querying and updating application state.
+description_zh: 用于存储、查询和更新应用状态的数据库。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 209419130
+          name: reifydb

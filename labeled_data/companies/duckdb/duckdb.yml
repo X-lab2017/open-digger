@@ -9,3 +9,6 @@ data:
       orgs:
         - id: 82039556
           name: duckdb
+      repos:
+        - id: 138754790
+          name: duckdb/duckdb

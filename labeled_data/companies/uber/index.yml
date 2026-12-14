@@ -5,6 +5,7 @@ data:
   labels:
     - hudi
     - jaeger
+    - m3
   platforms:
     - name: GitHub
       type: Code Hosting

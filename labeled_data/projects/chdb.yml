@@ -1,0 +1,14 @@
+name: chDB
+description: An embedded analytical SQL engine created by Auxten based on ClickHouse.
+description_zh: Auxten 基于 ClickHouse 创建的嵌入式 SQL 分析引擎。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 132536224
+          name: chdb-io
+      repos:
+        - id: 606433492
+          name: chdb-io/chdb

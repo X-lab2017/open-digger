@@ -1,0 +1,14 @@
+name: libmdbx
+description: An embedded transactional key-value database derived from LMDB that uses memory-mapped storage.
+description_zh: 源自 LMDB 的嵌入式事务型键值数据库，使用内存映射存储。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 269965261
+          name: Mithril-mine
+      repos:
+        - id: 44061596
+          name: Mithril-mine/libmdbx

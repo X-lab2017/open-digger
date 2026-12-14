@@ -1,0 +1,11 @@
+name: YantrikDB
+description: A memory engine for AI agents that supports time-based decay, vector retrieval and contradiction detection.
+description_zh: 面向智能体的记忆引擎，支持时间衰减、向量检索和矛盾检测。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1164482810
+          name: yantrikos/yantrikdb

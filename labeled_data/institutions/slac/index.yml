@@ -1,0 +1,8 @@
+name: SLAC National Accelerator Laboratory
+name_zh: SLAC 国家加速器实验室
+description: A US national research laboratory operated by Stanford University in California.
+description_zh: 位于美国加利福尼亚州、由斯坦福大学运营的国家研究实验室。
+type: Institution-0
+data:
+  labels:
+    - qserv

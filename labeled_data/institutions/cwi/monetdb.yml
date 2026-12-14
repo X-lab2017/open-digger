@@ -1,0 +1,11 @@
+name: MonetDB
+description: A column-oriented relational database developed at CWI for analytical queries.
+description_zh: 荷兰国家数学与计算机科学研究中心开发的列式关系型数据库，面向分析查询。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 7083135
+          name: MonetDB

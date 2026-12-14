@@ -1,0 +1,14 @@
+name: IceFireDB
+description: A decentralized storage and retrieval system for applications that share database records across peers.
+description_zh: 用于在节点间共享数据库记录的去中心化存储和检索系统。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 90315333
+          name: IceFireDB
+      repos:
+        - id: 344711168
+          name: IceFireDB/IceFireDB

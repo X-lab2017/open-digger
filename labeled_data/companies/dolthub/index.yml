@@ -1,0 +1,7 @@
+name: DoltHub
+description: A software company providing database version control and collaboration services.
+description_zh: 提供数据库版本控制和协作服务的软件公司。
+type: Company
+data:
+  labels:
+    - dolt

@@ -3,6 +3,7 @@ name_zh: Apache 软件基金会
 type: Foundation
 data:
   labels:
+    - ':agencies/nsa/accumulo'
     - ':companies/airbnb/airflow'
     - ':companies/airbnb/superset'
     - ':companies/alibaba/celeborn'
@@ -14,19 +15,46 @@ data:
     - ':companies/antgroup/horaedb'
     - ':companies/baidu/doris'
     - ':companies/baidu/echarts'
+    - ':companies/baidu/hugegraph'
+    - ':companies/bitnine/age'
+    - ':companies/cloudera/impala'
+    - ':companies/cloudera/kudu'
+    - ':companies/cnet_networks/solr'
     - ':companies/databricks/spark'
+    - ':companies/ebay/kylin'
     - ':companies/google/beam'
+    - ':companies/gridgain/ignite'
+    - ':companies/hashdata/cloudberry'
+    - ':companies/hp/jena'
     - ':companies/huawei/service_comb'
+    - ':companies/imply/druid'
     - ':companies/linkedin/kafka'
+    - ':companies/linkedin/pinot'
+    - ':companies/meitu/kvrocks'
+    - ':companies/meta/cassandra'
+    - ':companies/meta/hive'
+    - ':companies/microsoft/hbase'
+    - ':companies/netease/kyuubi'
+    - ':companies/pivotal/geode'
+    - ':companies/salesforce/phoenix'
     - ':companies/segmentfault/answer'
     - ':companies/sphereex/shardingsphere'
     - ':companies/tencent/ozone'
     - ':companies/timecho/iotdb'
+    - ':companies/yahoo/zookeeper'
+    - ':institutions/lanl/tinkerpop'
+    - ':projects/datafusion'
     - ':projects/skywalking'
+    - ':universities/asu/sedona'
+    - ':universities/uc_davis/resilientdb'
+    - ':universities/uc_irvine/asterixdb'
     - arrow
     - camel
+    - couchdb
+    - drill
     - lucene
     - nuttx
+    - pouchdb
     - seatunnel
   platforms:
     - name: GitHub

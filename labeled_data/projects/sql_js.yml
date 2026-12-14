@@ -1,0 +1,14 @@
+name: sql.js
+description: A JavaScript library that runs SQLite in the browser using WebAssembly.
+description_zh: 通过 WebAssembly 在浏览器中运行 SQLite 的 JavaScript 库。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 61704472
+          name: sql-js
+      repos:
+        - id: 3556910
+          name: sql-js/sql.js

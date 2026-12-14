@@ -1,0 +1,11 @@
+name: CovenantSQL
+description: A distributed relational database built on SQLite that uses Byzantine fault-tolerant consensus.
+description_zh: 基于 SQLite 的分布式关系型数据库，采用拜占庭容错共识机制。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 129072319
+          name: CovenantSQL/CovenantSQL

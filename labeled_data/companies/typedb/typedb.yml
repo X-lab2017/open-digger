@@ -1,0 +1,11 @@
+name: TypeDB
+description: A database developed by TypeDB, formerly Grakn Labs, that models entities, relations and attributes through a type system.
+description_zh: TypeDB（原 Grakn Labs）开发的数据库，使用类型系统对实体、关系和属性建模。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 10490615
+          name: typedb

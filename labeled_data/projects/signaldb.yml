@@ -1,0 +1,11 @@
+name: SignalDB
+description: A reactive local-first JavaScript database with adapters for persistence and synchronization.
+description_zh: 本地优先的响应式 JavaScript 数据库，提供持久化和同步适配器。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 661663226
+          name: maxnowack/signaldb

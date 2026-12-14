@@ -1,0 +1,11 @@
+name: Citus
+description: A PostgreSQL extension developed by Citus Data to distribute tables and queries across multiple nodes.
+description_zh: Citus Data 开发的 PostgreSQL 扩展，可将表和查询分布到多个节点。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 50874442
+          name: citusdata/citus

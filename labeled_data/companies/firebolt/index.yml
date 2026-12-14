@@ -1,0 +1,7 @@
+name: Firebolt
+description: A software company providing cloud data warehousing and analytical database services.
+description_zh: 提供云数据仓库和分析型数据库服务的软件公司。
+type: Company
+data:
+  labels:
+    - firebolt_python_sdk

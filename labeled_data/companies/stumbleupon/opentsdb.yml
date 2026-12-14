@@ -1,0 +1,11 @@
+name: OpenTSDB
+description: A distributed time series database originally developed at StumbleUpon for collecting and querying metrics.
+description_zh: StumbleUpon 发起的分布式时序数据库，用于收集和查询监控指标。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 2086220
+          name: OpenTSDB

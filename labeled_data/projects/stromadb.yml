@@ -1,0 +1,11 @@
+name: StromaDB
+description: A graph and vector engine that processes streaming data for retrieval-augmented generation.
+description_zh: 面向检索增强生成的图与向量引擎，支持流式数据处理。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1278216455
+          name: katsut/stromadb

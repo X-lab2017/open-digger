@@ -1,0 +1,11 @@
+name: HerdDB
+description: A distributed SQL database developed by Diennea that can be embedded in JVM applications.
+description_zh: Diennea 开发的分布式 SQL 数据库，可嵌入 JVM 应用。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 52507351
+          name: diennea/herddb

@@ -13,6 +13,7 @@ data:
     - graph
     - hierarchical
     - key_value
+    - multi_model
     - multivalue
     - native_xml
     - network

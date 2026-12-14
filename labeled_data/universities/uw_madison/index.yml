@@ -1,0 +1,8 @@
+name: University of Wisconsin–Madison
+name_zh: 威斯康星大学麦迪逊分校
+description: A public research university in Madison, Wisconsin, United States.
+description_zh: 位于美国威斯康星州麦迪逊市的公立研究型大学。
+type: University-0
+data:
+  labels:
+    - sirius

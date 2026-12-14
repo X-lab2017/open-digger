@@ -1,0 +1,11 @@
+name: PostGIS
+description: A spatial database extension for PostgreSQL created by Refractions Research and hosted by OSGeo.
+description_zh: Refractions Research 创建的 PostgreSQL 空间数据库扩展，由 OSGeo 托管。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 1759716
+          name: postgis

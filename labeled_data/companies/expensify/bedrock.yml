@@ -1,0 +1,11 @@
+name: Bedrock
+description: A distributed SQL database developed by Expensify that adds replication and automatic failover to SQLite.
+description_zh: Expensify 基于 SQLite 开发的分布式 SQL 数据库，支持复制和自动故障转移。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 67904342
+          name: Expensify/Bedrock

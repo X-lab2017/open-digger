@@ -1,0 +1,7 @@
+name: SereneDB
+description: A German software company specializing in search and real-time data analytics.
+description_zh: 专注于搜索和实时数据分析的德国软件公司。
+type: Company
+data:
+  labels:
+    - serenedb

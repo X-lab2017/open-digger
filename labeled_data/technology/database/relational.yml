@@ -3,43 +3,131 @@ name_zh: 关系型数据库
 type: Tech-1
 data:
   labels:
+    - ':companies/4paradigm/openmldb'
+    - ':companies/alibaba/flink'
+    - ':companies/alibaba/polardb-pg'
+    - ':companies/altinity/clickhouse'
     - ':companies/amazon/babelfish_for_postgresql'
+    - ':companies/antgroup/horaedb'
+    - ':companies/antgroup/oceanbase'
+    - ':companies/antgroup/seekdb'
+    - ':companies/arroyo/arroyo'
+    - ':companies/baidu/doris'
+    - ':companies/bitnine/agensgraph'
+    - ':companies/bloomberg/comdb2'
+    - ':companies/bytedance/byconity'
+    - ':companies/canonical/dqlite'
+    - ':companies/citus_data/citus'
     - ':companies/clockwork/spacetimedb'
+    - ':companies/cloudera/impala'
+    - ':companies/cloudera/kudu'
     - ':companies/cockroachlabs/cockroachdb'
+    - ':companies/coil/tigerbeetle'
+    - ':companies/confluent/ksqldb'
     - ':companies/databend/databend'
     - ':companies/databricks/neon'
+    - ':companies/databricks/spark'
+    - ':companies/diennea/herddb'
+    - ':companies/dolthub/dolt'
     - ':companies/duckdb/duckdb'
+    - ':companies/ebay/kylin'
+    - ':companies/emq/hstreamdb'
+    - ':companies/enterprisedb/warehousepg'
+    - ':companies/expensify/bedrock'
+    - ':companies/firebolt/firebolt_python_sdk'
+    - ':companies/fluree/fluree'
+    - ':companies/garden_computing/jazz'
+    - ':companies/gel/gel'
+    - ':companies/google/vitess'
+    - ':companies/grafana/mimir'
+    - ':companies/hashdata/cloudberry'
+    - ':companies/heavyai/heavydb'
+    - ':companies/hopsworks/rondb'
     - ':companies/huawei/opengauss'
+    - ':companies/huawei/opengemini'
+    - ':companies/hydra/columnar'
+    - ':companies/hyperparam/squirreling'
     - ':companies/imply/druid'
+    - ':companies/infino/infino'
+    - ':companies/launix/memcp'
     - ':companies/linkedin/pinot'
+    - ':companies/man_group/arcticdb'
+    - ':companies/manticore_software/manticore_search'
     - ':companies/mariadb/mariadb'
+    - ':companies/matrix_origin/matrixone'
     - ':companies/meta/hive'
     - ':companies/meta/prestodb'
     - ':companies/meta/velox'
+    - ':companies/mysql_ab/mysql'
     - ':companies/naver/cubrid'
+    - ':companies/netease/kyuubi'
+    - ':companies/paradedb/paradedb'
+    - ':companies/percona/percona_server'
+    - ':companies/pingcap/tidb'
     - ':companies/questdb/questdb'
     - ':companies/risingwavelabs/risingwave'
+    - ':companies/salesforce/phoenix'
+    - ':companies/serenedb/serenedb'
+    - ':companies/shannon_data/shannonbase'
+    - ':companies/sphereex/shardingsphere'
+    - ':companies/starrocks/starrocks'
+    - ':companies/stoneatom/stonedb'
+    - ':companies/supabase/multigres'
     - ':companies/surrealdb/surrealdb'
+    - ':companies/taos/tdengine'
+    - ':companies/tencent/opentenbase'
+    - ':companies/timeplus/proton'
+    - ':companies/turso/libsql'
+    - ':companies/turso/turso'
+    - ':companies/uber/m3'
+    - ':companies/villagesql/villagesql'
     - ':companies/yandex/clickhouse'
+    - ':companies/yandex/ydb'
     - ':companies/yugabyte/yugabytedb'
+    - ':foundations/firebird/firebird'
     - ':foundations/trino/trino'
+    - ':institutions/cwi/monetdb'
+    - ':institutions/hpi/hyrise'
+    - ':institutions/slac/qserv'
+    - ':projects/alasql'
+    - ':projects/amelie'
+    - ':projects/camusdb'
+    - ':projects/chdb'
+    - ':projects/cnosdb'
+    - ':projects/covenantsql'
     - ':projects/datafusion'
+    - ':projects/gnocchi'
+    - ':projects/h2'
+    - ':projects/hyperbytedb'
+    - ':projects/lakeql'
+    - ':projects/lealone'
+    - ':projects/mnestic'
+    - ':projects/nodedb'
+    - ':projects/open_gpdb'
+    - ':projects/orioledb'
+    - ':projects/rayforcedb'
+    - ':projects/reifydb'
+    - ':projects/retractordb'
+    - ':projects/rqlite'
+    - ':projects/sdb'
+    - ':projects/slothdb'
+    - ':projects/sql_js'
+    - ':projects/sqlite'
+    - ':projects/tinybase'
+    - ':projects/venndb'
+    - ':projects/vsql'
+    - ':universities/basel/polypheny'
+    - ':universities/cmu/bustub'
+    - ':universities/tum/lingodb'
+    - ':universities/uw_madison/sirius'
   platforms:
     - name: GitHub
       type: Code Hosting
       repos:
-        - id: 346976717
-          name: 4paradigm/OpenMLDB
         - id: 107504377
           name: ADBSQL/AntDB
         - id: 623337117
           name: ALTIBASE/altibase
-        - id: 25780780
-          name: AlaSQL/alasql
-        - id: 159717931
-          name: Altinity/ClickHouse
-        - id: 621929252
-          name: ArroyoSystems/arroyo
         - id: 22427082
           name: BTrDB/btrdb-server
         - id: 883391427
@@ -48,14 +136,6 @@ data:
           name: BlazingDB/blazingsql
         - id: 581145740
           name: ByConity/ByConity
-        - id: 52080367
-          name: CUBRID/cubrid
-        - id: 60246359
-          name: ClickHouse/ClickHouse
-        - id: 654870350
-          name: ClockworkLabs/SpacetimeDB
-        - id: 129072319
-          name: CovenantSQL/CovenantSQL
         - id: 151762200
           name: CptTZ/SmallSQL
         - id: 25871447
@@ -66,10 +146,6 @@ data:
           name: DeepFound/deep_engine
         - id: 8799170
           name: DevrexLabs/OrigoDB
-        - id: 67904342
-          name: Expensify/Bedrock
-        - id: 54005538
-          name: FirebirdSQL/firebird
         - id: 1034164151
           name: Frigatebird-db/frigatebird
         - id: 496817075
@@ -92,22 +168,12 @@ data:
           name: LinkedInAttic/sensei
         - id: 3017505
           name: LucidDB/luciddb
-        - id: 19816070
-          name: MariaDB/server
         - id: 135423959
           name: Mckoi/origsqldb
-        - id: 316690542
-          name: MonetDB/MonetDB
-        - id: 1183612568
-          name: NodeDB-Lab/nodedb
-        - id: 684046299
-          name: OpenTenBase/OpenTenBase
         - id: 828849220
           name: OxidizeLabs/ferrite
         - id: 41443810
           name: Postgres-XL/Postgres-XL
-        - id: 605546193
-          name: RayforceDB/rayforce
         - id: 74375185
           name: RedBeardLab/rediSQL
         - id: 1304571083
@@ -116,16 +182,8 @@ data:
           name: Remi-Coulom/joedb
         - id: 574694308
           name: RhizomeDB/rs-rhizome
-        - id: 685897222
-          name: Shannon-Data/ShannonBase
-        - id: 1211492976
-          name: SouravRoy-ETL/slothdb
-        - id: 402945349
-          name: StarRocks/StarRocks
         - id: 590507334
           name: StereoDB/StereoDB
-        - id: 501460708
-          name: StoneAtom/stonedb
         - id: 972754006
           name: SwellDB/SwellDB
         - id: 42580991
@@ -136,50 +194,18 @@ data:
           name: akumuli/Akumuli
         - id: 416777125
           name: alexraffy/sksql
-        - id: 692348247
-          name: amelielabs/amelie
         - id: 700017073
           name: antoniosarosi/mkdb
         - id: 3927863
           name: antonmks/Alenka
-        - id: 358917318
-          name: apache/arrow-datafusion
-        - id: 644742603
-          name: apache/cloudberry
         - id: 1918497
           name: apache/derby
-        - id: 99919302
-          name: apache/doris
-        - id: 6358188
-          name: apache/druid
-        - id: 20587599
-          name: apache/flink
         - id: 41952293
           name: apache/hawq
-        - id: 206444
-          name: apache/hive
-        - id: 496505424
-          name: apache/horaedb
-        - id: 56128733
-          name: apache/impala
         - id: 56214719
           name: apache/incubator-retired-quickstep
         - id: 17971137
           name: apache/incubator-tajo
-        - id: 50647838
-          name: apache/kudu
-        - id: 28738447
-          name: apache/kylin
-        - id: 114619105
-          name: apache/kyuubi
-        - id: 20473418
-          name: apache/phoenix
-        - id: 19961085
-          name: apache/pinot
-        - id: 49876476
-          name: apache/shardingsphere
-        - id: 17165658
-          name: apache/spark
         - id: 3104540
           name: apavlo/h-store
         - id: 134193743
@@ -196,32 +222,14 @@ data:
           name: beardedeagle/mnesiac
         - id: 16109206
           name: biokoda/actordb
-        - id: 91593042
-          name: bloomberg/comdb2
-        - id: 432666326
-          name: camusdb/camusdb
-        - id: 92329433
-          name: canonical/dqlite
         - id: 1099507418
           name: carlosbarbosamexico/narayana
         - id: 372181547
           name: cashapp/pranadb
-        - id: 606433492
-          name: chdb-io/chdb
-        - id: 50874442
-          name: citusdata/citus
-        - id: 207663235
-          name: cmu-db/bustub
         - id: 140325970
           name: cmu-db/noisepage
-        - id: 420965027
-          name: cnosdb/cnosdb
-        - id: 16563587
-          name: cockroachdb/cockroach
         - id: 296950535
           name: codemix/ts-sql
-        - id: 69400326
-          name: confluentinc/ksql
         - id: 551374215
           name: cozodb/cozo
         - id: 132361668
@@ -232,28 +240,16 @@ data:
           name: cznic/ql
         - id: 824462634
           name: darshan117/BroSql
-        - id: 302827809
-          name: databendlabs/databend
         - id: 2894420
           name: deveel/deveeldb
-        - id: 52507351
-          name: diennea/herddb
-        - id: 198683574
-          name: dolthub/dolt
         - id: 8544988
           name: dreamdbvilas/wonderdb
         - id: 97518356
           name: dremio/dremio-oss
-        - id: 138754790
-          name: duckdb/duckdb
-        - id: 1268325095
-          name: earonesty/lakeql
         - id: 341208515
           name: edgelesssys/edgelessdb
         - id: 61373806
           name: elasql/elasql
-        - id: 387622288
-          name: elliotchance/vsql
         - id: 587246478
           name: endatabas/endb
         - id: 183929744
@@ -266,58 +262,28 @@ data:
           name: eztools-software/FileDb
         - id: 13887383
           name: facebookarchive/webscalesql-5.6
-        - id: 388946490
-          name: facebookincubator/velox
         - id: 40127179
           name: featurebasedb/featurebase
-        - id: 392839612
-          name: firebolt-db/firebolt-python-sdk
-        - id: 305513242
-          name: fluree/db
         - id: 600860
           name: fosslc/Ingres
-        - id: 1127534604
-          name: garden-co/jazz
         - id: 29210020
           name: gavioto/fastdb
-        - id: 95817032
-          name: geldata/gel
         - id: 148087762
           name: georgia-tech-db/evadb
         - id: 3084708
           name: ggaughan/ThinkSQL
-        - id: 91715647
-          name: gnocchixyz/gnocchi
         - id: 24650236
           name: google/lovefield
         - id: 14753974
           name: graemedouglas/LittleD
-        - id: 385634291
-          name: grafana/mimir
         - id: 805041952
           name: greenplum-db/gpdb-archive
-        - id: 33745913
-          name: h2database/h2database
-        - id: 90541149
-          name: heavyai/heavydb
         - id: 911776933
           name: hpides/skyrise
-        - id: 291675222
-          name: hstreamdb/hstream
-        - id: 516821813
-          name: hydradatabase/columnar
-        - id: 1101734601
-          name: hyparam/squirreling
-        - id: 1219953365
-          name: hyperbyte-cloud/hyperbytedb
-        - id: 87414843
-          name: hyrise/hyrise
         - id: 13589020
           name: infinidb/infinidb
         - id: 11630463
           name: infinisql/infinisql
-        - id: 1243401750
-          name: infino-ai/infino
         - id: 119234782
           name: jonahharris/osdb-beaglesql
         - id: 119234429
@@ -332,126 +298,56 @@ data:
           name: kocoygroup-id/AsaDB
         - id: 1193777419
           name: lasect/discodb
-        - id: 591417438
-          name: launix-de/memcp
-        - id: 7502247
-          name: lealone/Lealone
-        - id: 509396909
-          name: lingo-db/lingo-db
-        - id: 323389945
-          name: logicalclocks/rondb
-        - id: 23013460
-          name: lsst/qserv
-        - id: 61153677
-          name: m3db/m3
         - id: 442441933
           name: mabel-dev/opteryx
-        - id: 564689243
-          name: man-group/ArcticDB
-        - id: 95614931
-          name: manticoresoftware/manticoresearch
         - id: 429630067
           name: marsupialtail/quokka
-        - id: 339993112
-          name: matrixorigin/matrixone
         - id: 71015036
           name: mattbostock/timbala
         - id: 780362035
           name: maxnilz/sboxdb
-        - id: 226077652
-          name: michalwidera/retractordb
         - id: 463071559
           name: minovakovi/akdb
         - id: 62660036
           name: mozilla/mentat
-        - id: 999616035
-          name: multigres/multigres
         - id: 771847852
           name: myscale/MyScaleDB
-        - id: 24494032
-          name: mysql/mysql-server
         - id: 460512584
           name: mzinsmeister/OxidSQL
-        - id: 351806852
-          name: neondatabase/neon
         - id: 147880351
           name: njaard/sonnerie
         - id: 31960975
           name: nukep/llamadb
-        - id: 372536760
-          name: oceanbase/oceanbase
-        - id: 1080442728
-          name: oceanbase/seekdb
-        - id: 813146214
-          name: open-gpdb/gpdb
-        - id: 507829396
-          name: openGemini/openGemini
-        - id: 276117477
-          name: opengauss-mirror/openGauss-server
-        - id: 432844875
-          name: orioledb/orioledb
-        - id: 660776503
-          name: paradedb/paradedb
         - id: 3766330
           name: pentaho/mondrian
-        - id: 30753733
-          name: percona/percona-server
         - id: 9509125
           name: percona/tokudb-engine
-        - id: 41986369
-          name: pingcap/tidb
         - id: 205350261
           name: pinusdb/pinusdb
         - id: 14702444
           name: pipelinedb/pipelinedb
-        - id: 618452402
-          name: plabayo/venndb
         - id: 510607652
           name: pocketbase/pocketbase
-        - id: 370529505
-          name: polardb/PolarDB-for-PostgreSQL
-        - id: 166387176
-          name: polypheny/Polypheny-DB
         - id: 927442
           name: postgres/postgres
         - id: 258454329
           name: ppml38/icecoal
-        - id: 5349565
-          name: prestodb/presto
         - id: 26774602
           name: proullon/ramsql
         - id: 275838748
           name: qikkDB/qikkdb
-        - id: 19257422
-          name: questdb/questdb
         - id: 95753144
           name: quqiangsheng/abhot
-        - id: 5665061
-          name: radareorg/sdb
         - id: 117920609
           name: radondb/radon
         - id: 206686299
           name: rayokota/kareldb
-        - id: 975773453
-          name: reifydb/reifydb
         - id: 393235957
           name: risinglightdb/risinglight
-        - id: 453068084
-          name: risingwavelabs/risingwave
-        - id: 23247808
-          name: rqlite/rqlite
         - id: 101723057
           name: ryenus/hsqldb
         - id: 2529750
           name: sameeragarwal/blinkdb
-        - id: 1048068299
-          name: serenedb/serenedb
-        - id: 1254385987
-          name: shuruheel/mnestic
-        - id: 817507312
-          name: sirius-db/sirius
-        - id: 57401138
-          name: skaiworldwide-oss/agensgraph
         - id: 1179701067
           name: skel84/allocdb
         - id: 1126115972
@@ -460,10 +356,6 @@ data:
           name: splicemachine/spliceengine
         - id: 510375115
           name: splitgraph/seafowl
-        - id: 3556910
-          name: sql-js/sql.js
-        - id: 176278485
-          name: sqlite/sqlite
         - id: 151367139
           name: stellarsql/StellarSQL
         - id: 12067343
@@ -472,28 +364,12 @@ data:
           name: stewartsmith/drizzle
         - id: 975891605
           name: stoolap/stoolap
-        - id: 436658287
-          name: surrealdb/surrealdb
         - id: 591304097
           name: sutoiku/puffin
-        - id: 196353673
-          name: taosdata/TDengine
         - id: 285012797
           name: tensorbase/tensorbase
-        - id: 254418044
-          name: tigerbeetle/tigerbeetle
-        - id: 678214856
-          name: timeplus-io/proton
-        - id: 443220240
-          name: tinyplex/tinybase
         - id: 22868877
           name: traildb/traildb
-        - id: 166515022
-          name: trinodb/trino
-        - id: 543276238
-          name: tursodatabase/libsql
-        - id: 683347556
-          name: tursodatabase/turso
         - id: 697976
           name: twitter-archive/snowflake
         - id: 646912783
@@ -502,22 +378,12 @@ data:
           name: uber/aresdb
         - id: 234910993
           name: vectorengine/vectorsql
-        - id: 975757837
-          name: villagesql/villagesql-server
-        - id: 11008207
-          name: vitessio/vitess
         - id: 104114230
           name: viyadb/viyadb
-        - id: 964004742
-          name: warehouse-pg/warehouse-pg
         - id: 3900741
           name: wundrian/csql
         - id: 19503320
           name: yaledb/calvin
-        - id: 456549280
-          name: ydb-platform/ydb
-        - id: 105944401
-          name: yugabyte/yugabyte-db
         - id: 23452009
           name: yxymit/DBx1000
         - id: 334353425

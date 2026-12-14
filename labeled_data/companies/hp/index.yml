@@ -1,0 +1,8 @@
+name: Hewlett-Packard
+name_zh: 惠普
+description: An American technology company whose businesses included computing systems, printing and enterprise software.
+description_zh: 曾从事计算系统、打印和企业软件业务的美国科技公司。
+type: Company
+data:
+  labels:
+    - jena

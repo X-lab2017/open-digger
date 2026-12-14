@@ -35,6 +35,7 @@ data:
     - ':companies/harness/litmus'
     - ':companies/huawei/karmada'
     - ':companies/huawei/kubeedge'
+    - ':companies/huawei/opengemini'
     - ':companies/huawei/volcano'
     - ':companies/improbable/thanos'
     - ':companies/intuit/argo'

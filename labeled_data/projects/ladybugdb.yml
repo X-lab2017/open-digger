@@ -1,0 +1,14 @@
+name: LadybugDB
+description: A community fork of Kuzu that provides an embedded columnar graph database with Cypher queries.
+description_zh: 社区基于 Kuzu 开发的嵌入式列式图数据库，支持 Cypher 查询。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 236667260
+          name: LadybugDB
+      repos:
+        - id: 1071734040
+          name: LadybugDB/ladybug

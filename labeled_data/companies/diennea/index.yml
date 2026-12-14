@@ -1,0 +1,7 @@
+name: Diennea
+description: An Italian company providing software and services for digital marketing.
+description_zh: 提供数字营销软件和服务的意大利公司。
+type: Company
+data:
+  labels:
+    - herddb

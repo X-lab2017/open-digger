@@ -1,0 +1,14 @@
+name: eXist-db
+description: A native XML database and application platform created by Wolfgang Meier that supports XQuery.
+description_zh: Wolfgang Meier 创建的原生 XML 数据库和应用平台，支持 XQuery。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 2393489
+          name: eXist-db
+      repos:
+        - id: 11695619
+          name: eXist-db/exist

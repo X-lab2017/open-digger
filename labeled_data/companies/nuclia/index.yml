@@ -1,0 +1,7 @@
+name: Nuclia
+description: A software company specializing in search and retrieval over unstructured data.
+description_zh: 专注于非结构化数据搜索和检索的软件公司。
+type: Company
+data:
+  labels:
+    - nucliadb

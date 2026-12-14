@@ -1,0 +1,11 @@
+name: AgensGraph
+description: A PostgreSQL-based database developed by Bitnine for querying relational and graph data together.
+description_zh: Bitnine 基于 PostgreSQL 开发的数据库，可联合查询关系数据和图数据。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 57401138
+          name: skaiworldwide-oss/agensgraph

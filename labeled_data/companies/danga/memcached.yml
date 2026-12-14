@@ -1,0 +1,11 @@
+name: Memcached
+description: A distributed in-memory cache created by Brad Fitzpatrick at Danga Interactive for LiveJournal.
+description_zh: Brad Fitzpatrick 在 Danga Interactive 为 LiveJournal 创建的分布式内存缓存系统。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 41836
+          name: memcached

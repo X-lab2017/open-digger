@@ -10,3 +10,6 @@ meta:
     - brandenburg land
     - 勃兰登堡州
   category: LAND
+data:
+  labels:
+    - ':institutions/hpi'

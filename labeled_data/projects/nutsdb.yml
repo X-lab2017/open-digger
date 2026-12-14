@@ -1,0 +1,14 @@
+name: NutsDB
+description: An embedded key-value database written in Go with transactional updates and persistent storage.
+description_zh: 用 Go 编写的嵌入式键值数据库，支持事务更新和持久化存储。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 46468653
+          name: nutsdb
+      repos:
+        - id: 160784930
+          name: nutsdb/nutsdb

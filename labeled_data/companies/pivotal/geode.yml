@@ -1,0 +1,11 @@
+name: Apache Geode
+description: A distributed in-memory data grid derived from GemFire and contributed to Apache by Pivotal.
+description_zh: 源自 GemFire 的分布式内存数据网格，由 Pivotal 贡献给 Apache。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 34839383
+          name: apache/geode

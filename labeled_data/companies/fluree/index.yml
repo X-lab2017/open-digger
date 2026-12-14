@@ -1,0 +1,7 @@
+name: Fluree
+description: A company providing graph database and data management technology.
+description_zh: 提供图数据库和数据管理技术的公司。
+type: Company
+data:
+  labels:
+    - fluree

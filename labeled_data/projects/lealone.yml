@@ -1,0 +1,14 @@
+name: Lealone
+description: A project that evolved from a relational database into a full-stack software development agent.
+description_zh: 从关系型数据库演变而来的全栈软件开发智能体项目。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 17430177
+          name: lealone
+      repos:
+        - id: 7502247
+          name: lealone/Lealone

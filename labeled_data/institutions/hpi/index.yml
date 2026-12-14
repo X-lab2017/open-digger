@@ -1,0 +1,8 @@
+name: Hasso Plattner Institute
+name_zh: 哈索·普拉特纳研究所
+description: A research and teaching institute for digital engineering in Potsdam, Germany.
+description_zh: 位于德国波茨坦的数字工程研究与教学机构。
+type: Institution-0
+data:
+  labels:
+    - hyrise

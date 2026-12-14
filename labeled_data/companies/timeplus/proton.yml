@@ -1,0 +1,11 @@
+name: Timeplus Proton
+description: A streaming SQL engine from Timeplus that combines real-time and historical queries.
+description_zh: Timeplus 开发的流式 SQL 引擎，支持实时和历史数据查询。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 678214856
+          name: timeplus-io/proton

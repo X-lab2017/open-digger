@@ -4,6 +4,7 @@ type: Company
 data:
   labels:
     - codewave
+    - kyuubi
   platforms:
     - name: GitHub
       type: Code Hosting

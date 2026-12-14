@@ -1,0 +1,11 @@
+name: Apache Phoenix
+description: A SQL query engine for Apache HBase originally contributed to Apache by Salesforce.
+description_zh: Salesforce 贡献给 Apache 的 SQL 查询引擎，用于查询 Apache HBase 中的数据。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 20473418
+          name: apache/phoenix

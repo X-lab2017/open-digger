@@ -1,0 +1,11 @@
+name: Scratch Data
+description: A data ingestion and analytics platform developed by Scratch Data for collecting and querying events.
+description_zh: Scratch Data 开发的数据采集与分析平台，用于收集和查询事件。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 139174514
+          name: scratchdata

@@ -1,0 +1,11 @@
+name: Turso
+description: A SQLite-compatible database engine written in Rust, developed by Turso under the original name Limbo.
+description_zh: Turso 团队用 Rust 开发的 SQLite 兼容数据库引擎，最初名为 Limbo。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 683347556
+          name: tursodatabase/turso

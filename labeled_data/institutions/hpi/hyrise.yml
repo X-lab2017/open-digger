@@ -1,0 +1,11 @@
+name: Hyrise
+description: An in-memory relational database developed at the Hasso Plattner Institute for database systems research.
+description_zh: 哈索·普拉特纳研究所开发的内存关系型数据库，用于数据库系统研究。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 3465095
+          name: hyrise

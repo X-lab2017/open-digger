@@ -1,0 +1,11 @@
+name: NornicDB
+description: A graph database that combines vector search with historical queries and supports the Neo4j protocol.
+description_zh: 结合向量检索与历史查询的图数据库，兼容 Neo4j 协议。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1111263109
+          name: orneryd/NornicDB

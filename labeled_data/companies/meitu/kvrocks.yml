@@ -1,0 +1,11 @@
+name: Apache Kvrocks
+description: A distributed key-value database originally developed by Meitu that uses RocksDB and supports the Redis protocol.
+description_zh: 美图发起的分布式键值数据库，使用 RocksDB 存储数据，兼容 Redis 协议。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 202483348
+          name: apache/kvrocks

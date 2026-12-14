@@ -1,0 +1,7 @@
+name: Chronicle Software
+description: A software company specializing in low-latency messaging and data storage for financial systems.
+description_zh: 为金融系统提供低延迟消息传输和数据存储技术的软件公司。
+type: Company
+data:
+  labels:
+    - chronicle_map

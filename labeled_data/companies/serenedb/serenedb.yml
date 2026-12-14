@@ -1,0 +1,11 @@
+name: SereneDB
+description: A database developed by SereneDB that combines full-text search and real-time analytics in SQL.
+description_zh: SereneDB 开发的数据库，支持通过 SQL 进行全文检索和实时分析。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 157142833
+          name: serenedb

@@ -1,0 +1,7 @@
+name: FG Forrest
+description: A Czech company providing web development and e-commerce technology services.
+description_zh: 提供网站开发和电子商务技术服务的捷克公司。
+type: Company
+data:
+  labels:
+    - evitadb

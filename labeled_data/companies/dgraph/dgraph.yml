@@ -1,0 +1,11 @@
+name: Dgraph
+description: A distributed graph database developed by Dgraph Labs that supports GraphQL queries and transactions.
+description_zh: Dgraph Labs 开发的分布式图数据库，支持 GraphQL 查询和事务。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 41349039
+          name: dgraph-io/dgraph

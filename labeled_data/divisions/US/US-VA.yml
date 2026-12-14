@@ -13,3 +13,4 @@ data:
   labels:
     - ':companies/capitalone'
     - ':companies/cosmonic'
+    - ':companies/zope'

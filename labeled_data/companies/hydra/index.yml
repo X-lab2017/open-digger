@@ -1,0 +1,7 @@
+name: Hydra
+description: A software company specializing in analytical processing with PostgreSQL.
+description_zh: 专注于 PostgreSQL 分析处理的软件公司。
+type: Company
+data:
+  labels:
+    - columnar

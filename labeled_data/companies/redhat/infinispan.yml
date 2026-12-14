@@ -1,0 +1,11 @@
+name: Infinispan
+description: A distributed in-memory data grid and key-value store created by Manik Surtani at Red Hat's JBoss division.
+description_zh: 由红帽 JBoss 团队的 Manik Surtani 创建的分布式内存数据网格和键值存储系统。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 458093
+          name: infinispan

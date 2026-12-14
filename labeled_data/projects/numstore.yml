@@ -1,0 +1,14 @@
+name: Numstore
+description: An embedded database for storing and retrieving byte sequences and arrays.
+description_zh: 用于存储和检索字节序列与数组的嵌入式数据库。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 293225713
+          name: NumstoreDB
+      repos:
+        - id: 1211040071
+          name: NumstoreDB/Numstore

@@ -11,3 +11,6 @@ meta:
     - prague
     - hlavní město praha
   category: CAPITAL CITY
+data:
+  labels:
+    - ':companies/fg_forrest'

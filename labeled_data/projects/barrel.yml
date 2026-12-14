@@ -1,0 +1,11 @@
+name: Barrel
+description: An embedded database designed for running AI workloads on edge devices.
+description_zh: 面向边缘设备人工智能应用的嵌入式数据库。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 261641073
+          name: barrel-db

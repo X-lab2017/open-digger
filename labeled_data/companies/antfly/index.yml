@@ -1,0 +1,7 @@
+name: Antfly
+description: A software company specializing in distributed databases and search infrastructure.
+description_zh: 专注于分布式数据库和搜索基础设施的软件公司。
+type: Company
+data:
+  labels:
+    - antfly

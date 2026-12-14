@@ -1,0 +1,8 @@
+name: Carnegie Mellon University
+name_zh: 卡内基梅隆大学
+description: A private research university in Pittsburgh, Pennsylvania, United States.
+description_zh: 位于美国宾夕法尼亚州匹兹堡的私立研究型大学。
+type: University-0
+data:
+  labels:
+    - bustub

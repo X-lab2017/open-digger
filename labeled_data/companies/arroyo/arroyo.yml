@@ -1,0 +1,11 @@
+name: Arroyo
+description: A distributed stream processing engine developed by Arroyo Systems that runs SQL queries over live data.
+description_zh: Arroyo Systems 开发的分布式流处理引擎，支持对实时数据执行 SQL 查询。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 115844955
+          name: ArroyoSystems

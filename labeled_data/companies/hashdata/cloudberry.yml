@@ -1,0 +1,11 @@
+name: Apache Cloudberry
+description: A massively parallel relational database initiated by HashData as a fork of Greenplum Database and now incubating at Apache.
+description_zh: 酷克数据基于 Greenplum Database 发起的大规模并行关系型数据库，现为 Apache 孵化项目。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 644742603
+          name: apache/cloudberry

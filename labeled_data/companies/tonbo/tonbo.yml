@@ -1,0 +1,11 @@
+name: Tonbo
+description: An embedded database developed by the Tonbo team for serverless and edge environments.
+description_zh: Tonbo 团队为无服务器和边缘运行环境开发的嵌入式数据库。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 828742634
+          name: tonbo-io/tonbo

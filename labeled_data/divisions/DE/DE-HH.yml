@@ -10,3 +10,6 @@ meta:
     - hamburg land
     - 汉堡市
   category: LAND
+data:
+  labels:
+    - ':companies/reductsoftware'

@@ -1,0 +1,7 @@
+name: Epsilla
+description: A company providing vector search and retrieval infrastructure for AI applications.
+description_zh: 为人工智能应用提供向量搜索和检索基础设施的公司。
+type: Company
+data:
+  labels:
+    - epsilla

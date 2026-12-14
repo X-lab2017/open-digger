@@ -1,0 +1,11 @@
+name: Apache Jena
+description: A Java framework for RDF and SPARQL that originated at HP Labs in Bristol.
+description_zh: 惠普布里斯托尔实验室发起的 Java 语义网框架，支持 RDF 数据处理和 SPARQL 查询。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 7437073
+          name: apache/jena

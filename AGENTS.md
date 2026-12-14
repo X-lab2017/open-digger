@@ -32,7 +32,7 @@ Use these rules when adding or updating entries under `labeled_data/`.
 - Resolve GitHub numeric IDs from the GitHub API rather than copying names alone.
 - Use `orgs` for GitHub organizations and `repos` for individual repositories. Store both the numeric `id` and current canonical `name`.
 - Follow repository redirects and use the current canonical `owner/repository` name while retaining the repository's stable numeric ID.
-- Prefer an organization ID when the label intentionally represents the whole organization; otherwise list only the project repositories in scope.
+- When every repository in a GitHub organization is related to the same project, include the entire organization in the Project label using `orgs`. For organizations that host unrelated projects, list only the repositories in scope using `repos`.
 
 ### Companies and geographic divisions
 

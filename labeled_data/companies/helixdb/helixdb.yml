@@ -1,0 +1,11 @@
+name: HelixDB
+description: A transactional graph database developed by HelixDB with built-in vector and full-text search.
+description_zh: HelixDB 开发的事务型图数据库，内置向量和全文检索。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 893031915
+          name: HelixDB/helix-db

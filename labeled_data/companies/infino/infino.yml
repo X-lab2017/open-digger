@@ -1,0 +1,11 @@
+name: Infino
+description: A search engine developed by Infino AI that combines full-text, vector and SQL queries over the same data.
+description_zh: Infino AI 开发的搜索引擎，支持在同一份数据上执行全文、向量和 SQL 查询。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 284537177
+          name: infino-ai

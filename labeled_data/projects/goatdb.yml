@@ -1,0 +1,11 @@
+name: GoatDB
+description: A peer-to-peer database that synchronizes application data across devices.
+description_zh: 跨设备同步应用数据的点对点数据库。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 191357101
+          name: goatplatform

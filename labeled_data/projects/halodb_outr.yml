@@ -1,0 +1,11 @@
+name: HaloDB (OUTR fork)
+description: An independently maintained fork by OUTR of the HaloDB key-value store originally developed at Yahoo.
+description_zh: OUTR 独立维护的 HaloDB 键值存储分支，原项目由雅虎开发。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 891723751
+          name: outr/HaloDB

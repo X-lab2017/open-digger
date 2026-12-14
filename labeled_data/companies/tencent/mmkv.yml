@@ -1,0 +1,11 @@
+name: MMKV
+description: A mobile key-value storage library developed by Tencent's WeChat team using memory-mapped files.
+description_zh: 腾讯微信团队开发的移动端键值存储库，使用内存映射文件。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 149111813
+          name: Tencent/MMKV

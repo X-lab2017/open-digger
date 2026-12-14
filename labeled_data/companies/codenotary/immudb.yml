@@ -1,0 +1,11 @@
+name: immudb
+description: An append-only database developed by Codenotary that provides cryptographic verification of data history.
+description_zh: Codenotary 开发的仅追加数据库，使用密码学方法验证数据历史。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 220186120
+          name: codenotary/immudb

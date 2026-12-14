@@ -1,0 +1,11 @@
+name: NEventStore
+description: An event storage library for .NET that supports multiple persistence backends.
+description_zh: 支持多种持久化后端的 .NET 事件存储库。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 4486767
+          name: NEventStore

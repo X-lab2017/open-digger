@@ -1,0 +1,11 @@
+name: Percona Server for MySQL
+description: A MySQL distribution developed by Percona with additional diagnostics, backup and performance features.
+description_zh: Percona 开发的 MySQL 发行版，增强了诊断、备份和性能管理功能。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 30753733
+          name: percona/percona-server

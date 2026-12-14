@@ -1,0 +1,11 @@
+name: Squirreling
+description: An asynchronous SQL query engine developed by Hyperparam for accessing remote data.
+description_zh: Hyperparam 开发的异步 SQL 查询引擎，用于访问远程数据。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1101734601
+          name: hyparam/squirreling

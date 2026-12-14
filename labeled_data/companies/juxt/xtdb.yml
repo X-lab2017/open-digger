@@ -1,0 +1,14 @@
+name: XTDB
+description: An immutable SQL database developed by JUXT for querying data across transaction time and valid time.
+description_zh: JUXT 开发的不可变 SQL 数据库，可按事务时间和有效时间查询历史数据。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 80914002
+          name: xtdb
+      repos:
+        - id: 125824259
+          name: xtdb/xtdb

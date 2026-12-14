@@ -1,0 +1,7 @@
+name: Aerospike
+description: A software company developing distributed databases for real-time applications.
+description_zh: 为实时应用开发分布式数据库的软件公司。
+type: Company
+data:
+  labels:
+    - aerospike

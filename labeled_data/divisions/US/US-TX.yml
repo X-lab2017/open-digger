@@ -12,9 +12,11 @@ meta:
 data:
   labels:
     - ':companies/anaconda'
+    - ':companies/codenotary'
     - ':companies/coder'
     - ':companies/hedera'
     - ':companies/nousresearch'
     - ':companies/oracle'
+    - ':companies/typesense'
     - ':companies/xai'
     - ':foundations/openinfra'

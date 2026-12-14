@@ -9,3 +9,6 @@ data:
       orgs:
         - id: 34147222
           name: trinodb
+      repos:
+        - id: 166515022
+          name: trinodb/trino

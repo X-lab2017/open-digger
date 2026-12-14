@@ -1,0 +1,7 @@
+name: Arroyo Systems
+description: A software company specializing in distributed stream processing.
+description_zh: 专注于分布式流处理的软件公司。
+type: Company
+data:
+  labels:
+    - arroyo

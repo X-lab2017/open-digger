@@ -1,0 +1,11 @@
+name: RxDB
+description: A reactive JavaScript database that stores data locally and synchronizes changes across clients.
+description_zh: 支持本地存储和跨客户端同步的响应式 JavaScript 数据库。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 75425073
+          name: pubkey/rxdb

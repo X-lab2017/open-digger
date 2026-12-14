@@ -1,0 +1,14 @@
+name: FerretDB
+description: A document database developed by FerretDB that translates MongoDB protocol operations to PostgreSQL.
+description_zh: FerretDB 开发的文档数据库，将 MongoDB 协议操作转换为 PostgreSQL 操作。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 95204649
+          name: FerretDB
+      repos:
+        - id: 422821402
+          name: FerretDB/FerretDB

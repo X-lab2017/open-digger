@@ -1,0 +1,11 @@
+name: Machbase Neo
+description: A time series database from Machbase with built-in MQTT and HTTP interfaces and visualization tools.
+description_zh: Machbase 开发的时序数据库，内置 MQTT、HTTP 接口和可视化工具。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 584240610
+          name: machbase/neo-server

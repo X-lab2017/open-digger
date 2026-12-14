@@ -1,0 +1,8 @@
+name: HashData
+name_zh: 酷克数据
+description: A Chinese software company specializing in cloud data warehouses and parallel data processing.
+description_zh: 专注于云数据仓库与并行数据处理的中国软件企业。
+type: Company
+data:
+  labels:
+    - cloudberry
