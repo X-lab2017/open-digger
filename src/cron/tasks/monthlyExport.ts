@@ -19,7 +19,11 @@ import { LabelUtil } from '../../labelDataUtils';
 const task: Task = {
   cron: '0 0 5 * *',
   singleInstance: true,
-  callback: async () => {
+  callback: async (_date, args = []) => {
+    if (args.length && (args.length !== 1 || args[0] !== '--labels-only')) {
+      throw new Error('Usage: npm run cron -- monthlyExport [--labels-only]');
+    }
+    const labelsOnly = args[0] === '--labels-only';
 
     const config = await getConfig();
     const logger = getLogger('MonthlyExportTask');
@@ -28,9 +32,14 @@ const task: Task = {
     const exportUserTableName = 'export_user';
 
     const date = new Date();
-    date.setMonth(date.getMonth() - 1);
+    date.setDate(0); // Last day of the previous month, including runs on the 29th–31st.
     const startYear = 2015, startMonth = 1, endYear = date.getFullYear(), endMonth = date.getMonth() + 1;
-    const exportBasePath = join(config.export.path);
+    const exportBasePath = labelsOnly
+      ? process.env.LABEL_EXPORT_PATH || config.export.path || join('local_files', 'label-export')
+      : config.export.path;
+    const labels = [
+      'Project', 'Company', 'University-0', 'Institution-0', 'Foundation', 'Agency-0', 'Tech-0', 'Division-0'
+    ];
 
     const exportMetrics = async () => {
       const getPartition = async (type: 'User' | 'Repo', parts: number = 100): Promise<Array<{ min: number, max: number }>> => {
@@ -74,6 +83,7 @@ const task: Task = {
               for (let field of fields) {
                 const dataArr = row[field.sourceKey];
                 if (!dataArr) {
+                  if (labelsOnly) throw new Error(`Missing field ${field.sourceKey} in ${func.name}`);
                   logger.error(`Can not find field ${field}`);
                   continue;
                 }
@@ -122,28 +132,26 @@ const task: Task = {
           }
         } catch (e) {
           logger.error(`Error on processing metric: ${func.name}, e=${e}`);
+          if (labelsOnly) throw e;
         }
 
-        // write back to local disk in async way
-        (async () => {
-          for (const [path, id] of exportDir.entries()) {
-            if (!existsSync(path)) {
-              mkdirSync(path, { recursive: true });
-            }
-            if (['getRepoActivity', 'getUserActivity', 'repoStars'].includes(func.name)) {
-              // write meta data in activity calculation
-              updateMetaData(join(path, 'meta.json'), {
-                updatedAt: new Date().getTime(),
-                type: option.type ?? undefined,
-                id: String(id).startsWith(':') ? id : parseInt(id),
-              }, true);
-            }
+        for (const [path, id] of exportDir.entries()) {
+          if (!existsSync(path)) {
+            mkdirSync(path, { recursive: true });
           }
+          if (!labelsOnly && ['getRepoActivity', 'getUserActivity', 'repoStars'].includes(func.name)) {
+            // write meta data in activity calculation
+            updateMetaData(join(path, 'meta.json'), {
+              updatedAt: new Date().getTime(),
+              type: option.type ?? undefined,
+              id: String(id).startsWith(':') ? id : parseInt(id),
+            }, true);
+          }
+        }
 
-          for (const [path, content] of exportData.entries()) {
-            writeFileSync(path, JSON.stringify(content));
-          }
-        })();
+        for (const [path, content] of exportData.entries()) {
+          writeFileSync(path, JSON.stringify(content));
+        }
       };
 
       const option: any = { startYear, startMonth, endYear, endMonth, limit: -1 };
@@ -268,9 +276,6 @@ const task: Task = {
       const exportLabelMetrics = async () => {
         logger.info('Start to export label metrics.');
         const option: any = { startYear, startMonth, endYear, endMonth, limit: -1, type: 'label' };
-        const labels = [
-          'Project', 'Company', 'University-0', 'Institution-0', 'Foundation', 'Agency-0', 'Tech-0', 'Division-0'
-        ];
         for (const label of labels) {
           option.repoLabel = LabelUtil.get(label);
           option.groupBy = label;
@@ -292,8 +297,10 @@ const task: Task = {
         logger.info('Export label metrics done.');
       };
 
-      await exportRepoMetrics();
-      await exportUserMetrics();
+      if (!labelsOnly) {
+        await exportRepoMetrics();
+        await exportUserMetrics();
+      }
       await exportLabelMetrics();
     };
 
@@ -312,24 +319,29 @@ const task: Task = {
         writeFileSync(path, JSON.stringify(outputData));
       } catch (e: any) {
         logger.error(`Exception on updating meta data, path=${path}, data=${data}, e=${e.message}`);
+        if (labelsOnly) throw e;
       }
     };
 
     // export meta data for labels
     const exportLabelMeta = async () => {
       logger.info('Start to export label meta.');
-      const labels = [
-        'Project', 'Company', 'University-0', 'Institution-0', 'Foundation', 'Agency-0', 'Tech-0', 'Division-0'
-      ];
 
       const labelDataSql = `SELECT id, name, name_zh, description, description_zh, type FROM labels
        WHERE type IN (${labels.map(label => `'${label}'`).join(',')})`;
+      let labelCount = 0;
       await queryStream(labelDataSql, row => {
+        labelCount++;
         const [id, name, name_zh, description, description_zh, type] = row;
-        updateMetaData(join(exportBasePath, id.substring(1), 'meta.json'), {
+        const dir = join(exportBasePath, id.substring(1));
+        if (labelsOnly) mkdirSync(dir, { recursive: true });
+        updateMetaData(join(dir, 'meta.json'), {
+          ...(labelsOnly && { type: 'label', updatedAt: Date.now(), labels: [], repos: [], contributions: [] }),
           id, name, name_zh, description, description_zh, label_type: type,
-        });
+        }, labelsOnly);
       });
+
+      if (labelsOnly && !labelCount) throw new Error('No label metadata returned');
 
       const parentLablSql = `SELECT id, groupArray([parent_id,parent_name, parent_name_zh, parent_type])
   FROM label_hierarchy WHERE type IN (${labels.map(label => `'${label}'`).join(',')})
@@ -626,11 +638,13 @@ ORDER BY
     };
 
     await exportMetrics();
-    await exportTalentBaseline();
-    await exportLabelData();
-    await exportUserInfo();
-    await exportAllRepoList();
-    await exportAllUserList();
+    if (!labelsOnly) {
+      await exportTalentBaseline();
+      await exportLabelData();
+      await exportUserInfo();
+      await exportAllRepoList();
+      await exportAllUserList();
+    }
     await exportLabelMeta();
 
     logger.info(`Task monthly export done.`);
