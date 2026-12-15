@@ -5,6 +5,7 @@ data:
     - ':companies/horizon_robotics/embodiedgen'
     - ':companies/horizon_robotics/holomotion'
     - ':companies/huggingface/lerobot'
+    - ':companies/nvidia/isaac_gr00t'
     - ':companies/openmind/om1'
     - ':companies/unitree/unitree_mujoco'
     - ':companies/unitree/unitree_rl_gym'

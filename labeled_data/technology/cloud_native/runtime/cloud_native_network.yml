@@ -4,6 +4,7 @@ data:
   labels:
     - ':companies/isovalent/cilium'
     - ':companies/redhat/container_network_interface'
+    - ':companies/tailscale/tailscale'
   platforms:
     - name: GitHub
       type: Code Hosting

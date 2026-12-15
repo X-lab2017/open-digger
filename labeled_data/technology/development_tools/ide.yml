@@ -3,11 +3,14 @@ name_zh: 集成开发环境
 type: Tech-1
 data:
   labels:
+    - ':companies/alibaba/opensumi'
     - ':companies/anysphere/cursor'
     - ':companies/continue/continue'
+    - ':companies/deepin/codeya_ide'
     - ':companies/dfrobot/mindplus_desktop'
     - ':companies/microsoft/vscode'
     - ':companies/myshell/ailice'
     - ':companies/oracle/netbeans'
     - ':companies/zed/zed'
+    - ':foundations/openatom/smartide'
     - ':projects/aider'

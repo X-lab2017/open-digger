@@ -3,6 +3,7 @@ type: Tech-2
 data:
   labels:
     - ':companies/amazon/cli_agent_orchestrator'
+    - ':companies/antgroup/agent_universe'
     - ':companies/bytedance/deer_flow'
     - ':companies/camel_ai/camel'
     - ':companies/camel_ai/owl'

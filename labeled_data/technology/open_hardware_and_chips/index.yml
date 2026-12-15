@@ -1,0 +1,11 @@
+name: Open Hardware and Chips
+name_zh: 开源硬件与芯片
+description: Open processor and circuit designs, electronic design automation tools, development boards, and hardware management firmware.
+description_zh: 涵盖处理器与电路设计、电子设计自动化工具、开发板和硬件管理固件。
+type: Tech-0
+data:
+  labels:
+    - ':companies/huawei/openubmc'
+    - ':foundations/openatom/open_brother'
+    - ':foundations/openatom/opendacs'
+    - ':institutions/cas/xiangshan'

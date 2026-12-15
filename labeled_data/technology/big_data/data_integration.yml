@@ -5,6 +5,8 @@ data:
   labels:
     - ':companies/actiontech/dtle'
     - ':companies/airbyte/airbyte'
+    - ':companies/alibaba/canal'
+    - ':companies/alibaba/datax'
     - ':companies/databend/opendal'
     - ':companies/fivetran/dbt'
     - ':companies/redhat/debezium'
@@ -14,8 +16,6 @@ data:
     - name: GitHub
       type: Code Hosting
       repos:
-        - id: 117965972
-          name: alibaba/DataX
         - id: 282994686
           name: ververica/flink-cdc-connectors
         - id: 2153096

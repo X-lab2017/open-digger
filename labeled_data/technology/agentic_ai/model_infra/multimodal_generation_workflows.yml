@@ -3,6 +3,13 @@ name_zh: 多模态生成工作流
 type: Tech-2
 data:
   labels:
+    - ':companies/antgroup/magic_quill'
+    - ':companies/black_forest_labs/flux'
+    - ':companies/manycore/plankassembly'
+    - ':companies/manycore/spatialgen'
+    - ':companies/myshell/melotts'
+    - ':companies/myshell/openvoice'
     - ':projects/comfyui'
     - ':projects/stable_diffusion_webui'
+    - ':projects/stable_diffusion_webui_forge'
     - ':projects/voicebox'

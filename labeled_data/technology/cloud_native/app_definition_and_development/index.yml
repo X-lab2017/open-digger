@@ -3,6 +3,12 @@ name_zh: 应用定义和开发
 type: Tech-1
 data:
   labels:
+    - ':companies/alibaba/sca'
+    - ':companies/amazon/aws_amplify'
+    - ':companies/antgroup/koupleless'
+    - ':companies/antgroup/sofastack'
+    - ':companies/ibm/open_liberty'
+    - ':companies/restate/restate'
     - application_definition_and_image_build
     - continuous_integration_and_delivery
     - database

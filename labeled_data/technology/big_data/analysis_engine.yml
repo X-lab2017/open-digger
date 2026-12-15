@@ -3,6 +3,8 @@ name_zh: 分析引擎
 type: Tech-1
 data:
   labels:
+    - ':companies/alibaba/graphscope'
+    - ':companies/alibaba/mars'
     - ':companies/amazon/opensearch'
     - ':companies/cnet_networks/solr'
     - ':companies/cratedb/cratedb'
@@ -14,6 +16,7 @@ data:
     - ':companies/meta/hive'
     - ':companies/meta/prestodb'
     - ':companies/microsoft/hbase'
+    - ':companies/polars/polars'
     - ':companies/tigerdata/timescaledb'
     - ':companies/two_sigma/flint'
     - ':companies/yandex/clickhouse'

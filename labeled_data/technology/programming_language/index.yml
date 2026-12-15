@@ -3,20 +3,27 @@ name_zh: 编程语言
 type: Tech-0
 data:
   labels:
+    - ':companies/alibaba/dragonwell'
+    - ':companies/antgroup/jeandle'
+    - ':companies/antgroup/kcl_lang'
     - ':companies/apple/swift'
     - ':companies/google/dart'
     - ':companies/google/go'
     - ':companies/huawei/cangjie'
     - ':companies/jetbrains/kotlin'
     - ':companies/microsoft/dotnet'
+    - ':companies/microsoft/powershell'
     - ':companies/mozilla/rust'
     - ':companies/oracle/java'
+    - ':foundations/openatom/openkona'
     - ':foundations/php/php'
     - ':foundations/python/python'
     - ':foundations/ruby/ruby'
     - ':foundations/zig/zig'
     - ':institutions/bell_labs/cpp'
+    - ':institutions/idea/moonbit'
     - ':universities/mit/julia'
+    - ':universities/pku/tilelang'
     - ':universities/puc_rio/lua'
     - elixir
     - javascript

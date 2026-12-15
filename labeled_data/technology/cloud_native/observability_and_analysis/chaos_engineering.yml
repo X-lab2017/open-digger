@@ -2,6 +2,7 @@ name: Cloud Native - Observability and Analysis - Chaos Engineering
 type: Tech-2
 data:
   labels:
+    - ':companies/alibaba/chaosblade'
     - ':companies/harness/litmus'
     - ':companies/pingcap/chaos_mesh'
   platforms:

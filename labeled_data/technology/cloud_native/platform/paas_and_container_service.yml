@@ -2,7 +2,11 @@ name: Cloud Native - Platform - PaaS/Container Service
 type: Tech-2
 data:
   labels:
+    - ':companies/google/firebase'
+    - ':companies/huanjiyun/sealos'
+    - ':companies/pivotal/cloudfoundry'
     - ':companies/rancher/rancher'
+    - ':projects/coolify'
   platforms:
     - name: GitHub
       type: Code Hosting

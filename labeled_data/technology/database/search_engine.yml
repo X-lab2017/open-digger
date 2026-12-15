@@ -3,7 +3,9 @@ name_zh: 搜索引擎
 type: Tech-1
 data:
   labels:
+    - ':companies/alibaba/havenask'
     - ':companies/amazon/opensearch'
+    - ':companies/bytedance/bytees'
     - ':companies/cnet_networks/solr'
     - ':companies/elastic/elasticsearch'
     - ':companies/manticore_software/manticore_search'

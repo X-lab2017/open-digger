@@ -4,6 +4,7 @@ data:
   labels:
     - ':companies/cosmonic/wasmcloud'
     - ':companies/google/knative'
+    - ':companies/huanjiyun/laf'
     - ':companies/microsoft/keda'
   platforms:
     - name: GitHub

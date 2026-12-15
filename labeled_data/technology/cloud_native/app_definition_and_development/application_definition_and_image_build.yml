@@ -4,6 +4,7 @@ data:
   labels:
     - ':companies/alibaba/kubevela'
     - ':companies/google/helm'
+    - ':companies/huawei/service_comb'
     - ':companies/microsoft/dapr'
     - ':companies/pivotal/buildpacks'
     - ':companies/redhat/kubevirt'
@@ -75,8 +76,6 @@ data:
           name: alibaba/sealer
         - id: 264246502
           name: serverlessworkflow/specification
-        - id: 91674936
-          name: apache/servicecomb-java-chassis
         - id: 358693091
           name: shipwright-io/community
         - id: 118654121

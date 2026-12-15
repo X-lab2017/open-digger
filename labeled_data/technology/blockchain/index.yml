@@ -3,9 +3,16 @@ name_zh: 区块链
 type: Tech-0
 data:
   labels:
+    - ':companies/antgroup/antchain'
+    - ':companies/antgroup/dtvm'
+    - ':companies/baidu/xuperchain'
     - ':companies/consensys/metamask'
+    - ':companies/iotex/iotex'
     - ':companies/llama_corp/defillama'
+    - ':companies/llama_corp/llamanodes'
+    - ':companies/llama_corp/llamapay'
     - ':companies/mysten_labs/sui'
+    - ':companies/paradigm/alloy'
     - ':companies/paradigm/foundry'
     - ':companies/paradigm/reth'
     - ':companies/paradigm/wevm'
@@ -19,10 +26,16 @@ data:
     - ':foundations/linux_foundation/hyperledger/hyperledger_bevel'
     - ':foundations/linux_foundation/hyperledger/hyperledger_cacti'
     - ':foundations/linux_foundation/hyperledger/hyperledger_caliper'
+    - ':foundations/linux_foundation/hyperledger/hyperledger_cello'
+    - ':foundations/linux_foundation/hyperledger/hyperledger_fabric'
     - ':foundations/linux_foundation/hyperledger/hyperledger_firefly'
     - ':foundations/linux_foundation/hyperledger/hyperledger_indy'
     - ':foundations/linux_foundation/hyperledger/hyperledger_iroha'
+    - ':foundations/linux_foundation/hyperledger/hyperledger_solang'
     - ':foundations/linux_foundation/hyperledger/hyperledger_web3j'
+    - ':foundations/openatom/easybaas'
+    - ':foundations/openatom/hyperbench'
+    - ':foundations/openatom/metatoc'
     - ':projects/bitcoin'
   platforms:
     - name: GitHub

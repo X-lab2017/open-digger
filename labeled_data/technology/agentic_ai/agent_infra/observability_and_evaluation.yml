@@ -5,6 +5,7 @@ data:
     - ':companies/arize/phoenix'
     - ':companies/bytedance/coze_loop'
     - ':companies/comet_ml/opik'
+    - ':companies/guardrails/guardrails'
     - ':companies/hermes_labs/lintlang'
     - ':companies/langfuse/langfuse'
     - ':companies/nvidia/skill_spector'

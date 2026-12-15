@@ -3,10 +3,15 @@ type: Tech-2
 data:
   labels:
     - ':companies/alibaba/openyurt'
+    - ':companies/alibaba/sealer'
+    - ':companies/amazon/aws_cdk'
+    - ':companies/antgroup/couler'
+    - ':companies/antgroup/kusion_stack'
     - ':companies/capitalone/cloud_custodian'
     - ':companies/citrix/cloudstack'
     - ':companies/huawei/kubeedge'
     - ':companies/redhat/metal3'
+    - ':foundations/openatom/cloud_hpc'
   platforms:
     - name: GitHub
       type: Code Hosting

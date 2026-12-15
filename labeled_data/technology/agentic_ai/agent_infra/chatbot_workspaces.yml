@@ -2,7 +2,9 @@ name: Chatbot workspaces
 type: Tech-2
 data:
   labels:
+    - ':companies/antgroup/petercat'
     - ':companies/mintplex_labs/anything_llm'
+    - ':companies/naddod/nextchat'
     - ':projects/chatboxai'
     - ':projects/cherry_studio'
     - ':projects/langchain_chatchat'

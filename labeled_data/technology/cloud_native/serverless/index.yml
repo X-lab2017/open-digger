@@ -3,6 +3,7 @@ name_zh: Serverless
 type: Tech-1
 data:
   labels:
+    - ':companies/alibaba/noslate'
     - framework
     - hosted_platform
     - installable_platform

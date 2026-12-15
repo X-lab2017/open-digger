@@ -1,0 +1,15 @@
+name: General-Purpose Libraries and Runtimes
+name_zh: 通用软件库与运行时
+description: Reusable libraries and runtime components for data processing, serialization, asynchronous I/O, localization, and multimedia.
+description_zh: 为多类应用提供数据处理、序列化、异步 I/O、国际化和多媒体能力的软件库与运行时组件。
+type: Tech-0
+data:
+  labels:
+    - ':companies/alibaba/easyexcel'
+    - ':companies/antgroup/fury'
+    - ':foundations/linux_foundation/openjs/globalize'
+    - ':foundations/linux_foundation/openjs/libuv'
+    - ':foundations/linux_foundation/openjs/lodash'
+    - ':foundations/linux_foundation/openjs/messageformat'
+    - ':foundations/linux_foundation/openjs/moment.js'
+    - ':projects/libsdl'

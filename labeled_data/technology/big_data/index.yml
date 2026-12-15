@@ -3,6 +3,8 @@ name_zh: 大数据
 type: Tech-0
 data:
   labels:
+    - ':communities/xlab/open_digger'
+    - ':companies/antgroup/openasce'
     - analysis_engine
     - data_development
     - data_integration

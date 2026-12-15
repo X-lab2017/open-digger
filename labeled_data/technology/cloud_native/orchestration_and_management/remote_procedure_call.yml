@@ -2,6 +2,9 @@ name: Cloud Native - Orchestration & Management - Remote Procedure Call
 type: Tech-2
 data:
   labels:
+    - ':companies/alibaba/dubbo'
+    - ':companies/baidu/brpc'
+    - ':companies/bytedance/cloudwego'
     - ':companies/google/grpc'
   platforms:
     - name: GitHub
@@ -13,8 +16,6 @@ data:
           name: apache/avro
         - id: 384451028
           name: cloudwego/kitex
-        - id: 4710920
-          name: apache/dubbo
         - id: 285864199
           name: zeromicro/go-zero
         - id: 165041732

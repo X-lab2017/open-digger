@@ -10,4 +10,6 @@ data:
     - ':companies/google/a2ui'
     - ':companies/ibm/mcp_context_forge'
     - ':companies/openai/open_responses'
+    - ':companies/solo_io/agentgateway'
     - ':companies/stacklok/toolhive'
+    - ':foundations/linux_foundation/lfai/open_voice_interoperability'

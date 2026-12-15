@@ -3,11 +3,13 @@ type: Tech-2
 data:
   labels:
     - ':companies/alibaba/page_agent'
+    - ':companies/anthropic/mcp_servers'
     - ':companies/browser_use/browser_use'
     - ':companies/bytedance/lark_cli'
     - ':companies/composio/composio'
     - ':companies/firecrawl/firecrawl'
     - ':companies/google/mcp_toolbox'
+    - ':companies/microsoft/fara'
     - ':companies/microsoft/omniparser'
     - ':companies/trycua/cua'
     - ':companies/vercel/agent_browser'

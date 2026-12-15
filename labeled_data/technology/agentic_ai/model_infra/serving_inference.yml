@@ -4,7 +4,9 @@ data:
   labels:
     - ':communities/lmcache/lmcache'
     - ':companies/deepseek/deepinfer'
+    - ':companies/ggml.ai/ggml'
     - ':companies/ggml.ai/llama.cpp'
+    - ':companies/ggml.ai/whisper.cpp'
     - ':companies/huggingface/text_generation_inference'
     - ':companies/intel/openvino'
     - ':companies/lmsys/fastchat'
@@ -13,6 +15,8 @@ data:
     - ':companies/nvidia/tensorrt'
     - ':companies/nvidia/triton'
     - ':companies/xorbits/xinference'
+    - ':foundations/linux_foundation/lfai/adlik'
+    - ':foundations/linux_foundation/lfai/nnstreamer'
     - ':institutions/sh_ai_lab/internlm/lmdeploy'
     - ':projects/mistral_rs'
     - ':projects/mlc_llm'

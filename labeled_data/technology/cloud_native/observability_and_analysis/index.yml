@@ -5,4 +5,5 @@ data:
   labels:
     - chaos_engineering
     - continuous_optimization
+    - feature_flagging
     - observability

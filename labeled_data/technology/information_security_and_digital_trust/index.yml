@@ -1,0 +1,13 @@
+name: Information Security and Digital Trust
+name_zh: 信息安全与数字信任
+description: Software and standards for cryptography, trusted execution, security operations, and digital trust assessment.
+description_zh: 涵盖密码技术、可信执行、安全运营和数字信任评估的软件与标准。
+type: Tech-0
+data:
+  labels:
+    - ':companies/antgroup/hyper_enclave'
+    - ':companies/antgroup/tongsuo'
+    - ':companies/paloaltonetworks/cortex_content'
+    - ':foundations/linux_foundation/lfai/open_voice_trustmark'
+    - ':foundations/openatom/hsm'
+    - ':projects/openssl'

@@ -4,6 +4,7 @@ type: Tech-1
 data:
   labels:
     - ':companies/4paradigm/openmldb'
+    - ':companies/antgroup/ceresdb'
     - ':companies/greptime/greptimedb'
     - ':companies/huawei/opengemini'
     - ':companies/influxdata/influxdb'

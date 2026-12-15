@@ -4,5 +4,9 @@ data:
   labels:
     - ':companies/coreweave/wandb'
     - ':companies/databricks/mlflow'
+    - ':companies/microsoft/interpretml'
     - ':companies/openai/parameter_golf'
+    - ':foundations/linux_foundation/lfai/adversarial_robustness_toolkit'
+    - ':foundations/linux_foundation/lfai/ai_explainability_360_toolkit'
+    - ':foundations/linux_foundation/lfai/ai_fairness_360_toolkit'
     - ':institutions/sh_ai_lab/opencompass'

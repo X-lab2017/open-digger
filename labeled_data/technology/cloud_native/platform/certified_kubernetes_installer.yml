@@ -2,6 +2,7 @@ name: Cloud Native - Platform - Certified Kubernetes Installer
 type: Tech-2
 data:
   labels:
+    - ':companies/fit2cloud/kubeoperator'
     - ':companies/rancher/rancher'
   platforms:
     - name: GitHub

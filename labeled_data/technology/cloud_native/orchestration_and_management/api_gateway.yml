@@ -5,6 +5,7 @@ data:
     - ':companies/ambassadorlabs/emissary_ingress'
     - ':companies/api7/apisix'
     - ':companies/kong/kong'
+    - ':companies/unkeyed/unkey'
   platforms:
     - name: GitHub
       type: Code Hosting

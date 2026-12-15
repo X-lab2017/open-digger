@@ -3,6 +3,8 @@ type: Tech-1
 data:
   labels:
     - ':companies/bluesky/bluesky'
+    - ':companies/dodoedu/video_chat'
     - ':companies/livekit/livekit'
     - ':companies/mattermost/mattermost'
+    - ':companies/segmentfault/answer'
     - ':projects/mastodon'

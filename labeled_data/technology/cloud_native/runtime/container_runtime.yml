@@ -2,7 +2,9 @@ name: Cloud Native - Runtime - Container Runtime
 type: Tech-2
 data:
   labels:
+    - ':companies/alibaba/inclavare_containers'
     - ':companies/amazon/firecracker'
+    - ':companies/antgroup/kata_container'
     - ':companies/docker/containerd'
     - ':companies/redhat/cri_o'
     - ':projects/lima'

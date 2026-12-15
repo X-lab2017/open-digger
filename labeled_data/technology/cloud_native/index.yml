@@ -3,6 +3,9 @@ name_zh: 云原生
 type: Tech-0
 data:
   labels:
+    - ':foundations/linux_foundation/lfai/soajs'
+    - ':foundations/linux_foundation/lfed/akraino'
+    - ':foundations/openatom/ubsice'
     - app_definition_and_development
     - observability_and_analysis
     - orchestration_and_management

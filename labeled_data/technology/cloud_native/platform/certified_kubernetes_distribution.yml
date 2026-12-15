@@ -2,6 +2,7 @@ name: Cloud Native - Platform - Certified Kubernetes Distribution
 type: Tech-2
 data:
   labels:
+    - ':companies/amazon/eks_distro'
     - ':companies/flant/deckhouse'
     - ':companies/rancher/rancher'
     - ':companies/redhat/openshift'
@@ -13,8 +14,6 @@ data:
           name: ilkilab/agorakube
         - id: 85678822
           name: alvistack/ansible-collection-kubernetes
-        - id: 313741735
-          name: aws/eks-distro
         - id: 155447233
           name: Azure/aks-engine
         - id: 54725435

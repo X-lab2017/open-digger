@@ -1,6 +1,9 @@
 name: Cloud Native - Serverless - Tools
 type: Tech-2
 data:
+  labels:
+    - ':companies/alibaba/serverless_devs'
+    - ':companies/antgroup/unieo'
   platforms:
     - name: GitHub
       type: Code Hosting

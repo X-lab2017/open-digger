@@ -4,11 +4,13 @@ data:
   labels:
     - ':companies/activepieces/activepieces'
     - ':companies/antgroup/dbgpt'
+    - ':companies/bytedance/coze'
     - ':companies/datastax/langflow'
     - ':companies/dify_ai/dify'
     - ':companies/fit2cloud/maxkb'
     - ':companies/huanjiyun/fastgpt'
     - ':companies/huawei/openjiuwen'
+    - ':companies/iflytek/astron'
     - ':companies/n8n/n8n'
     - ':companies/stackblitz/bolt.new'
     - ':companies/workday/flowiseai'

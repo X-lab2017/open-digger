@@ -3,17 +3,17 @@ name_zh: 流式计算
 type: Tech-1
 data:
   labels:
+    - ':companies/antgroup/geaflow'
+    - ':companies/google/beam'
+    - ':companies/linkedin/kafka'
     - ':companies/yahoo/pulsar'
+    - ':foundations/linux_foundation/lfed/ekuiper'
   platforms:
     - name: GitHub
       type: Code Hosting
       repos:
-        - id: 2211243
-          name: apache/kafka
         - id: 20587599
           name: apache/flink
-        - id: 50904245
-          name: apache/beam
         - id: 14135470
           name: apache/storm
         - id: 43158694

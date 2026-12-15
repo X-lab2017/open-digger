@@ -10,3 +10,7 @@ data:
     - ':companies/linkedin/datahub'
     - ':companies/netflix/iceberg'
     - ':companies/uber/hudi'
+    - ':foundations/linux_foundation/lfai/amundsen'
+    - ':foundations/linux_foundation/lfai/egeria'
+    - ':foundations/linux_foundation/lfai/marquez'
+    - ':foundations/linux_foundation/lfai/openlineage'

@@ -4,6 +4,7 @@ data:
   labels:
     - ':companies/alibaba/openkruise'
     - ':companies/flant/werf'
+    - ':companies/harness/harness'
     - ':companies/intuit/argo'
     - ':companies/weaveworks/flux'
     - ':companies/whaleops/dolphinscheduler'
@@ -24,8 +25,6 @@ data:
           name: concourse/concourse
         - id: 302922505
           name: devtron-labs/devtron
-        - id: 16607898
-          name: harness/drone
         - id: 2500088
           name: gitlabhq/gitlabhq
         - id: 15155534

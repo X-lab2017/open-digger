@@ -4,7 +4,10 @@ type: Tech-1
 data:
   labels:
     - ':companies/actiontech/sqle'
+    - ':companies/antgroup/sqlflow'
     - ':companies/two_sigma/beakerx'
+    - ':foundations/linux_foundation/lfai/kedro'
+    - ':foundations/linux_foundation/lfai/sparklyr'
   platforms:
     - name: GitHub
       type: Code Hosting

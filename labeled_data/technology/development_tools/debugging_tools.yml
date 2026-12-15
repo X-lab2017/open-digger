@@ -3,5 +3,7 @@ name_zh: 调试工具
 type: Tech-1
 data:
   labels:
+    - ':companies/alibaba/arthas'
     - ':companies/perfma/xpocket'
+    - ':companies/sensiolabs/blackfire'
     - ':companies/trail_of_bits/polytracker'

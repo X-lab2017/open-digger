@@ -3,8 +3,11 @@ type: Tech-2
 data:
   labels:
     - ':companies/alibaba/koordinator'
+    - ':companies/alibaba/kubedl'
     - ':companies/anaconda/dask'
     - ':companies/databricks/spark'
+    - ':companies/google/kubeflow'
     - ':companies/huawei/volcano'
     - ':foundations/linux_foundation/lfai/kserve'
+    - ':foundations/linux_foundation/lfai/tony'
     - ':universities/uc_berkeley/ray'
