@@ -1,4 +1,4 @@
-name: Import labels and publish leaderboard and label metrics
+name: Import labels and publish OpenLeaderboard, label metrics and OpenGalaxy
 
 on:
   workflow_dispatch:
@@ -56,7 +56,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        target: [leaderboard, labels]
+        target: [leaderboard, labels, open-galaxy]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -80,11 +80,12 @@ jobs:
           TZ: Asia/Shanghai
           LABEL_EXPORT_PATH: ${{ runner.temp }}/label-export
         run: |
-          if [[ "${{ matrix.target }}" == labels ]]; then
-            node --max-old-space-size=6144 lib/cron/index.js monthlyExport --labels-only
-          else
-            node lib/scripts/leaderboardNext.js
-          fi
+          case "${{ matrix.target }}" in
+            leaderboard) node lib/scripts/leaderboardNext.js ;;
+            labels) node --max-old-space-size=6144 lib/cron/index.js monthlyExport --labels-only ;;
+            open-galaxy) node --max-old-space-size=6144 lib/scripts/openGalaxy/index.js ;;
+            *) exit 1 ;;
+          esac
       - name: Install ossutil
         working-directory: ${{ runner.temp }}
         run: |
@@ -114,6 +115,18 @@ jobs:
           test -n "$(find "$source_dir" -name data.json -type f -print -quit)"
           ossutil sync "$source_dir/" "$destination/" --force --exclude 'meta.json' --cache-control no-cache
           ossutil cp "$source_dir/meta.json" "$destination/meta.json" --force --cache-control no-cache
+
+      - name: Publish OpenGalaxy snapshot to OSS
+        if: matrix.target == 'open-galaxy'
+        env:
+          OSS_REGION: ${{ vars.OSS_GALAXY_REGION || secrets.OSS_GALAXY_REGION || vars.OSS_REGION || secrets.OSS_REGION }}
+          OSS_ACCESS_KEY_ID: ${{ secrets.OSS_ACCESS_KEY_ID }}
+          OSS_ACCESS_KEY_SECRET: ${{ secrets.OSS_ACCESS_KEY_SECRET }}
+        run: |
+          : "${OSS_REGION:?Set the OSS_GALAXY_REGION or OSS_REGION Actions variable or secret}"
+          : "${OSS_ACCESS_KEY_ID:?Set the OSS_ACCESS_KEY_ID Actions secret}"
+          : "${OSS_ACCESS_KEY_SECRET:?Set the OSS_ACCESS_KEY_SECRET Actions secret}"
+          bash src/scripts/openGalaxy/publish.sh
 
       - name: Publish label metrics and metadata to OSS
         if: matrix.target == 'labels'

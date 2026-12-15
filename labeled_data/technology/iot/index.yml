@@ -6,13 +6,28 @@ data:
     - ':companies/alibaba/alios_things'
     - ':companies/elephant_robotics/mycobot_ros'
     - ':companies/elephant_robotics/pymycobot'
+    - ':companies/emq/emqx'
+    - ':companies/huawei/liteos'
     - ':companies/nabucasa/home_assistant'
+    - ':companies/nordic_semiconductor/nrf_connect'
     - ':companies/rtthread/rtthread'
     - ':companies/slamtec/rplidar'
+    - ':companies/tencent/tobudos'
     - ':companies/unitree/unitree_sdk2'
     - ':companies/zlg/awtk'
+    - ':foundations/csa_iot/matter'
+    - ':foundations/linux_foundation/lfed/baetyl'
+    - ':foundations/linux_foundation/lfed/edgex_foundry'
+    - ':foundations/linux_foundation/lfed/ekuiper'
+    - ':foundations/linux_foundation/lfed/fledge'
+    - ':foundations/linux_foundation/lfed/home_edge'
+    - ':foundations/linux_foundation/lfed/secure_device_onboard'
+    - ':foundations/linux_foundation/openjs/jerryscript'
     - ':foundations/linux_foundation/zephyr'
+    - ':foundations/openatom/openv2x'
+    - ':projects/immortalwrt'
     - ':projects/openwrt'
+    - ':projects/zigbee2mqtt'
   platforms:
     - name: GitHub
       type: Code Hosting
@@ -57,8 +72,6 @@ data:
           name: sitewhere/sitewhere
         - id: 158975124
           name: apache/iotdb
-        - id: 203957456
-          name: OpenAtomFoundation/TencentOS-tiny
         - id: 174448630
           name: jetlinks/jetlinks
         - id: 67934190

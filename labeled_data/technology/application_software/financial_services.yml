@@ -2,7 +2,11 @@ name: Application Software - Financial Services
 type: Tech-1
 data:
   labels:
+    - ':companies/expensify/expensify'
+    - ':companies/lago/lago'
     - ':companies/mifos/fineract'
+    - ':companies/openmeter/openmeter'
     - ':companies/shinnytech/tqsdk'
     - ':companies/stripe/stripe_cli'
     - ':companies/stripe/stripe_sdks'
+    - ':foundations/linux_foundation/openjs/interledger'

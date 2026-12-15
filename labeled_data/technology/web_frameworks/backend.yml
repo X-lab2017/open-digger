@@ -3,8 +3,14 @@ name_zh: Web 开发框架 - 后端
 type: Tech-1
 data:
   labels:
+    - ':companies/360/thinkjs'
+    - ':companies/antgroup/egg'
     - ':companies/laravel/laravel'
+    - ':companies/meta/spring_projects'
     - ':companies/sensiolabs/symfony'
+    - ':companies/sensiolabs/twig'
     - ':companies/variflight/feeyo_nio'
     - ':foundations/linux_foundation/openjs/express'
+    - ':foundations/linux_foundation/openjs/fastify'
+    - ':foundations/openatom/open_solon'
     - ':foundations/ruby/rails'

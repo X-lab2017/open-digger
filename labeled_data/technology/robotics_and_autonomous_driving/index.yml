@@ -1,0 +1,10 @@
+name: Robotics and Autonomous Driving
+name_zh: 机器人与自动驾驶
+description: Software for perception, planning, control, and simulation of robots and autonomous vehicles.
+description_zh: 用于机器人及自主载具感知、规划、控制与仿真的软件。
+type: Tech-0
+data:
+  labels:
+    - ':companies/3drobotics/ardupilot'
+    - ':companies/baidu/apollo'
+    - ':foundations/openatom/carsmos'

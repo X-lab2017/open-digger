@@ -3,11 +3,26 @@ name_zh: 开发工具
 type: Tech-0
 data:
   labels:
+    - ':communities/xlab/hypercrx'
+    - ':communities/xlab/hypertrons'
+    - ':companies/alibaba/lowcode_engine'
+    - ':companies/antgroup/mpaas'
+    - ':companies/bytedance/oceanengine'
     - ':companies/etsy/morgue'
     - ':companies/figma/code_connect'
     - ':companies/ke_holdings/bruno'
     - ':companies/ke_holdings/retrofit_spring_boot_starter'
+    - ':companies/mermaid/mermaidjs'
+    - ':companies/netease/codewave'
+    - ':companies/stackblitz/webcontainer'
     - ':companies/stripe/stripe_cli'
+    - ':companies/tooljet/tooljet'
+    - ':companies/valve/openvr'
+    - ':foundations/linux_foundation/openjs/node_red'
+    - ':foundations/linux_foundation/openjs/nvm'
+    - ':foundations/openatom/openblock'
+    - ':foundations/openatom/ubml'
+    - ':projects/pydantic'
     - build_tools
     - code_quality
     - debugging_tools

@@ -3,4 +3,12 @@ name_zh: 包管理器
 type: Tech-1
 data:
   labels:
+    - ':companies/antgroup/cnpm'
+    - ':companies/astral/rye'
+    - ':companies/astral/uv'
+    - ':companies/deepin/linglong'
+    - ':companies/microsoft/vcpkg'
+    - ':projects/bioconda'
+    - ':projects/conda_forge'
     - ':projects/homebrew'
+    - ':projects/spack'

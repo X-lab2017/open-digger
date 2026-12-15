@@ -3,6 +3,26 @@ name_zh: 应用软件
 type: Tech-0
 data:
   labels:
+    - ':agencies/us_va/caseflow'
+    - ':companies/antgroup/weavefox'
+    - ':companies/bitwarden/bitwarden'
+    - ':companies/camunda/camunda'
+    - ':companies/fit2cloud/halo'
+    - ':companies/formbricks/formbricks'
+    - ':companies/matra_datavision/freecad'
+    - ':companies/microsoft/power_toys'
+    - ':companies/moving_tech_innovations/nammayatri'
+    - ':companies/nammayatri/nammayatri'
+    - ':companies/raycast/raycast'
+    - ':companies/woo/woocommerce'
+    - ':foundations/linux_foundation/openjs/hospitalrun'
+    - ':projects/follow.is'
+    - ':projects/island.is'
+    - ':projects/orca_slicer'
+    - ':projects/organicmaps'
+    - ':projects/qbittorrent'
+    - ':projects/shad_ps4'
+    - ':projects/travel_mapping'
     - browser
     - collaboration_and_storage
     - erp

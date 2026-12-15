@@ -3,6 +3,10 @@ name_zh: 平台
 type: Tech-1
 data:
   labels:
+    - ':companies/huawei/openfuyao'
+    - ':companies/microsoft/azure'
+    - ':companies/tencent/tkestack'
+    - ':companies/ubicloud/ubicloud'
     - certified_kubernetes_distribution
     - certified_kubernetes_hosted
     - certified_kubernetes_installer

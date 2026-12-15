@@ -2,6 +2,22 @@ name: Model Infra
 type: Tech-1
 data:
   labels:
+    - ':companies/alibaba/modelscope'
+    - ':companies/antgroup/aq-medai'
+    - ':companies/antgroup/inclusionai'
+    - ':companies/antgroup/secretflow'
+    - ':companies/bytedance/seed'
+    - ':companies/deepseek/deepseek_r1'
+    - ':companies/deepseek/deepseek_v3'
+    - ':companies/deepseek/deepseek_vl2'
+    - ':companies/horizon_robotics/sparse4d'
+    - ':companies/huawei/ascend'
+    - ':companies/modelbest/openbmb'
+    - ':companies/tongdun/ibond_flex'
+    - ':foundations/linux_foundation/lfai/feast'
+    - ':foundations/linux_foundation/lfai/onnx'
+    - ':institutions/baai/flagos'
+    - ':projects/safetensors'
     - compute_and_scheduling
     - data_governance
     - data_integration

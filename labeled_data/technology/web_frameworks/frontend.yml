@@ -3,11 +3,50 @@ name_zh: Web 开发框架 - 前端
 type: Tech-1
 data:
   labels:
+    - ':companies/360/chimeejs'
+    - ':companies/360/spritejs'
+    - ':companies/650_industries/expo'
+    - ':companies/airbnb/react_dates'
+    - ':companies/alibaba/fusion'
+    - ':companies/alibaba/ice'
+    - ':companies/alibaba/openkraken'
+    - ':companies/alibaba/weex'
+    - ':companies/antgroup/ant_mini_program'
+    - ':companies/antgroup/antd'
+    - ':companies/antgroup/dva'
+    - ':companies/antgroup/karas'
+    - ':companies/antgroup/ng_zorro'
+    - ':companies/antgroup/react_component'
+    - ':companies/antgroup/umi'
+    - ':companies/appsmith/appsmith'
+    - ':companies/baidu/amis'
+    - ':companies/baidu/echarts'
     - ':companies/figma/simple_design_system'
     - ':companies/github/electron'
     - ':companies/google/angular'
     - ':companies/google/flutter'
+    - ':companies/huawei/open_inula'
+    - ':companies/huawei/opentiny'
+    - ':companies/intel/nwjs'
+    - ':companies/lobehub/lobe_theme'
+    - ':companies/material_ui_sas/material_ui'
+    - ':companies/meta/react_native'
+    - ':companies/microsoft/fluentui'
+    - ':companies/nordcraft/nordcraft'
     - ':companies/supermap/iclient_javascript'
+    - ':companies/vercel/next'
+    - ':foundations/linux_foundation/openjs/amp'
+    - ':foundations/linux_foundation/openjs/chassis'
+    - ':foundations/linux_foundation/openjs/dojo'
+    - ':foundations/linux_foundation/openjs/jquery'
+    - ':foundations/linux_foundation/openjs/jquery_mobile'
+    - ':foundations/linux_foundation/openjs/jquery_user_interface'
+    - ':foundations/linux_foundation/openjs/marko'
+    - ':foundations/linux_foundation/openjs/pep'
+    - ':foundations/linux_foundation/openjs/requirejs'
+    - ':foundations/linux_foundation/openjs/sizzle'
+    - ':foundations/openatom/hapjs'
+    - ':foundations/openatom/taro'
     - ':projects/svelte'
     - ':projects/weapp'
   platforms:
@@ -24,8 +63,6 @@ data:
           name: google/material-design-icons
         - id: 10270250
           name: facebook/react
-        - id: 29028775
-          name: facebook/react-native
         - id: 154201259
           name: facebook/hermes
         - id: 129283183
@@ -130,8 +167,6 @@ data:
           name: rollup/rollup
         - id: 13078968
           name: postcss/postcss
-        - id: 70107786
-          name: vercel/next.js
         - id: 307489284
           name: remix-run/remix
         - id: 130884470
@@ -148,8 +183,6 @@ data:
           name: alpinejs/alpine
         - id: 95797174
           name: lit/lit
-        - id: 72717562
-          name: alibaba/ice
         - id: 172702973
           name: alibaba/coobjc
         - id: 173885446
@@ -166,12 +199,8 @@ data:
           name: alipay/SoloPi
         - id: 186744765
           name: areslabs/alita
-        - id: 128624453
-          name: NervJS/taro
         - id: 118392397
           name: jdf2e/nutui
-        - id: 9185792
-          name: apache/echarts
         - id: 11893084
           name: fex-team/webuploader
         - id: 13203894

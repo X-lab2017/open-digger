@@ -3,9 +3,12 @@ type: Tech-2
 data:
   labels:
     - ':agencies/nsa/nifi'
+    - ':companies/alibaba/open_messaging'
     - ':companies/alibaba/rocketmq'
     - ':companies/discord/manifold'
+    - ':companies/google/beam'
     - ':companies/jiguang/jpush_sdks'
+    - ':companies/linkedin/kafka'
     - ':companies/redhat/strimzi'
     - ':companies/synadia/nats'
     - ':companies/yahoo/pulsar'
@@ -21,8 +24,6 @@ data:
           name: apache/spark
         - id: 14135470
           name: apache/storm
-        - id: 50904245
-          name: apache/beam
         - id: 419433905
           name: cdevents/spec
         - id: 26390092
@@ -33,8 +34,6 @@ data:
           name: apache/flink
         - id: 205473061
           name: infinyon/fluvio
-        - id: 2211243
-          name: apache/kafka
         - id: 163074901
           name: kubemq-io/kubemq-community
         - id: 454372510

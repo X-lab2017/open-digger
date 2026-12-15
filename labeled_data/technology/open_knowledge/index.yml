@@ -1,0 +1,19 @@
+name: Open Knowledge
+name_zh: 开放知识
+description: Open educational resources, technical references, programming exercises, contributor training materials, and open access publications.
+description_zh: 涵盖开放课程、技术文档与术语表、编程练习、开源贡献入门材料和开放获取出版物。
+type: Tech-0
+data:
+  labels:
+    - ':companies/mozilla/mdn'
+    - ':foundations/free_ebook/free_programming_books'
+    - ':foundations/girlscript/gssoc24'
+    - ':foundations/linux_foundation/lfai/datapractices'
+    - ':foundations/linux_foundation/lfai/opends4all'
+    - ':foundations/linux_foundation/lfed/open_glossary_of_edge_computing'
+    - ':projects/daily_codeforce_problems'
+    - ':projects/first_contributions'
+    - ':projects/open_journals'
+    - ':projects/spring_boot_tutorials'
+    - ':projects/the_algorithms'
+    - ':projects/woowacourse_precourse'

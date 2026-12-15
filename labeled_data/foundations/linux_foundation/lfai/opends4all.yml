@@ -1,11 +1,11 @@
 name: OpenDS4All
-description: Egeria core provides open metadata and governance frameworks for data tools and platforms.
-description_zh: Egeria 核心为数据工具和平台提供开源元数据与治理框架。
+description: OpenDS4All provides modular teaching materials, lecture slides, and Jupyter notebooks for data science and data engineering courses.
+description_zh: OpenDS4All 为数据科学和数据工程课程提供模块化教材、讲义和 Jupyter 笔记本。
 type: Project
 data:
   platforms:
     - name: GitHub
       type: Code Hosting
-      orgs:
-        - id: 14320221
-          name: odpi
+      repos:
+        - id: 201327718
+          name: odpi/OpenDS4All

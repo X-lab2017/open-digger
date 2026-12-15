@@ -3,6 +3,7 @@ type: Tech-2
 data:
   labels:
     - ':communities/llm_d/llm_d'
+    - ':companies/antgroup/modelpack'
     - ':companies/bentoml/bentoml'
     - ':companies/fit2cloud/1panel'
     - ':companies/gpustack/gpustack'
@@ -11,3 +12,4 @@ data:
     - ':companies/nvidia/dynamo'
     - ':companies/ollama/ollama'
     - ':companies/redhat/ramalama'
+    - ':foundations/linux_foundation/lfai/forestflow'

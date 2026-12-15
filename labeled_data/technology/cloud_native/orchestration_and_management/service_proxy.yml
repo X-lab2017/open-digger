@@ -2,8 +2,11 @@ name: Cloud Native - Orchestration & Management - Service Proxy
 type: Tech-2
 data:
   labels:
+    - ':companies/antgroup/mosn'
     - ':companies/lyft/envoy'
+    - ':companies/vmware/contour'
     - ':companies/yahoo/trafficserver'
+    - ':foundations/openatom/opennjet'
   platforms:
     - name: GitHub
       type: Code Hosting

@@ -4,5 +4,6 @@ data:
   labels:
     - ':companies/alibaba/ms_swift'
     - ':companies/ke_holdings/belle'
+    - ':companies/openpipe/openpipe'
     - ':companies/unsloth_ai/unsloth'
     - ':projects/llama_factory'

@@ -2,15 +2,19 @@ name: Cloud Native - Orchestration & Management - Scheduling & Orchestration
 type: Tech-2
 data:
   labels:
+    - ':companies/alibaba/fluid'
+    - ':companies/alibaba/ocm'
     - ':companies/cosmonic/wasmcloud'
     - ':companies/google/knative'
     - ':companies/google/kubeflow'
     - ':companies/huawei/karmada'
+    - ':companies/huawei/kurator'
     - ':companies/huawei/volcano'
     - ':companies/microsoft/keda'
     - ':companies/prefect/prefect'
     - ':companies/upbound/crossplane'
     - ':foundations/linux_foundation/cncf/kubernetes'
+    - ':foundations/linux_foundation/lfed/open_horizon'
   platforms:
     - name: GitHub
       type: Code Hosting

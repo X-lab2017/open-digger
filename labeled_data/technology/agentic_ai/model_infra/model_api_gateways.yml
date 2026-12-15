@@ -4,7 +4,9 @@ data:
   labels:
     - ':communities/omniroute/omniroute'
     - ':companies/alibaba/higress'
+    - ':companies/antgroup/aigw'
     - ':companies/berriai/litellm'
+    - ':companies/tetrate/agent_router'
     - ':projects/cli_proxy_api'
     - ':projects/new_api'
     - ':projects/one_api'

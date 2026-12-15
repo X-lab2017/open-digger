@@ -2,6 +2,7 @@ name: Agent Infra
 type: Tech-1
 data:
   labels:
+    - ':companies/anthropic/skills'
     - agent_interfaces
     - agentic_coding
     - chatbot_workspaces

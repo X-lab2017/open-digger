@@ -2,6 +2,8 @@ name: Cloud Native - Provisioning - Key Management
 type: Tech-2
 data:
   labels:
+    - ':companies/gravitational/teleport'
+    - ':companies/hashicorp/vault'
     - ':foundations/linux_foundation/cncf/spiffe'
     - ':foundations/linux_foundation/cncf/spire'
   platforms:
@@ -28,9 +30,5 @@ data:
           name: square/keywhiz
         - id: 145011089
           name: buzzfeed/sso
-        - id: 31558937
-          name: gravitational/teleport
         - id: 351043495
           name: SpectralOps/Teller
-        - id: 31288958
-          name: hashicorp/vault

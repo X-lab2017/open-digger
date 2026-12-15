@@ -3,9 +3,11 @@ name_zh: 游戏引擎
 type: Tech-1
 data:
   labels:
+    - ':companies/antgroup/galacean'
     - ':companies/opera/gamemaker'
     - ':foundations/bevy/bevy'
     - ':foundations/godot/godot_engine'
+    - ':foundations/openatom/dora_ssr'
     - ':projects/cataclysm_dda'
     - ':projects/redot_engine'
     - ':projects/space_station_14'

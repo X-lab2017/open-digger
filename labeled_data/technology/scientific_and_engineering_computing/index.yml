@@ -1,0 +1,12 @@
+name: Scientific and Engineering Computing
+name_zh: 科学与工程计算
+description: Computational methods and software for scientific analysis, numerical simulation, probabilistic modeling, and engineering design.
+description_zh: 用于科学分析、数值仿真、概率建模和工程设计的计算方法与软件。
+type: Tech-0
+data:
+  labels:
+    - ':companies/cssc/gpac'
+    - ':foundations/linux_foundation/lfai/kompute'
+    - ':foundations/linux_foundation/lfai/pyro'
+    - ':institutions/cern/alice_o2'
+    - ':projects/open_water_analytics'

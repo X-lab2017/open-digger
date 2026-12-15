@@ -9,6 +9,7 @@ data:
     - ':companies/prefect/prefect'
     - ':companies/whaleops/dolphinscheduler'
     - ':foundations/apache/arrow'
+    - ':foundations/linux_foundation/lfai/flyte'
   platforms:
     - name: GitHub
       type: Code Hosting

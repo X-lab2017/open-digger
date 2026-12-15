@@ -3,6 +3,7 @@ type: Tech-2
 data:
   labels:
     - ':companies/alibaba/dragonfly'
+    - ':companies/daocloud/public_image_mirror'
     - ':companies/vmware/harbor'
   platforms:
     - name: GitHub

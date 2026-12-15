@@ -3,5 +3,16 @@ name_zh: 测试工具
 type: Tech-1
 data:
   labels:
+    - ':companies/airbnb/enzyme'
+    - ':companies/antgroup/macaca'
+    - ':companies/fit2cloud/metersphere'
+    - ':companies/microsoft/playwright'
+    - ':companies/novell/openqa'
     - ':companies/tongdun/data4test'
     - ':companies/trail_of_bits/deepstate'
+    - ':foundations/linux_foundation/openjs/appium'
+    - ':foundations/linux_foundation/openjs/intern'
+    - ':foundations/linux_foundation/openjs/mocha'
+    - ':foundations/linux_foundation/openjs/qunit'
+    - ':foundations/linux_foundation/openjs/webdriverio'
+    - ':projects/api_testing'

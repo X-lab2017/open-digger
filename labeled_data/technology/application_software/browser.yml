@@ -3,4 +3,7 @@ type: Tech-1
 data:
   labels:
     - ':companies/brave/brave'
+    - ':foundations/openatom/miniblink'
     - ':projects/ladybird'
+    - ':projects/ublock_origin'
+    - ':projects/zen_browser'

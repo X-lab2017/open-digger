@@ -3,6 +3,14 @@ name_zh: 数据可视化
 type: Tech-1
 data:
   labels:
+    - ':communities/xlab/open_galaxy'
+    - ':companies/airbnb/superset'
+    - ':companies/antgroup/antv'
+    - ':companies/baidu/echarts'
+    - ':companies/baidu/huiyan'
+    - ':companies/elastic/kibana'
+    - ':companies/fit2cloud/dataease'
+    - ':companies/grafana/grafana'
     - ':companies/kitware/trame'
     - ':companies/kitware/vtk_js'
     - ':companies/metabase/metabase'
@@ -15,12 +23,6 @@ data:
       repos:
         - id: 943149
           name: d3/d3
-        - id: 9185792
-          name: apache/echarts
-        - id: 15111821
-          name: grafana/grafana
-        - id: 39464018
-          name: apache/superset
         - id: 13926404
           name: getredash/redash
         - id: 85095608
@@ -55,5 +57,3 @@ data:
           name: keen/explorer
         - id: 54937496
           name: PatMartin/Dex
-        - id: 7833168
-          name: elastic/kibana

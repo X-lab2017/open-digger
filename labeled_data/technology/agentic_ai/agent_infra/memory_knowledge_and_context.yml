@@ -2,16 +2,20 @@ name: Memory, knowledge & context
 type: Tech-2
 data:
   labels:
+    - ':companies/antgroup/openspg'
     - ':companies/antgroup/seekdb'
     - ':companies/bytedance/openviking'
     - ':companies/chroma/chroma'
     - ':companies/cognee/cognee'
+    - ':companies/epsilla/epsilla'
     - ':companies/headroomlabs/headroom'
     - ':companies/infiniflow/ragflow'
     - ':companies/lancedb/lancedb'
+    - ':companies/marqo/marqo'
     - ':companies/mem0/mem0'
     - ':companies/microsoft/graphrag'
     - ':companies/nevamind_ai/memu'
+    - ':companies/nuclia/nucliadb'
     - ':companies/qdrant/qdrant'
     - ':companies/siyuan_note/siyuan_note'
     - ':companies/supabase/supabase'

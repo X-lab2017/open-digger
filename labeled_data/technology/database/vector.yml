@@ -7,6 +7,7 @@ data:
     - ':companies/alibaba/zvec'
     - ':companies/antfly/antfly'
     - ':companies/antgroup/seekdb'
+    - ':companies/antgroup/vsag'
     - ':companies/chroma/chroma'
     - ':companies/couchbase/bleve'
     - ':companies/helixdb/helixdb'

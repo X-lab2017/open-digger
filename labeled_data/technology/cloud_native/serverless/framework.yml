@@ -2,7 +2,9 @@ name: Cloud Native - Serverless - Framework
 type: Tech-2
 data:
   labels:
+    - ':companies/alibaba/midway'
     - ':companies/microsoft/dapr'
+    - ':foundations/linux_foundation/openjs/architect'
   platforms:
     - name: GitHub
       type: Code Hosting

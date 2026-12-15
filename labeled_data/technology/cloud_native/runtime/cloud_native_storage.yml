@@ -2,11 +2,13 @@ name: Cloud Native - Runtime - Cloud Native Storage
 type: Tech-2
 data:
   labels:
+    - ':companies/alibaba/vineyard'
     - ':companies/jd/cubefs'
     - ':companies/juicedata/juicefs'
     - ':companies/quantum/rook'
     - ':companies/rancher/longhorn'
     - ':companies/redhat/ceph'
+    - ':foundations/linux_foundation/lfai/datashim'
   platforms:
     - name: GitHub
       type: Code Hosting

@@ -140,12 +140,8 @@ identity and entity corrections listed here are separate from industry mapping.
 | `:companies/dodoedu/video_chat` | No project description or usable README was available to establish its intended use; the education company name alone is insufficient. |
 | `:companies/nammayatri/nammayatri` | Duplicate of `:companies/moving_tech_innovations/nammayatri`; both reference the same GitHub organization. |
 | `:foundations/linux_foundation/lfai/open_voice_trustmark` | No project description; the scope of the referenced organization needs review before selecting an industry. |
-| `:foundations/linux_foundation/lfai/opends4all` | The name refers to OpenDS4All, but the description and GitHub organization refer to Egeria/ODPi. Correct the project identity before assigning an industry. |
+| `:foundations/linux_foundation/lfai/opends4all` | The project now covers the [OpenDS4All teaching materials](https://github.com/odpi/OpenDS4All). Its industry assignment is pending review. |
 | `:projects/god_bless` | No description, technical classification, or usable README to establish the project purpose. |
-
-OpenDS4All currently repeats the [ODPi organization](https://github.com/odpi)
-used by the Egeria label; it must not be classified as an educational project until
-its own entities are resolved.
 
 ## TRAE identity correction
 

@@ -2,6 +2,7 @@ name: Cloud Native - Orchestration & Management - Coordination & Service Discove
 type: Tech-2
 data:
   labels:
+    - ':companies/alibaba/nacos'
     - ':companies/google/coredns'
     - ':companies/redhat/etcd'
   platforms:
@@ -14,7 +15,5 @@ data:
           name: k8gb-io/k8gb
         - id: 513743595
           name: kubewharf/kubebrain
-        - id: 137451403
-          name: alibaba/nacos
         - id: 5198041
           name: Netflix/eureka

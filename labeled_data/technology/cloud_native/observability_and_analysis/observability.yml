@@ -2,19 +2,27 @@ name: Cloud Native - Observability and Analysis - Observability
 type: Tech-2
 data:
   labels:
+    - ':companies/amazon/aws_distro_for_opentelemetry'
     - ':companies/amazon/opensearch'
+    - ':companies/antgroup/openderisk'
+    - ':companies/antgroup/trass_stack'
     - ':companies/datadog/datadog'
     - ':companies/google/opentelemetry'
     - ':companies/grafana/cortex'
+    - ':companies/grafana/grafana'
+    - ':companies/grafana/loki'
+    - ':companies/grafana/tempo'
     - ':companies/harmonycloud/kindling'
     - ':companies/improbable/thanos'
     - ':companies/influxdata/influxdb'
+    - ':companies/newrelic/newrelic'
     - ':companies/parseable/parseable'
     - ':companies/soundcloud/prometheus'
     - ':companies/treasure_data/fluentd'
     - ':companies/uber/jaeger'
     - ':companies/victoriametrics/victoriametrics'
     - ':foundations/linux_foundation/cncf/openmetrics'
+    - ':projects/skywalking'
   platforms:
     - name: GitHub
       type: Code Hosting
@@ -23,14 +31,10 @@ data:
           name: megaease/easeagent
         - id: 99251094
           name: elastic/apm-server
-        - id: 236055696
-          name: grafana/tempo
         - id: 46904685
           name: opentracing/opentracing-go
         - id: 25459400
           name: pinpoint-apm/pinpoint
-        - id: 45721011
-          name: apache/skywalking
         - id: 133340671
           name: sofastack/sofa-tracer
         - id: 31788540
@@ -39,8 +43,6 @@ data:
           name: kubeshop/tracetest
         - id: 4576305
           name: openzipkin/zipkin
-        - id: 129717717
-          name: grafana/loki
         - id: 430536935
           name: loggie-io/loggie
         - id: 1090311
@@ -59,8 +61,6 @@ data:
           name: open-falcon/falcon-plus
         - id: 130035428
           name: foniod/foniod
-        - id: 15111821
-          name: grafana/grafana
         - id: 385634291
           name: grafana/mimir
         - id: 4254338

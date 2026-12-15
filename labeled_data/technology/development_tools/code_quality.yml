@@ -4,5 +4,8 @@ type: Tech-1
 data:
   labels:
     - ':companies/actiontech/sqle'
+    - ':companies/astral/ruff'
     - ':companies/trail_of_bits/fickling'
     - ':companies/trail_of_bits/graphtage'
+    - ':foundations/linux_foundation/openjs/eslint'
+    - ':foundations/linux_foundation/openjs/webhint.io'

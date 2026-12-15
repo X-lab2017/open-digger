@@ -3,9 +3,11 @@ name_zh: 数据存储
 type: Tech-1
 data:
   labels:
+    - ':companies/alibaba/celeborn'
     - ':companies/databricks/delta_lake'
     - ':companies/juicedata/juicefs'
     - ':companies/netflix/iceberg'
+    - ':companies/tencent/ozone'
     - ':companies/uber/hudi'
   platforms:
     - name: GitHub
@@ -29,7 +31,5 @@ data:
           name: apache/carbondata
         - id: 20675635
           name: apache/parquet-format
-        - id: 212382406
-          name: apache/ozone
         - id: 25507371
           name: apache/hadoop-hdfs
