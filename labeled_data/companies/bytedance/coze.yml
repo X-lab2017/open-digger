@@ -1,5 +1,7 @@
 name: Coze
 type: Project
+description: Coze provides visual tools for building, debugging, deploying and evaluating AI agents.
+description_zh: Coze 提供可视化工具，帮助开发者构建、调试、部署和评估 AI 智能体。
 data:
   platforms:
     - name: GitHub

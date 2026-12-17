@@ -1,4 +1,7 @@
 name: Pre-Train · Evaluation & observability
+name_zh: 预训练 · 评估与可观测性
+description: Experiment tracking and evaluation tools monitor training progress and compare model performance.
+description_zh: 实验跟踪与评估工具用于监测训练进度，比较不同模型的表现。
 type: Tech-2
 data:
   labels:

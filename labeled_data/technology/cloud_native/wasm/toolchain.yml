@@ -1,4 +1,7 @@
 name: Cloud Native - Wasm - Toolchain
+name_zh: Wasm 工具链
+description: Compilers, linkers and related tools turn source code into WebAssembly modules.
+description_zh: 编译器、链接器等工具将源代码转换为 WebAssembly 模块。
 type: Tech-2
 data:
   platforms:

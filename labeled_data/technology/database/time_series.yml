@@ -1,10 +1,12 @@
 name: Database - Time Series
 name_zh: 时序数据库
+description: Time series databases store timestamped observations and support queries and aggregations over time intervals.
+description_zh: 时序数据库存储带时间戳的观测数据，支持按时间区间查询和聚合。
 type: Tech-1
 data:
   labels:
     - ':companies/4paradigm/openmldb'
-    - ':companies/antgroup/ceresdb'
+    - ':companies/antgroup/horaedb'
     - ':companies/greptime/greptimedb'
     - ':companies/huawei/opengemini'
     - ':companies/influxdata/influxdb'

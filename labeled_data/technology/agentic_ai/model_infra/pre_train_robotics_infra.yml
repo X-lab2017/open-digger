@@ -1,4 +1,7 @@
 name: Pre-Train · Robotics infra
+name_zh: 预训练 · 机器人基础设施
+description: Robotics simulators and data tools support the collection of demonstrations and the training of robot control policies.
+description_zh: 机器人仿真平台与数据工具支持采集示范数据和训练机器人控制策略。
 type: Tech-2
 data:
   labels:

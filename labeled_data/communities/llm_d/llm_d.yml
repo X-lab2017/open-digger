@@ -1,5 +1,7 @@
 name: llm-d
 type: Project
+description: llm-d orchestrates distributed language model inference on Kubernetes and routes requests based on server load and cached context.
+description_zh: llm-d 在 Kubernetes 上编排大语言模型的分布式推理，根据服务负载和上下文缓存情况分发请求。
 data:
   platforms:
     - name: GitHub

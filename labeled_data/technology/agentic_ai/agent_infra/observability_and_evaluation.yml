@@ -1,4 +1,7 @@
 name: Observability & evaluation
+name_zh: 可观测性与评估
+description: Tracing and evaluation tools record agent actions and measure how well agents complete tasks.
+description_zh: 追踪与评估工具记录智能体的操作，衡量任务完成质量。
 type: Tech-2
 data:
   labels:

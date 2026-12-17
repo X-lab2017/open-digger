@@ -1,4 +1,7 @@
 name: Cloud Native - Serverless - Installable Platform
+name_zh: 可自建的无服务器平台
+description: Teams can install these platforms on their own infrastructure to run event-driven applications.
+description_zh: 团队可在自己的基础设施上安装这类平台，运行事件驱动的应用。
 type: Tech-2
 data:
   labels:

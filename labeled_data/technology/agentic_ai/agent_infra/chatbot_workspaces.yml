@@ -1,10 +1,12 @@
 name: Chatbot workspaces
+name_zh: 对话式 AI 工作台
+description: Chat applications bring model selection, conversation history and document search into one workspace.
+description_zh: 在同一工作区内选择模型、管理对话记录并检索文档。
 type: Tech-2
 data:
   labels:
     - ':companies/antgroup/petercat'
     - ':companies/mintplex_labs/anything_llm'
-    - ':companies/naddod/nextchat'
     - ':projects/chatboxai'
     - ':projects/cherry_studio'
     - ':projects/langchain_chatchat'

@@ -1,5 +1,7 @@
 name: AG-UI
 type: Project
+description: AG-UI is an event-based protocol that lets AI agents and application interfaces exchange messages, tool calls and state updates in real time.
+description_zh: AG-UI 是一种基于事件的交互协议，让 AI 智能体与应用前端实时交换消息、工具调用和状态更新。
 data:
   platforms:
     - name: GitHub

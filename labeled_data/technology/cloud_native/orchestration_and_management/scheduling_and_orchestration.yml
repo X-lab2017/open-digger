@@ -1,4 +1,7 @@
 name: Cloud Native - Orchestration & Management - Scheduling & Orchestration
+name_zh: 调度与编排
+description: Schedulers assign workloads to available resources, and orchestrators manage deployment, scaling and recovery.
+description_zh: 调度器为工作负载分配可用资源，编排系统负责部署、扩缩容和故障恢复。
 type: Tech-2
 data:
   labels:

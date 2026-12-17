@@ -1,4 +1,7 @@
 name: Data · Governance
+name_zh: 数据治理
+description: Data catalogs, version histories and lineage records help teams track the origin and use of datasets.
+description_zh: 通过数据目录、版本历史和血缘记录追踪数据集的来源与用途。
 type: Tech-2
 data:
   labels:

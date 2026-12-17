@@ -1,5 +1,7 @@
 name: Koog
 type: Project
+description: Koog is a Kotlin and Java framework for building AI agents and coordinating workflows that use language models and tools.
+description_zh: Koog 是面向 Kotlin 和 Java 的智能体开发框架，可编排调用语言模型和工具的工作流。
 data:
   platforms:
     - name: GitHub

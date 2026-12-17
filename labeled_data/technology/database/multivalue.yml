@@ -1,5 +1,7 @@
 name: Database - Multivalue
 name_zh: 多值数据库
+description: Multivalue databases allow a single field in a record to hold multiple values.
+description_zh: 多值数据库允许一条记录中的同一字段存储多个值。
 type: Tech-1
 data:
   platforms:

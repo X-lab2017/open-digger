@@ -1,5 +1,7 @@
 name: LiveKit Agents
 type: Project
+description: LiveKit Agents connects speech recognition, language models and speech synthesis to build real-time voice agents.
+description_zh: LiveKit Agents 将语音识别、语言模型和语音合成结合起来，用于构建实时语音对话智能体。
 data:
   platforms:
     - name: GitHub

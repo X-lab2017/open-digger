@@ -1,5 +1,7 @@
 name: Cloud Native - Runtime
 name_zh: 运行时
+description: Runtime infrastructure runs containers and provides networking and storage for workloads.
+description_zh: 运行时基础设施负责运行容器，并为工作负载提供网络与存储。
 type: Tech-1
 data:
   labels:

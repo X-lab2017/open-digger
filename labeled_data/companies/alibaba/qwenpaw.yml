@@ -1,5 +1,7 @@
 name: QwenPaw
 type: Project
+description: QwenPaw is a personal AI assistant that runs locally or in the cloud, connects to messaging apps and supports custom skills and plugins.
+description_zh: QwenPaw 是一款可在本地或云端部署的个人 AI 助手，能接入多种聊天应用，支持自定义技能和插件。
 data:
   platforms:
     - name: GitHub

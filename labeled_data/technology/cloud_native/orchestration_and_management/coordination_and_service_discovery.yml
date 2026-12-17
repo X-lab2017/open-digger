@@ -1,4 +1,7 @@
 name: Cloud Native - Orchestration & Management - Coordination & Service Discovery
+name_zh: 分布式协调与服务发现
+description: These tools coordinate distributed components and help clients locate available service instances.
+description_zh: 这类工具协调分布式组件的运行，并帮助客户端找到可用的服务实例。
 type: Tech-2
 data:
   labels:

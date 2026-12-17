@@ -1,4 +1,7 @@
 name: Cloud Native - Provisioning - Container Registry
+name_zh: 容器镜像仓库
+description: Container registries store and distribute images and manage their versions and access permissions.
+description_zh: 容器镜像仓库存储和分发镜像，并管理镜像版本与访问权限。
 type: Tech-2
 data:
   labels:

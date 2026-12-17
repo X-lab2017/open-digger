@@ -1,4 +1,7 @@
 name: Data · Integration
+name_zh: 数据集成
+description: Data pipelines collect, parse and transform information from multiple sources for use by models.
+description_zh: 数据管道采集、解析和转换来自不同来源的数据，供模型使用。
 type: Tech-2
 data:
   labels:

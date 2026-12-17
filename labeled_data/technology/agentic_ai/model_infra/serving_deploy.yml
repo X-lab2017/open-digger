@@ -1,4 +1,7 @@
 name: Serving · Deploy
+name_zh: 模型服务 · 部署
+description: Deployment tools package models and run them as services on local devices or clusters.
+description_zh: 部署工具将模型打包，并在本地设备或集群上将其作为服务运行。
 type: Tech-2
 data:
   labels:

@@ -1,4 +1,7 @@
 name: Workflow & agent builders
+name_zh: 工作流与智能体构建工具
+description: Visual editors and configuration tools connect models, data sources and actions to build agents and workflows.
+description_zh: 通过可视化编辑器和配置工具连接模型、数据源和操作，构建智能体与工作流。
 type: Tech-2
 data:
   labels:

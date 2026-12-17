@@ -1,5 +1,7 @@
 name: Cloud Native - Provisioning
-name_zh: 自动化和配置
+name_zh: 资源供应
+description: Provisioning prepares infrastructure, images, credentials and security policies for workloads.
+description_zh: 资源供应为工作负载准备基础设施、镜像、访问凭据和安全策略。
 type: Tech-1
 data:
   labels:

@@ -1,5 +1,7 @@
 name: DeepSeek Reasonix
 type: Project
+description: DeepSeek Reasonix is a coding agent that reads project files, edits code and runs tests within limits set by the developer.
+description_zh: DeepSeek Reasonix 是一款编程智能体，可在开发者设定的权限范围内读取项目文件、修改代码并运行测试。
 data:
   platforms:
     - name: GitHub

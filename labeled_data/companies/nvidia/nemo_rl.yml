@@ -1,5 +1,7 @@
 name: NeMo RL
 type: Project
+description: NeMo RL is a distributed training library for post-training large language models with reinforcement learning and supervised fine-tuning.
+description_zh: NeMo RL 是面向大语言模型后训练的分布式训练库，支持强化学习和监督微调。
 data:
   platforms:
     - name: GitHub

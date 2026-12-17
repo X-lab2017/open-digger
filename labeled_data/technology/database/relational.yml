@@ -1,5 +1,7 @@
 name: Database - Relational
 name_zh: 关系型数据库
+description: Relational databases organize data in tables and use keys to relate rows across tables.
+description_zh: 关系型数据库用表组织数据，通过键建立不同表中记录之间的关联。
 type: Tech-1
 data:
   labels:

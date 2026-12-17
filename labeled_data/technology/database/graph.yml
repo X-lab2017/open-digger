@@ -1,5 +1,7 @@
 name: Database - Graph
 name_zh: 图数据库
+description: Graph databases represent entities as nodes and relationships as edges to support queries across connected data.
+description_zh: 图数据库用节点表示实体，用边表示关系，支持沿关系查询关联数据。
 type: Tech-1
 data:
   labels:

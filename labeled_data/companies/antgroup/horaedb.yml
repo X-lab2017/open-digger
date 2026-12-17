@@ -1,11 +1,16 @@
 name: Apache HoraeDB
-description: Apache HoraeDB (incubating) is a high-performance, distributed, cloud-native time-series database.
-description_zh: Apache HoraeDB（孵化中）是一个高性能、分布式、云原生的时间序列数据库。
+description: Apache HoraeDB (incubating), formerly CeresDB, is a high-performance, distributed, cloud-native time series database.
+description_zh: Apache HoraeDB（孵化中，原名 CeresDB）是一款高性能分布式云原生时序数据库。
 type: Project
+meta:
+  deduplicate_org_repos: true
 data:
   platforms:
     - name: GitHub
       type: Code Hosting
+      orgs:
+        - id: 77516929
+          name: CeresDB
       repos:
         - id: 496505424
           name: apache/horaedb
@@ -21,3 +26,8 @@ data:
           name: apache/horaedb-client-go
         - id: 510654075
           name: apache/horaedb-client-py
+    - name: Gitee
+      type: Code Hosting
+      orgs:
+        - id: 9850889
+          name: ceres-db

@@ -1,4 +1,7 @@
 name: Cloud Native - Provisioning - Automation & Configuration
+name_zh: 自动化与配置管理
+description: Automation tools create and configure infrastructure and keep resources in the desired state.
+description_zh: 自动化工具创建和配置基础设施，使资源保持在预期状态。
 type: Tech-2
 data:
   labels:

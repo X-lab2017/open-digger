@@ -1,4 +1,7 @@
 name: Cloud Native - Orchestration & Management - Service Proxy
+name_zh: 服务代理
+description: Service proxies forward requests between clients and services and can balance traffic across instances.
+description_zh: 服务代理在客户端与服务之间转发请求，并可在多个实例之间分配流量。
 type: Tech-2
 data:
   labels:

@@ -1,4 +1,7 @@
 name: Data · Labeling
+name_zh: 数据标注
+description: Annotation tools help teams label and review examples for model training and evaluation.
+description_zh: 标注工具帮助团队标记和审核用于模型训练与评估的样本。
 type: Tech-2
 data:
   labels:

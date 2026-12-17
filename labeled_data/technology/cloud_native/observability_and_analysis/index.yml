@@ -1,5 +1,7 @@
 name: Cloud Native - Observability and Analysis
 name_zh: 可观测性和分析
+description: Telemetry and controlled experiments help teams assess system behavior, reliability and resource use.
+description_zh: 团队利用遥测数据和受控实验分析系统行为、可靠性和资源使用情况。
 type: Tech-1
 data:
   labels:

@@ -1,5 +1,7 @@
 name: Cloud HPC
 type: Project
+description: Cloud HPC helps users deploy and manage high-performance computing clusters across multiple cloud providers.
+description_zh: Cloud HPC 帮助用户在多家云服务商的平台上部署和管理高性能计算集群。
 data:
   platforms:
     - name: Gitee

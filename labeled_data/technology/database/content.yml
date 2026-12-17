@@ -1,5 +1,7 @@
 name: Database - Content
 name_zh: 内容数据库
+description: Content databases manage files and other digital content along with their metadata and version history.
+description_zh: 内容数据库管理文件等数字内容及其元数据和版本历史。
 type: Tech-1
 data:
   platforms:

@@ -1,5 +1,7 @@
 name: OpenViking
 type: Project
+description: OpenViking is a context database that organizes agent memories, knowledge and skills in a virtual file system for browsing and retrieval.
+description_zh: OpenViking 是面向 AI 智能体的上下文数据库，用虚拟文件系统组织记忆、知识和技能，方便浏览和检索。
 data:
   platforms:
     - name: GitHub

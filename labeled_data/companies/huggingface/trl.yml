@@ -1,5 +1,7 @@
 name: TRL
 type: Project
+description: TRL is a library for post-training foundation models with supervised fine-tuning, preference optimization and reinforcement learning.
+description_zh: TRL 是面向基础模型的后训练库，支持监督微调、偏好优化和强化学习。
 data:
   platforms:
     - name: GitHub

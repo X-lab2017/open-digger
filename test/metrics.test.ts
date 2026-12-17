@@ -2,6 +2,8 @@ const openDigger = require('../src/metrics/index');
 import { existsSync, readFileSync } from 'fs';
 import assert from "assert";
 import _ from 'lodash';
+import { query } from '../src/db/clickhouse';
+import { getLabelJoinClause, getMergedConfig } from '../src/metrics/basic';
 
 function deepEqual(a: any, b: any): boolean {
   return _.isEqual(a, b);
@@ -69,6 +71,26 @@ const groupByOptions = [null, "org"];
 describe("Metrics tests", () => {
   before(function () {
     this.timeout(100000);
+  });
+
+  it('counts transferred repositories once per project and keeps earlier owners', async () => {
+    const join = getLabelJoinClause(getMergedConfig({ groupBy: 'Project' }));
+    const result = await query(`WITH
+      labels AS (SELECT 'moved' AS id, 'Project' AS type, '{"deduplicate_org_repos":true}' AS data),
+      flatten_labels AS (
+        SELECT id, id AS name, 'Project' AS type, 'GitHub' AS platform, entity_type, entity_id
+        FROM values('id String, entity_type String, entity_id UInt64',
+          ('moved', 'Repo', 1), ('moved', 'Org', 20), ('other', 'Repo', 1))
+      )
+      SELECT l.id, toInt32(sum(events.score))
+      FROM (
+        SELECT *, 'GitHub' AS platform, 0 AS actor_id
+        FROM values('repo_id UInt64, org_id UInt64, score UInt32',
+          (1, 10, 100), (1, 20, 50), (2, 20, 1))
+      ) AS events
+      ${join}
+      GROUP BY l.id ORDER BY l.id`);
+    assert.deepStrictEqual(result, [['moved', 151], ['other', 150]]);
   });
 
   try {

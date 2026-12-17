@@ -1,4 +1,7 @@
 name: Personal AI assistants
+name_zh: 个人 AI 助手
+description: Personal assistants help users find information, organize work and automate routine tasks.
+description_zh: 个人助手帮助用户查找信息、安排工作并自动处理日常任务。
 type: Tech-2
 data:
   labels:

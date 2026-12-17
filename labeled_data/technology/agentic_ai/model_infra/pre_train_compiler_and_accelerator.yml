@@ -1,4 +1,7 @@
 name: Pre-Train · Compiler & accelerator
+name_zh: 预训练 · 编译与加速
+description: Compilers and optimized kernels adapt model operations to hardware and speed up training.
+description_zh: 编译器和经过优化的计算内核让模型运算适配硬件，加快训练速度。
 type: Tech-2
 data:
   labels:

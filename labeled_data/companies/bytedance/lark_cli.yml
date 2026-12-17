@@ -1,5 +1,7 @@
 name: Lark CLI
 type: Project
+description: Lark CLI lets users and AI agents manage messages, documents, calendars and other Lark resources from the command line.
+description_zh: Lark CLI 让用户和 AI 智能体通过命令行管理飞书消息、文档、日历等资源。
 data:
   platforms:
     - name: GitHub

@@ -1,5 +1,7 @@
 name: Database - Document
 name_zh: 文档数据库
+description: Document databases store and query documents with flexible structures, such as JSON objects.
+description_zh: 文档数据库以结构灵活的文档为单位存储和查询数据，例如 JSON 对象。
 type: Tech-1
 data:
   labels:

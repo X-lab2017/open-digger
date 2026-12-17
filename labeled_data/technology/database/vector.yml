@@ -1,5 +1,7 @@
 name: Database - Vector
 name_zh: 向量数据库
+description: Vector databases index numerical vectors to find items similar to a query vector.
+description_zh: 向量数据库为数值向量建立索引，按相似度检索与查询向量接近的数据。
 type: Tech-1
 data:
   labels:

@@ -1,4 +1,7 @@
 name: Cloud Native - Wasm - Specifications
+name_zh: Wasm 规范
+description: Specifications define the WebAssembly module format, execution rules and interfaces to host systems.
+description_zh: 相关规范定义 WebAssembly 模块格式、执行规则及与宿主系统交互的接口。
 type: Tech-2
 data:
   platforms:

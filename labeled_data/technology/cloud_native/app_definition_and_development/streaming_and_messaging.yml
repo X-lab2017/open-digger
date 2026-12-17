@@ -1,4 +1,7 @@
 name: Cloud Native - App Definition and Development - Streaming & Messaging
+name_zh: 流处理与消息传递
+description: Messaging systems exchange events between services, and stream processors analyze data as it arrives.
+description_zh: 消息系统在服务之间传递事件，流处理系统实时分析持续到达的数据。
 type: Tech-2
 data:
   labels:

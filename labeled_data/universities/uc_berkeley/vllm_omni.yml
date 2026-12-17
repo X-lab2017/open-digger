@@ -1,5 +1,7 @@
 name: vLLM-Omni
 type: Project
+description: vLLM-Omni extends vLLM to serve multimodal models that generate text, images, audio and video.
+description_zh: vLLM-Omni 扩展了 vLLM 的推理服务，支持部署可生成文本、图像、音频和视频的多模态模型。
 data:
   platforms:
     - name: GitHub

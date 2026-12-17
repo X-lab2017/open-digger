@@ -1,4 +1,7 @@
 name: Cloud Native - Platform - Certified Kubernetes Hosted
+name_zh: 经认证的 Kubernetes 托管服务
+description: Providers operate Kubernetes clusters that meet Kubernetes conformance requirements.
+description_zh: 服务商负责运维符合 Kubernetes 一致性要求的集群。
 type: Tech-2
 data:
   platforms:

@@ -1,5 +1,7 @@
 name: LMCache
 type: Project
+description: LMCache stores and shares key-value caches across language model inference engines to avoid recomputing repeated context.
+description_zh: LMCache 在不同的大语言模型推理引擎之间存储和共享键值缓存，减少对相同上下文的重复计算。
 data:
   platforms:
     - name: GitHub

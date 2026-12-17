@@ -1,4 +1,7 @@
 name: Model Infra
+name_zh: 模型基础设施
+description: Computing resources, data systems and software support model training, deployment and inference.
+description_zh: 为模型训练、部署和推理提供算力、数据系统和软件工具。
 type: Tech-1
 data:
   labels:

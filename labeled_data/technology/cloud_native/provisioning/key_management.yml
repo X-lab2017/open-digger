@@ -1,4 +1,7 @@
 name: Cloud Native - Provisioning - Key Management
+name_zh: 密钥管理
+description: These systems manage the storage, distribution and rotation of keys and other credentials.
+description_zh: 这类系统管理密钥及其他凭据的存储、分发与轮换。
 type: Tech-2
 data:
   labels:

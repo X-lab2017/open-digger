@@ -1,4 +1,7 @@
 name: Model API gateways
+name_zh: 模型 API 网关
+description: Gateways route requests to model providers and manage access and usage across services.
+description_zh: 网关将请求路由到模型服务商，统一管理各项服务的访问权限和用量。
 type: Tech-2
 data:
   labels:

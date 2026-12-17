@@ -1,5 +1,7 @@
 name: Cognee
 type: Project
+description: Cognee turns documents, code and conversations into searchable knowledge graphs that AI agents can reuse across sessions.
+description_zh: Cognee 将文档、代码和对话转化为可检索的知识图谱，让 AI 智能体在不同会话中复用这些知识。
 data:
   platforms:
     - name: GitHub

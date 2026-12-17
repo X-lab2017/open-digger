@@ -1,5 +1,7 @@
 name: ToolHive
 type: Project
+description: ToolHive helps teams deploy and manage Model Context Protocol (MCP) servers and control access to the tools they expose.
+description_zh: ToolHive 用于部署和管理模型上下文协议（MCP）服务器，并控制对服务器所提供工具的访问。
 data:
   platforms:
     - name: GitHub

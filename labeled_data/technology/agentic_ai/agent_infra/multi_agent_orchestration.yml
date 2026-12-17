@@ -1,4 +1,7 @@
 name: Multi-agent orchestration
+name_zh: 多智能体编排
+description: Orchestration tools assign tasks, coordinate communication and combine results across multiple agents.
+description_zh: 编排工具在多个智能体之间分配任务、协调通信并汇总结果。
 type: Tech-2
 data:
   labels:

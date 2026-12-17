@@ -1,5 +1,7 @@
 name: OpenBMB
 type: Project
+description: OpenBMB develops open foundation models and tools for applications such as on-device language processing, multimodal understanding and speech synthesis.
+description_zh: OpenBMB 开发开源基础模型及配套工具，涵盖端侧语言处理、多模态理解和语音合成等应用。
 data:
   platforms:
     - name: GitHub

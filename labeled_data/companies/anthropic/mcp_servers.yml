@@ -1,5 +1,7 @@
 name: MCP Servers
 type: Project
+description: MCP Servers provides reference implementations showing how to expose tools and data sources through the Model Context Protocol.
+description_zh: MCP Servers 提供一组服务器参考实现，演示如何通过模型上下文协议（MCP）为智能体接入工具和数据源。
 data:
   platforms:
     - name: GitHub

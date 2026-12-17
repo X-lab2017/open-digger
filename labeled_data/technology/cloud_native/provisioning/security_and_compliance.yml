@@ -1,4 +1,7 @@
 name: Cloud Native - Provisioning - Security & Compliance
+name_zh: 安全与合规
+description: These tools detect risks, enforce security policies and check workloads against compliance requirements.
+description_zh: 这类工具识别风险、执行安全策略，并检查工作负载是否符合合规要求。
 type: Tech-2
 data:
   labels:

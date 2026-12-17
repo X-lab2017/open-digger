@@ -1,4 +1,7 @@
 name: Cloud Native - App Definition and Development - Continuous Integration & Delivery
+name_zh: 持续集成与持续交付
+description: Automated pipelines build and test code changes and prepare them for release.
+description_zh: 自动化流水线对代码变更进行构建和测试，生成可发布的软件。
 type: Tech-2
 data:
   labels:

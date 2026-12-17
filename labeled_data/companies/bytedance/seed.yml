@@ -1,5 +1,7 @@
 name: Seed
 type: Project
+description: Seed is a collection of AI research projects covering multimodal models, computer vision and distributed model training.
+description_zh: Seed 是一组涵盖多模态模型、计算机视觉和分布式模型训练的 AI 研究项目。
 data:
   platforms:
     - name: GitHub

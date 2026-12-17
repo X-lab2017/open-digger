@@ -1,4 +1,7 @@
 name: Coding workflows & harnesses
+name_zh: 编程工作流与执行框架
+description: These tools organize coding tasks, guide agent execution and help developers review changes.
+description_zh: 这类工具用于组织编程任务、引导智能体执行任务并协助开发者审查代码变更。
 type: Tech-2
 data:
   labels:
@@ -27,5 +30,4 @@ data:
     - ':projects/plannotator'
     - ':projects/rtk'
     - ':projects/superpowers'
-    - ':projects/the_pr_agent'
     - ':projects/vibe_kanban'

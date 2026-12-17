@@ -1,4 +1,7 @@
 name: Cloud Native - Wasm - Installable Platform
+name_zh: 可自建的 Wasm 平台
+description: Teams can install these platforms on their own infrastructure to deploy and manage WebAssembly workloads.
+description_zh: 团队可在自己的基础设施上安装这类平台，部署和管理 WebAssembly 工作负载。
 type: Tech-2
 data:
   platforms:

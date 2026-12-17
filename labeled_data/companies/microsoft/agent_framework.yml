@@ -1,5 +1,7 @@
 name: Microsoft Agent Framework
 type: Project
+description: Microsoft Agent Framework lets developers build and deploy AI agents and orchestrate multi-agent workflows in Python or .NET.
+description_zh: Microsoft Agent Framework 支持使用 Python 或 .NET 构建和部署智能体，并编排多智能体协作流程。
 data:
   platforms:
     - name: GitHub

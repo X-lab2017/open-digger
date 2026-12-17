@@ -1,5 +1,7 @@
 name: Database - Multi-Model
 name_zh: 多模数据库
+description: Multi-model databases support several data models, such as tables, documents and graphs, within one system.
+description_zh: 多模数据库在同一系统中支持关系表、文档、图等多种数据模型。
 type: Tech-1
 data:
   labels:

@@ -1,5 +1,7 @@
 name: ByteES
 type: Project
+description: ByteES is an archive of Elasticsearch service components, including search engine code and plugins for Chinese text analysis and Pinyin conversion.
+description_zh: ByteES 收录了 Elasticsearch 服务相关的搜索引擎代码、中文分词插件和拼音转换插件。
 data:
   platforms:
     - name: GitHub

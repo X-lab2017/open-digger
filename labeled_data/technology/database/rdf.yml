@@ -1,5 +1,7 @@
 name: Database - RDF
 name_zh: 资源描述框架数据库
+description: RDF databases store facts as subject, predicate and object triples and support queries across linked data.
+description_zh: 资源描述框架（RDF）数据库用主语、谓语、宾语组成的三元组表示事实，支持关联数据查询。
 type: Tech-1
 data:
   labels:

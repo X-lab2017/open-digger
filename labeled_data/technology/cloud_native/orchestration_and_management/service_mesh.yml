@@ -1,4 +1,7 @@
 name: Cloud Native - Orchestration & Management - Service Mesh
+name_zh: 服务网格
+description: A service mesh manages traffic, security and observability across services.
+description_zh: 服务网格统一管理服务间的流量、安全策略和可观测性。
 type: Tech-2
 data:
   labels:

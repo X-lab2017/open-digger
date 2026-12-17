@@ -1,5 +1,7 @@
 name: Database - Array
 name_zh: 数组数据库
+description: Array databases store multidimensional arrays and retrieve data by coordinate or range.
+description_zh: 数组数据库以多维数组存储数据，支持按坐标或范围查询。
 type: Tech-1
 data:
   labels:

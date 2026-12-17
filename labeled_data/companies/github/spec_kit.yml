@@ -1,5 +1,7 @@
 name: Spec Kit
 type: Project
+description: Spec Kit helps developers guide AI coding agents from a feature specification through planning, task breakdown and implementation.
+description_zh: Spec Kit 帮助开发者用功能规格指导 AI 编程智能体制定方案、拆分任务并编写代码。
 data:
   platforms:
     - name: GitHub

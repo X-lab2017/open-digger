@@ -1,4 +1,7 @@
 name: Cloud Native - App Definition and Development - Application Definition & Image Build
+name_zh: 应用定义与镜像构建
+description: These tools describe how to deploy applications and package code and dependencies into container images.
+description_zh: 这类工具用于描述应用的部署方式，并将代码和依赖打包成容器镜像。
 type: Tech-2
 data:
   labels:

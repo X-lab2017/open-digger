@@ -1,4 +1,7 @@
 name: Agentic coding
+name_zh: 智能体编程
+description: Coding agents read code, make changes and run tests to complete software development tasks.
+description_zh: 编程智能体通过阅读代码、修改程序和运行测试来完成开发任务。
 type: Tech-2
 data:
   labels:
