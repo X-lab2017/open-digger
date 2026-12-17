@@ -1,5 +1,7 @@
 name: UBSICE
 type: Project
+description: UBSICE is a lightweight microservices framework for developing, testing and managing distributed cloud applications.
+description_zh: UBSICE 是一个轻量级微服务框架，支持分布式云应用的开发、测试和服务治理。
 data:
   platforms:
     - name: GitHub

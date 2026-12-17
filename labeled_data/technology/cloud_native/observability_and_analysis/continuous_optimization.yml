@@ -1,4 +1,7 @@
 name: Cloud Native - Observability and Analysis - Continuous Optimization
+name_zh: 持续优化
+description: These tools track resource use and costs over time to identify opportunities to adjust capacity.
+description_zh: 这类工具持续跟踪资源用量和成本，帮助团队调整资源配置。
 type: Tech-2
 data:
   labels:

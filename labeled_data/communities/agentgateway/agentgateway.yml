@@ -1,9 +1,0 @@
-name: Agentgateway
-type: Project
-data:
-  platforms:
-    - name: GitHub
-      type: Code Hosting
-      orgs:
-        - id: 208695296
-          name: agentgateway

@@ -1,5 +1,7 @@
 name: Agent Sandbox
 type: Project
+description: Agent Sandbox manages isolated, stateful environments on Kubernetes for AI agents and reinforcement learning workloads.
+description_zh: Agent Sandbox 在 Kubernetes 上为 AI 智能体和强化学习任务管理相互隔离、可保留状态的运行环境。
 data:
   platforms:
     - name: GitHub

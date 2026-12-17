@@ -1,5 +1,7 @@
 name: Database
 name_zh: 数据库
+description: Database systems organize, store and retrieve data using a variety of data models.
+description_zh: 数据库系统采用不同的数据模型来组织、存储和检索数据。
 type: Tech-0
 data:
   labels:

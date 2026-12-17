@@ -1,5 +1,7 @@
 name: Cloud Native - Serverless
-name_zh: Serverless
+name_zh: 无服务器计算（Serverless）
+description: Serverless platforms manage servers and scale application workloads in response to demand.
+description_zh: 无服务器计算平台负责管理服务器，并根据需求自动调整应用资源。
 type: Tech-1
 data:
   labels:

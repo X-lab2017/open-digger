@@ -1,5 +1,7 @@
 name: Multimodal generation workflows
 name_zh: 多模态生成工作流
+description: Workflows combine models and processing steps to generate or edit images, audio and other media.
+description_zh: 通过组合模型和处理步骤，生成或编辑图像、音频等多种媒体内容。
 type: Tech-2
 data:
   labels:

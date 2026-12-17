@@ -1,5 +1,7 @@
 name: Cua
 type: Project
+description: Cua provides desktop sandboxes, automation tools and benchmarks for training and evaluating agents that operate graphical interfaces.
+description_zh: Cua 提供跨操作系统的桌面沙箱、自动化工具和基准测试，用于训练和评估操作图形界面的智能体。
 data:
   platforms:
     - name: GitHub

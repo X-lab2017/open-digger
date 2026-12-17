@@ -1,4 +1,7 @@
 name: Compute & scheduling
+name_zh: 算力与调度
+description: Schedulers allocate computing resources and distribute training and inference workloads across machines.
+description_zh: 调度系统分配计算资源，将训练和推理任务分派到不同的机器上。
 type: Tech-2
 data:
   labels:

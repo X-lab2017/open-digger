@@ -1,4 +1,7 @@
 name: Pre-Train · Framework & parallel
+name_zh: 预训练 · 训练框架与并行计算
+description: Training frameworks define model computations and distribute work across devices for parallel execution.
+description_zh: 训练框架定义模型的计算过程，并将任务分配到多台设备上并行执行。
 type: Tech-2
 data:
   labels:

@@ -1,5 +1,7 @@
 name: Cloud Native
 name_zh: 云原生
+description: Cloud native technologies help teams build, deploy and operate scalable applications in dynamic environments.
+description_zh: 云原生技术帮助团队在动态环境中构建、部署和运维可扩展的应用。
 type: Tech-0
 data:
   labels:

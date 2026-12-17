@@ -1,5 +1,7 @@
 name: Database - Hierarchical
 name_zh: 层次数据库
+description: Hierarchical databases organize records in a tree and use parent-child relationships to navigate between them.
+description_zh: 层次数据库以树形结构组织记录，支持沿父子关系查找数据。
 type: Tech-1
 data:
   labels:

@@ -1,4 +1,7 @@
 name: Memory, knowledge & context
+name_zh: 记忆、知识与上下文
+description: Storage and retrieval systems supply agents with relevant knowledge and memories from past interactions.
+description_zh: 存储和检索系统为智能体提供相关知识和以往交互中的记忆。
 type: Tech-2
 data:
   labels:

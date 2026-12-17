@@ -1,5 +1,7 @@
 name: Cloud Native - Orchestration & Management
 name_zh: 编排和管理
+description: These systems coordinate workload deployment, resource allocation and communication between services.
+description_zh: 这类系统协调工作负载的部署、资源分配和服务间通信。
 type: Tech-1
 data:
   labels:

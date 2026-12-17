@@ -1,4 +1,7 @@
 name: Cloud Native - Orchestration & Management - Remote Procedure Call
+name_zh: 远程过程调用
+description: Remote procedure call frameworks let applications invoke functions in other processes over a network.
+description_zh: 远程过程调用框架让应用通过网络调用其他进程中的函数。
 type: Tech-2
 data:
   labels:

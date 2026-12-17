@@ -1,4 +1,7 @@
 name: Development sandboxes
+name_zh: 开发沙箱
+description: Isolated environments let agents run commands and test code with limited access to host resources.
+description_zh: 智能体在隔离环境中执行命令和测试代码，对宿主机资源的访问受到限制。
 type: Tech-2
 data:
   labels:

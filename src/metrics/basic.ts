@@ -306,16 +306,28 @@ export const getTopLevelPlatform = (config: QueryConfig, noCount = false) => {
   }
 };
 
+// A transferred repository needs its ID for history under prior owners.
+// For opted-in projects, keep the repository match and drop only the
+// duplicate organization match for the same label, platform and repository.
+export const projectRepoMatches = `SELECT id AS project_id, platform AS project_platform, entity_id AS project_repo_id
+  FROM flatten_labels
+  WHERE type = 'Project' AND entity_type = 'Repo'
+    AND id IN (SELECT id FROM labels WHERE type = 'Project' AND JSONExtractBool(data, 'deduplicate_org_repos'))`;
+
 export const getLabelJoinClause = (config: QueryConfig, tableName: string = 'events') => {
   if (config.groupBy && config.groupBy !== 'org' && config.groupBy !== 'repo') {
     let groupBy: string | string[] = config.groupBy;
     if (!Array.isArray(groupBy)) {
       groupBy = [groupBy];
     }
+    const excludeDuplicateOrg = groupBy.includes('Project') ? `
+    LEFT ANTI JOIN (${projectRepoMatches}) AS matched
+      ON l.entity_type = 'Org' AND l.id = matched.project_id
+      AND ${tableName}.platform = matched.project_platform AND ${tableName}.repo_id = matched.project_repo_id` : '';
     return `INNER JOIN (SELECT id, platform, name, entity_id, entity_type FROM flatten_labels WHERE type IN ('${groupBy.join("','")}')) AS l
     ON (l.entity_id = ${tableName}.repo_id AND l.entity_type = 'Repo' AND l.platform = ${tableName}.platform)
     OR (l.entity_id = ${tableName}.org_id AND l.entity_type = 'Org' AND l.platform = ${tableName}.platform)
-    OR (l.entity_id = ${tableName}.actor_id AND l.entity_type = 'User' AND l.platform = ${tableName}.platform)`;
+    OR (l.entity_id = ${tableName}.actor_id AND l.entity_type = 'User' AND l.platform = ${tableName}.platform)${excludeDuplicateOrg}`;
   }
   return '';
 };

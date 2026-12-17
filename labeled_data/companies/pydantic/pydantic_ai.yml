@@ -1,5 +1,7 @@
 name: Pydantic AI
 type: Project
+description: Pydantic AI is a Python framework for building agents with typed tools and validating model outputs against Pydantic schemas.
+description_zh: Pydantic AI 是一个 Python 智能体框架，支持为工具声明参数类型，并用 Pydantic 模型校验输出。
 data:
   platforms:
     - name: GitHub

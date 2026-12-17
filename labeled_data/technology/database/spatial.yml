@@ -1,5 +1,7 @@
 name: Database - Spatial
 name_zh: 空间数据库
+description: Spatial databases store geometric data and support queries about distance, intersection and containment.
+description_zh: 空间数据库存储几何数据，支持距离计算以及相交、包含等空间关系查询。
 type: Tech-1
 data:
   labels:

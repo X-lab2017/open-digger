@@ -1,5 +1,7 @@
 name: Database - Wide Column
 name_zh: 宽列数据库
+description: Wide-column databases group columns into column families and allow rows to contain different sets of columns.
+description_zh: 宽列数据库将列组织为列族，允许不同行包含不同的列。
 type: Tech-1
 data:
   labels:

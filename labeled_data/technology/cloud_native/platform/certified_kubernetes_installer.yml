@@ -1,4 +1,7 @@
 name: Cloud Native - Platform - Certified Kubernetes Installer
+name_zh: 经认证的 Kubernetes 安装工具
+description: These installers automate the deployment of clusters that meet Kubernetes conformance requirements.
+description_zh: 这类安装工具可自动部署符合 Kubernetes 一致性要求的集群。
 type: Tech-2
 data:
   labels:

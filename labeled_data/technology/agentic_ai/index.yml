@@ -1,5 +1,7 @@
 name: Agentic AI
 name_zh: Agentic AI
+description: AI agents plan and carry out tasks by using models, tools and feedback from their environment.
+description_zh: 智能体利用模型、工具和环境反馈来规划并执行任务。
 type: Tech-0
 data:
   labels:

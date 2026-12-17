@@ -1,5 +1,7 @@
 name: A2UI
 type: Project
+description: A2UI lets AI agents describe interactive interfaces as structured data that applications render with their own components.
+description_zh: A2UI 让智能体用结构化数据描述交互界面，由应用使用自身的组件进行渲染。
 data:
   platforms:
     - name: GitHub

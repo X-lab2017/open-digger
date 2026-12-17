@@ -1,5 +1,7 @@
 name: Database - Object Oriented
 name_zh: 面向对象数据库
+description: Object-oriented databases persist objects with their identities, attributes and references to other objects.
+description_zh: 面向对象数据库持久化存储对象及其标识、属性和对其他对象的引用。
 type: Tech-1
 data:
   labels:

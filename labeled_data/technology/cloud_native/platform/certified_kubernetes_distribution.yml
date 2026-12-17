@@ -1,4 +1,7 @@
 name: Cloud Native - Platform - Certified Kubernetes Distribution
+name_zh: 经认证的 Kubernetes 发行版
+description: These Kubernetes distributions have passed the Kubernetes conformance tests.
+description_zh: 这类 Kubernetes 发行版已通过 Kubernetes 一致性测试。
 type: Tech-2
 data:
   labels:

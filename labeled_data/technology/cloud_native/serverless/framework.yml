@@ -1,4 +1,7 @@
 name: Cloud Native - Serverless - Framework
+name_zh: 无服务器应用框架
+description: These frameworks help developers define functions, connect event sources and deploy serverless applications.
+description_zh: 这类框架帮助开发者定义函数、接入事件源并部署无服务器应用。
 type: Tech-2
 data:
   labels:

@@ -1,5 +1,7 @@
 name: OmniRoute
 type: Project
+description: OmniRoute routes requests to multiple model providers through an OpenAI-compatible API and switches providers when quotas run out.
+description_zh: OmniRoute 通过兼容 OpenAI 的 API 将请求分发给多家模型服务商，在配额耗尽时自动切换服务商。
 data:
   platforms:
     - name: GitHub

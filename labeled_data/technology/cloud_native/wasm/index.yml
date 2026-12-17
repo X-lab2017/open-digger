@@ -1,5 +1,7 @@
 name: Cloud Native - Wasm
-name_zh: WebAssembly
+name_zh: WebAssembly 技术
+description: WebAssembly provides a portable binary format for running compiled code across different environments.
+description_zh: WebAssembly 提供可移植的二进制格式，让编译后的代码在不同环境中运行。
 type: Tech-1
 data:
   labels:

@@ -1,4 +1,7 @@
 name: Tools, web & computer use
+name_zh: 工具调用、网页与计算机操作
+description: These tools let agents call external services, browse the web and operate desktop applications.
+description_zh: 这类工具让智能体可以调用外部服务、浏览网页并操作桌面应用。
 type: Tech-2
 data:
   labels:

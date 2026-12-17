@@ -1,5 +1,7 @@
 name: Supermemory
 type: Project
+description: Supermemory provides an API for storing and retrieving context so AI applications can recall information across sessions.
+description_zh: Supermemory 提供存储和检索上下文的 API，让 AI 应用能在不同会话之间复用已有信息。
 data:
   platforms:
     - name: GitHub

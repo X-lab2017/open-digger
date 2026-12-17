@@ -1,4 +1,7 @@
 name: Cloud Native - Wasm - Runtime
+name_zh: Wasm 运行时
+description: WebAssembly runtimes load and execute modules and control their access to host resources.
+description_zh: WebAssembly 运行时加载并执行模块，控制模块对主机资源的访问。
 type: Tech-2
 data:
   labels:

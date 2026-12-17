@@ -1,5 +1,7 @@
 name: Database - Event
 name_zh: 事件数据库
+description: Event databases record changes as ordered streams of events that applications can replay to reconstruct past states.
+description_zh: 事件数据库将变更记录为有序事件流，应用可通过回放事件还原历史状态。
 type: Tech-1
 data:
   labels:

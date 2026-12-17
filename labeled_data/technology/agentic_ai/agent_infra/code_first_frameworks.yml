@@ -1,4 +1,7 @@
 name: Code-first frameworks
+name_zh: 代码优先的智能体框架
+description: Developers use code to define how agents manage state, call tools and make decisions.
+description_zh: 开发者通过代码定义智能体如何管理状态、调用工具和做出决策。
 type: Tech-2
 data:
   labels:

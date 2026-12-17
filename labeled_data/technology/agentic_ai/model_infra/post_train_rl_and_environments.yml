@@ -1,4 +1,7 @@
 name: Post-Train · RL & environments
+name_zh: 后训练 · 强化学习与环境
+description: Training frameworks and interactive environments let models learn from actions and rewards after pretraining.
+description_zh: 训练框架与交互环境让预训练后的模型根据行动及其奖励改进策略。
 type: Tech-2
 data:
   labels:

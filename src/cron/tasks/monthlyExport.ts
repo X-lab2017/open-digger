@@ -3,7 +3,7 @@ import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } fr
 import { join } from 'path';
 import { Task } from '..';
 import { query, queryStream } from '../../db/clickhouse';
-import { forEveryMonthByConfig, forEveryQuarterByConfig, forEveryYearByConfig } from '../../metrics/basic';
+import { forEveryMonthByConfig, forEveryQuarterByConfig, forEveryYearByConfig, projectRepoMatches } from '../../metrics/basic';
 import {
   chaossActiveDatesAndTimes, chaossBusFactor, chaossChangeRequestReviews, chaossChangeRequests, chaossChangeRequestsAccepted,
   chaossCodeChangeLines, chaossContributors, chaossInactiveContributors, chaossIssuesAndChangeRequestActive, chaossIssuesClosed, chaossIssuesNew,
@@ -15,6 +15,7 @@ import { getLogger } from '../../utils';
 import getConfig from '../../config';
 import { EOL } from 'os';
 import { LabelUtil } from '../../labelDataUtils';
+import { buildLabelChildren, LabelRow, MonthlyOpenrank } from '../labelChildren';
 
 const task: Task = {
   cron: '0 0 5 * *',
@@ -34,6 +35,8 @@ const task: Task = {
     const date = new Date();
     date.setDate(0); // Last day of the previous month, including runs on the 29th–31st.
     const startYear = 2015, startMonth = 1, endYear = date.getFullYear(), endMonth = date.getMonth() + 1;
+    const openrankMonth = endYear + '-' + String(endMonth).padStart(2, '0');
+    const projectOpenrank = new Map<string, MonthlyOpenrank>();
     const exportBasePath = labelsOnly
       ? process.env.LABEL_EXPORT_PATH || config.export.path || join('local_files', 'label-export')
       : config.export.path;
@@ -106,6 +109,11 @@ const task: Task = {
                   const ele = field.parser(dataArr[index++]);
                   if (!field.isDefaultValue(ele)) content[key] = ele;
                 });
+                // Reuse the same monthly value published in the project's openrank.json.
+                if (type === 'month' && option.groupBy === 'Project' && field.targetKey === 'openrank') {
+                  const value = content[openrankMonth];
+                  if (Number.isFinite(value)) projectOpenrank.set(row.id, { month: openrankMonth, value });
+                }
                 if (!field.disableDataLoss && option.groupTimeRange === 'month' && content['2021-10']) {
                   // reason: GHArchive had a data service failure about 2 weeks in 2021.10
                   // https://github.com/igrigorik/gharchive.org/issues/261
@@ -327,18 +335,23 @@ const task: Task = {
     const exportLabelMeta = async () => {
       logger.info('Start to export label meta.');
 
-      const labelDataSql = `SELECT id, name, name_zh, description, description_zh, type FROM labels
-       WHERE type IN (${labels.map(label => `'${label}'`).join(',')})`;
+      // Include intermediate labels such as Tech-1 and Tech-2 in the tree,
+      // without adding them to the costly monthly time-series queries.
+      const rows = new Map<string, LabelRow>();
+      const owners = new Map<string, string>();
+      const labelDataSql = 'SELECT id, name, name_zh, description, description_zh, type, children FROM labels';
       let labelCount = 0;
       await queryStream(labelDataSql, row => {
+        const [id, name, name_zh, description, description_zh, type, children] = row;
+        rows.set(id, { id, name, name_zh, description, description_zh, type, children });
+        if (!labels.includes(type)) return;
         labelCount++;
-        const [id, name, name_zh, description, description_zh, type] = row;
         const dir = join(exportBasePath, id.substring(1));
-        if (labelsOnly) mkdirSync(dir, { recursive: true });
+        mkdirSync(dir, { recursive: true });
         updateMetaData(join(dir, 'meta.json'), {
-          ...(labelsOnly && { type: 'label', updatedAt: Date.now(), labels: [], repos: [], contributions: [] }),
+          type: 'label', updatedAt: Date.now(), labels: [], repos: [], contributions: [],
           id, name, name_zh, description, description_zh, label_type: type,
-        }, labelsOnly);
+        }, true);
       });
 
       if (labelsOnly && !labelCount) throw new Error('No label metadata returned');
@@ -389,6 +402,7 @@ const task: Task = {
 GROUP BY lid`;
       await queryStream(topReposSql, row => {
         const [lid, repos] = row;
+        if (repos[0]?.[1]) owners.set(lid, repos[0][1].split('/')[0]);
         updateMetaData(join(exportBasePath, lid.substring(1), 'meta.json'), {
           repos: ((() => {
             const result: { platform: string, name: string }[] = [];
@@ -421,6 +435,7 @@ GROUP BY lid`;
   (SELECT id, entity_type, entity_id FROM flatten_labels WHERE type IN (${labels.map(label => `'${label}'`).join(',')}) AND platform='GitHub') l,
   (SELECT id, country, country_zh FROM user_info WHERE country != '') c
 WHERE ((o.repo_id=l.entity_id AND l.entity_type='Repo') OR (o.org_id=l.entity_id AND l.entity_type='Org'))
+  AND (l.entity_type != 'Org' OR (l.id, 'GitHub', o.repo_id) NOT IN (${projectRepoMatches}))
   AND o.actor_id=c.id
 GROUP BY label, country, country_zh
 ORDER BY openrank DESC)
@@ -432,6 +447,12 @@ GROUP BY label`;
             ({ country, country_zh, developers: +developers, openrank: +openrank })),
         });
       });
+
+      const childrenFor = buildLabelChildren(rows, owners, projectOpenrank);
+      for (const { id, type } of rows.values()) {
+        if (!labels.includes(type)) continue;
+        updateMetaData(join(exportBasePath, id.substring(1), 'meta.json'), { children: childrenFor(id) });
+      }
     };
 
     // export label data

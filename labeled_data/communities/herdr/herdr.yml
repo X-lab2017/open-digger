@@ -1,5 +1,7 @@
 name: Herdr
 type: Project
+description: Herdr lets developers run coding agents in persistent terminal sessions and track their progress across local and remote machines.
+description_zh: Herdr 让开发者在持久化终端会话中运行编程智能体，并集中查看本地和远程机器上的任务进度。
 data:
   platforms:
     - name: GitHub

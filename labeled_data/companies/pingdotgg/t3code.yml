@@ -1,5 +1,7 @@
 name: T3 Code
 type: Project
+description: T3 Code lets developers manage coding sessions with agents such as Claude Code and Codex from a computer or phone.
+description_zh: T3 Code 让开发者在电脑或手机上管理 Claude Code、Codex 等编程智能体的会话。
 data:
   platforms:
     - name: GitHub

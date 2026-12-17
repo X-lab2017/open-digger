@@ -1,5 +1,7 @@
 name: Database - Native XML
 name_zh: 原生XML数据库
+description: Native XML databases store XML documents directly and support queries over their elements, attributes and text.
+description_zh: 原生 XML 数据库直接存储 XML 文档，支持查询文档中的元素、属性和文本。
 type: Tech-1
 data:
   labels:

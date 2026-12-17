@@ -1,5 +1,7 @@
 name: Database - Network
 name_zh: 网络数据库
+description: Network databases link records in a network where a record can have multiple parents.
+description_zh: 网络数据库将记录连接成网状结构，一条记录可以有多条父记录。
 type: Tech-1
 data:
   platforms:

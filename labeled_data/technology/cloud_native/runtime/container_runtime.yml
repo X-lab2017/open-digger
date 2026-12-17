@@ -1,4 +1,7 @@
 name: Cloud Native - Runtime - Container Runtime
+name_zh: 容器运行时
+description: Container runtimes create, isolate and manage containers on a host.
+description_zh: 容器运行时在主机上创建、隔离和管理容器。
 type: Tech-2
 data:
   labels:

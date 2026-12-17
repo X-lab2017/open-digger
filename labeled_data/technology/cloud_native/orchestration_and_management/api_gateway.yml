@@ -1,4 +1,7 @@
 name: Cloud Native - Orchestration & Management - API Gateway
+name_zh: API 网关
+description: An API gateway routes client requests to backend services and applies policies such as authentication and rate limits.
+description_zh: API 网关将客户端请求转发到后端服务，并执行身份验证、限流等策略。
 type: Tech-2
 data:
   labels:

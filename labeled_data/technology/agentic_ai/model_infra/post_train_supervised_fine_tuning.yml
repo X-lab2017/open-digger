@@ -1,4 +1,7 @@
 name: Post-Train · Supervised fine-tuning
+name_zh: 后训练 · 监督微调
+description: Supervised fine-tuning adapts pretrained models to specific tasks using examples of inputs and desired outputs.
+description_zh: 监督微调使用输入与期望输出配对的样本，使预训练模型适应特定任务。
 type: Tech-2
 data:
   labels:

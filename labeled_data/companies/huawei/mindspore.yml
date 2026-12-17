@@ -1,5 +1,7 @@
 name: MindSpore
 type: Project
+description: MindSpore is a deep learning framework for training and running models across cloud, edge and mobile devices.
+description_zh: MindSpore 是面向云端、边缘端和移动端的深度学习框架，支持模型训练与推理。
 data:
   platforms:
     - name: Gitee

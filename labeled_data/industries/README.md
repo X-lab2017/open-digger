@@ -129,12 +129,12 @@ website gives more useful context than an old repository description.
 
 ## Manual review and duplicate coverage
 
-These eight labels are deliberately absent from the sector reference lists. The
+These eight labels were absent from the sector reference lists at the time of the review. The
 identity and entity corrections listed here are separate from industry mapping.
 
 | Project label | Reason |
 | --- | --- |
-| `:communities/agentgateway/agentgateway` | Duplicate of `:companies/solo_io/agentgateway`; the same GitHub organization is already covered by that canonical company project. |
+| `:communities/agentgateway/agentgateway` | Merged into `:companies/solo_io/agentgateway` because both labels covered the same GitHub organization. |
 | `:companies/antgroup/aq-medai` | The label describes generic retrieval software, but the medical scope suggested by its name could not be verified from the referenced organization. |
 | `:companies/bytedance/bytees` | No project description or technical classification; the referenced organization could not be verified. |
 | `:companies/dodoedu/video_chat` | No project description or usable README was available to establish its intended use; the education company name alone is insufficient. |
@@ -142,6 +142,10 @@ identity and entity corrections listed here are separate from industry mapping.
 | `:foundations/linux_foundation/lfai/open_voice_trustmark` | No project description; the scope of the referenced organization needs review before selecting an industry. |
 | `:foundations/linux_foundation/lfai/opends4all` | The project now covers the [OpenDS4All teaching materials](https://github.com/odpi/OpenDS4All). Its industry assignment is pending review. |
 | `:projects/god_bless` | No description, technical classification, or usable README to establish the project purpose. |
+
+## Project mergers after the industry review
+
+Sector 51 retains `:companies/qodo/pr_agent` for PR Agent and `:companies/antgroup/horaedb` for Apache HoraeDB. These labels now include the entities previously tracked by The PR Agent and CeresDB, respectively.
 
 ## TRAE identity correction
 

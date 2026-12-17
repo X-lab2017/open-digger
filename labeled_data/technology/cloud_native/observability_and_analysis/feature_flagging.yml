@@ -1,4 +1,7 @@
 name: Cloud Native - Observability and Analysis - Feature Flagging
+name_zh: 功能开关
+description: Feature flags let teams enable or disable features for selected users without redeploying an application.
+description_zh: 团队可通过功能开关为指定用户启用或停用功能，无需重新部署应用。
 type: Tech-2
 data:
   labels:

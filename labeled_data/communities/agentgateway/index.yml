@@ -2,4 +2,4 @@ name: Agentgateway
 type: Community
 data:
   labels:
-    - agentgateway
+    - ':companies/solo_io/agentgateway'

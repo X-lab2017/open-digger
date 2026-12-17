@@ -1,4 +1,7 @@
 name: Cloud Native - Observability and Analysis - Chaos Engineering
+name_zh: 混沌工程
+description: Controlled fault injection tests how a system responds to failures and recovers from them.
+description_zh: 通过在受控条件下引入故障，检验系统应对故障和恢复运行的能力。
 type: Tech-2
 data:
   labels:

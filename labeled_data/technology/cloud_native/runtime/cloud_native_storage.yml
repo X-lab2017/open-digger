@@ -1,4 +1,7 @@
 name: Cloud Native - Runtime - Cloud Native Storage
+name_zh: 云原生存储
+description: Storage systems provide persistent volumes and shared data access for cloud native workloads.
+description_zh: 存储系统为云原生工作负载提供持久卷和共享数据访问能力。
 type: Tech-2
 data:
   labels:

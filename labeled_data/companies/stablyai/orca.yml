@@ -1,5 +1,7 @@
 name: Orca
 type: Project
+description: Orca lets developers run multiple coding agents in parallel and manage their sessions from a desktop or mobile device.
+description_zh: Orca 支持并行运行多个编程智能体，开发者可在电脑或移动设备上管理各个会话。
 data:
   platforms:
     - name: GitHub

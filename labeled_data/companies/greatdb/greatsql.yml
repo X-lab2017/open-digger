@@ -1,5 +1,7 @@
 name: GreatSQL
 type: Project
+description: GreatSQL is a MySQL-based relational database with enhanced group replication, failover and parallel query processing.
+description_zh: GreatSQL 是基于 MySQL 的关系型数据库，增强了组复制、故障切换和并行查询能力。
 data:
   platforms:
     - name: Gitee

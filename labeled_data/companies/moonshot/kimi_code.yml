@@ -1,5 +1,7 @@
 name: Kimi Code
 type: Project
+description: Kimi Code is a terminal-based coding agent that searches files, edits code and runs shell commands.
+description_zh: Kimi Code 是运行在终端中的编程智能体，可搜索文件、修改代码并执行命令。
 data:
   platforms:
     - name: GitHub

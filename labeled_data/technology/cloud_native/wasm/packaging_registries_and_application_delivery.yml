@@ -1,4 +1,7 @@
 name: Cloud Native - Wasm - Packaging, Registries & Application Delivery
+name_zh: 打包、制品仓库与应用交付
+description: These tools package WebAssembly modules, publish them to registries and deliver them to runtime environments.
+description_zh: 这类工具将 WebAssembly 模块打包，发布到制品仓库并交付到运行环境。
 type: Tech-2
 data:
   platforms:

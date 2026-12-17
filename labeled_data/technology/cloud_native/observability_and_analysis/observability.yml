@@ -1,4 +1,7 @@
 name: Cloud Native - Observability and Analysis - Observability
+name_zh: 可观测性
+description: Metrics, logs and traces help teams understand system behavior and diagnose problems.
+description_zh: 指标、日志和追踪数据帮助团队了解系统运行状态并定位问题。
 type: Tech-2
 data:
   labels:

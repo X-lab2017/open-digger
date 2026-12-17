@@ -1,5 +1,7 @@
 name: Database - Search Engine
 name_zh: 搜索引擎
+description: Search engines index data to find and rank results that match a query.
+description_zh: 搜索引擎为数据建立索引，检索与查询条件匹配的结果并排序。
 type: Tech-1
 data:
   labels:

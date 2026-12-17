@@ -1,5 +1,7 @@
 name: Model Optimizer
 type: Project
+description: Model Optimizer uses quantization, pruning and distillation to compress deep learning models and speed up inference.
+description_zh: Model Optimizer 通过量化、剪枝和知识蒸馏压缩深度学习模型，加快推理速度。
 data:
   platforms:
     - name: GitHub

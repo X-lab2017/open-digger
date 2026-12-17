@@ -1,4 +1,7 @@
 name: Cloud Native - App Definition and Development - Database
+name_zh: 数据库
+description: Database systems and supporting tools store, query and manage application data in cloud environments.
+description_zh: 数据库系统及其配套工具用于在云环境中存储、查询和管理应用数据。
 type: Tech-2
 data:
   labels:

@@ -1,5 +1,7 @@
 name: Headroom
 type: Project
+description: Headroom reduces the number of tokens sent to language models by compressing tool outputs, logs, files and retrieved text.
+description_zh: Headroom 压缩工具输出、日志、文件和检索到的文本，减少发送给语言模型的词元数量。
 data:
   platforms:
     - name: GitHub

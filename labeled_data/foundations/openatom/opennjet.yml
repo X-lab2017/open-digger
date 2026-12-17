@@ -1,5 +1,7 @@
 name: OpenNJet
 type: Project
+description: OpenNJet extends NGINX with dynamically loaded modules for web serving, load balancing and API gateways.
+description_zh: OpenNJet 是基于 NGINX 的应用引擎，可动态加载模块，提供 Web 服务、负载均衡和 API 网关等功能。
 data:
   platforms:
     - name: Gitee

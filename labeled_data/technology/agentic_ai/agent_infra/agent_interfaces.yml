@@ -1,5 +1,7 @@
 name: Agent interfaces
 name_zh: 智能体交互界面
+description: Interface components let users give agents instructions, follow their progress and review results.
+description_zh: 用户可通过交互组件向智能体下达指令、跟踪进度并查看结果。
 type: Tech-2
 data:
   labels:

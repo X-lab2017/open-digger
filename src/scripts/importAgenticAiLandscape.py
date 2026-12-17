@@ -90,7 +90,7 @@ MANUAL_REFS = {
     "microsoft/agent-framework": ":companies/microsoft/agent_framework",
     "JetBrains/koog": ":companies/jetbrains/koog",
     "trycua/cua": ":companies/trycua/cua",
-    "agentgateway/agentgateway": ":communities/agentgateway/agentgateway",
+    "agentgateway/agentgateway": ":companies/solo_io/agentgateway",
     "ag-ui-protocol/ag-ui": ":companies/copilotkit/ag_ui",
     "a2ui-project/a2ui": ":companies/google/a2ui",
     "kubernetes-sigs/agent-sandbox": ":foundations/linux_foundation/cncf/agent_sandbox",
@@ -121,7 +121,7 @@ MANUAL_REFS = {
 # company or foundation organizations. Their project labels intentionally track
 # the whole organization. IDs are omitted here and completed by completeLabel.
 ORG_SCOPED_PROJECTS = {
-    "agentgateway/agentgateway": (":communities/agentgateway/agentgateway", "agentgateway"),
+    "agentgateway/agentgateway": (":companies/solo_io/agentgateway", "agentgateway"),
     "herdrdev/herdr": (":communities/herdr/herdr", "herdrdev"),
     "llm-d/llm-d": (":communities/llm_d/llm_d", "llm-d"),
     "LMCache/LMCache": (":communities/lmcache/lmcache", "LMCache"),
@@ -170,7 +170,7 @@ PROJECT_NAMES = {
     "microsoft/agent-framework": "Microsoft Agent Framework",
     "JetBrains/koog": "Koog",
     "trycua/cua": "Cua",
-    "agentgateway/agentgateway": "Agentgateway",
+    "agentgateway/agentgateway": "agentgateway",
     "ag-ui-protocol/ag-ui": "AG-UI",
     "a2ui-project/a2ui": "A2UI",
     "kubernetes-sigs/agent-sandbox": "Agent Sandbox",

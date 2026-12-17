@@ -1,5 +1,7 @@
 name: Database - Columnar
 name_zh: 列式数据库
+description: Columnar databases store values from the same column together so analytical queries can read only the columns they need.
+description_zh: 列式数据库将同一列的值集中存储，分析查询只需读取所需的列。
 type: Tech-1
 data:
   labels:

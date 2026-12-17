@@ -1,4 +1,7 @@
 name: Cloud Native - Runtime - Cloud Native Network
+name_zh: 云原生网络
+description: Cloud native networking connects workloads and controls how traffic flows between them.
+description_zh: 云原生网络连接各个工作负载，并控制其间的流量。
 type: Tech-2
 data:
   labels:

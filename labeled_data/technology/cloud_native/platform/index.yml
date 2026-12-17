@@ -1,5 +1,7 @@
 name: Cloud Native - Platform
 name_zh: 平台
+description: Cloud native platforms provide environments for deploying, running and managing applications and clusters.
+description_zh: 云原生平台为应用和集群的部署、运行与管理提供环境。
 type: Tech-1
 data:
   labels:

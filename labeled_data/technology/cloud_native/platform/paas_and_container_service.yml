@@ -1,4 +1,7 @@
 name: Cloud Native - Platform - PaaS/Container Service
+name_zh: 平台即服务与容器服务
+description: These services give developers managed environments for deploying and scaling applications and containers.
+description_zh: 这类服务提供托管环境，供开发者部署应用和容器并按需扩缩容。
 type: Tech-2
 data:
   labels:

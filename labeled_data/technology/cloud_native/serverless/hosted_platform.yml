@@ -1,4 +1,7 @@
 name: Cloud Native - Serverless - Hosted Platform
+name_zh: 托管式无服务器平台
+description: A provider operates the infrastructure that runs and scales serverless applications.
+description_zh: 服务商负责运维底层设施，支持无服务器应用运行和自动扩缩容。
 type: Tech-2
 data:
   platforms:

@@ -1,4 +1,7 @@
 name: Serving · Inference
+name_zh: 模型服务 · 推理
+description: Inference engines run trained models and optimize memory use, response time and throughput.
+description_zh: 推理引擎运行训练好的模型，优化内存占用、响应时间和吞吐量。
 type: Tech-2
 data:
   labels:

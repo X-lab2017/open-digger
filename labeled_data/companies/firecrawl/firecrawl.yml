@@ -1,5 +1,7 @@
 name: Firecrawl
 type: Project
+description: Firecrawl extracts web page content and converts it into Markdown or structured JSON for AI applications.
+description_zh: Firecrawl 提取网页内容并转换为 Markdown 或结构化 JSON，供 AI 应用使用。
 data:
   platforms:
     - name: GitHub

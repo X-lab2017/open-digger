@@ -1,5 +1,7 @@
 name: Database - Key-value
 name_zh: 键值数据库
+description: Key-value databases use a unique key to store and retrieve each value.
+description_zh: 键值数据库通过唯一的键存取对应的值。
 type: Tech-1
 data:
   labels:

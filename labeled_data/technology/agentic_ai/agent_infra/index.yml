@@ -1,4 +1,7 @@
 name: Agent Infra
+name_zh: 智能体基础设施
+description: Frameworks, tools and services help developers build, run and evaluate AI agents.
+description_zh: 为开发者构建、运行和评估智能体提供框架、工具和服务。
 type: Tech-1
 data:
   labels:

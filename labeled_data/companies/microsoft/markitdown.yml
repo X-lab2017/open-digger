@@ -1,5 +1,7 @@
 name: MarkItDown
 type: Project
+description: MarkItDown is a Python tool that converts PDFs, Office documents and other files to Markdown while preserving headings, lists and tables.
+description_zh: MarkItDown 是一款 Python 工具，可将 PDF、Office 文档等文件转换为 Markdown，并保留标题、列表和表格等结构。
 data:
   platforms:
     - name: GitHub

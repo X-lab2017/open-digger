@@ -1,5 +1,7 @@
 name: NextChat
 type: Project
+description: NextChat is a chat client for interacting with language models, with support for streaming replies and Markdown formatting.
+description_zh: NextChat 是一款与语言模型对话的聊天客户端，支持流式回复和 Markdown 渲染。
 data:
   platforms:
     - name: GitHub

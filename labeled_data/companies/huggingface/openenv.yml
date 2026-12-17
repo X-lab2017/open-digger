@@ -1,5 +1,7 @@
 name: OpenEnv
 type: Project
+description: OpenEnv provides a common interface for creating and running isolated environments for reinforcement learning with AI agents.
+description_zh: OpenEnv 提供统一接口，用于构建和运行智能体强化学习所需的隔离环境。
 data:
   platforms:
     - name: GitHub

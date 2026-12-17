@@ -1,8 +1,10 @@
 name: Protocols & interoperability
+name_zh: 协议与互操作性
+description: Shared protocols define how agents exchange messages, access tools and interact with applications.
+description_zh: 通用协议规定智能体如何交换消息、访问工具并与应用交互。
 type: Tech-2
 data:
   labels:
-    - ':communities/agentgateway/agentgateway'
     - ':companies/anthropic/agent_skills'
     - ':companies/anthropic/modelcontextprotocol'
     - ':companies/copilotkit/ag_ui'
