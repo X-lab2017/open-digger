@@ -1,0 +1,31 @@
+name: Communications and data protection
+name_zh: 通信与数据保护
+description: Cryptographic applications for networks, stored data and software distribution.
+description_zh: 保护网络通信、存储数据及软件分发的密码应用。
+type: Tech-1
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - argon2
+      - blake2s
+      - chacha20
+      - chacha20-poly1305
+      - ecdsa
+      - ecdsa-p256
+      - ed25519
+      - hkdf
+      - pbkdf2
+      - rsa
+      - scrypt
+      - serpent
+      - sha-256
+      - twofish
+      - x25519
+data:
+  labels:
+    - tls
+    - storage
+    - messaging
+    - pki

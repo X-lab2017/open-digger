@@ -1,0 +1,19 @@
+name: snarkjs
+description: snarkjs generates and verifies zero-knowledge proofs in JavaScript and WebAssembly.
+description_zh: snarkjs 用 JavaScript 和 WebAssembly 生成并验证零知识证明。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - fflonk
+      - groth16
+      - plonk
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 144108814
+          name: iden3/snarkjs

@@ -1,0 +1,26 @@
+name: Neutron
+description: Neutron provides software for operating a blockchain in the Cosmos ecosystem. The repositories include solva-solutions/neutron.
+description_zh: Neutron 提供 Cosmos 生态的区块链运行软件，相关仓库包括 solva-solutions/neutron。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bip32
+      - bip39
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - keccak-256
+      - merkle-tree
+    cbom_project: neutron
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1299467515
+          name: solva-solutions/neutron
+        - id: 724523035
+          name: solva-solutions/relayer-feegrant-wg

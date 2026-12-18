@@ -1,0 +1,18 @@
+name: Superseed
+description: Superseed provides a public claim interface for verifying asset allocations.
+description_zh: Superseed 提供用于核验资产分配的公开申领界面。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - merkle-tree
+    cbom_project: superseed
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1330909124
+          name: superseed-xyz/eth-claim-portal

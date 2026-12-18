@@ -1,0 +1,42 @@
+name: NEAR
+description: NEAR provides software for processing and validating distributed ledger updates. The repositories include near/nearcore.
+description_zh: NEAR 提供处理和验证分布式账本更新的软件，相关仓库包括 near/nearcore。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - blake2b
+      - bls12-381-pairing
+      - bn254-pairing
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - frost
+      - hkdf
+      - keccak-256
+      - merkle-tree
+      - redjubjub
+      - ripemd-160
+      - sha-256
+      - sha-512
+      - sha3-256
+    cbom_project: near
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 151331938
+          name: near/nearcore
+        - id: 190815700
+          name: near/near-sdk-rs
+        - id: 249472355
+          name: near/core-contracts
+        - id: 881508567
+          name: near/mpc
+        - id: 184860689
+          name: near/near-api-js

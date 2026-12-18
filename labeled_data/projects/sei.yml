@@ -1,0 +1,39 @@
+name: Sei
+description: Sei provides software for operating a blockchain in the Cosmos ecosystem. The repositories include sei-protocol/sei-chain.
+description_zh: Sei 提供 Cosmos 生态的区块链运行软件，相关仓库包括 sei-protocol/sei-chain。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bip32
+      - bip39
+      - blake3
+      - chacha20-poly1305
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - hkdf
+      - hmac
+      - keccak-256
+      - kzg
+      - merkle-tree
+      - rfc6979
+      - ripemd-160
+      - sha-256
+      - sha-512
+      - sr25519
+      - x25519
+    cbom_project: sei
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 493429814
+          name: sei-protocol/sei-chain
+        - id: 1179294409
+          name: sei-protocol/sei-config
+        - id: 1159926209
+          name: sei-protocol/bridging-tools

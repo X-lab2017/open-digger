@@ -1,0 +1,22 @@
+name: Noble
+description: Noble provides software for operating a blockchain in the Cosmos ecosystem. The repositories include noble-assets/noble.
+description_zh: Noble 提供 Cosmos 生态的区块链运行软件，相关仓库包括 noble-assets/noble。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ed25519
+      - groth16
+      - merkle-tree
+    cbom_project: noble
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 531831586
+          name: noble-assets/noble
+        - id: 1118098841
+          name: noble-assets/ism-evm

@@ -1,0 +1,18 @@
+name: Xai Network
+description: Xai Network includes software for operating sentry nodes on the Xai network.
+description_zh: Xai Network 提供用于运行 Xai 网络哨兵节点的软件。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - keccak-256
+    cbom_project: xai
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 688171235
+          name: xai-foundation/sentry

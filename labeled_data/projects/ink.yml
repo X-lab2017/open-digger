@@ -1,0 +1,17 @@
+name: Ink
+description: Ink offers a UI component library for applications on the Ink network.
+description_zh: Ink 为 Ink 网络应用提供界面组件库。
+type: Project
+meta:
+  cryptography:
+    algorithms: []
+    cbom_project: ink
+    evidence:
+      - unconfirmed
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 883252811
+          name: inkonchain/ink-kit

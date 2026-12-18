@@ -2,6 +2,21 @@ name: OpenSSL
 description: OpenSSL is a robust, full-featured TLS/SSL and crypto library.
 description_zh: OpenSSL 是一个功能强大的 TLS/SSL 和加密库。
 type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes-gcm
+      - chacha20-poly1305
+      - ecdsa
+      - ed25519
+      - ml-dsa-65
+      - ml-kem
+      - rsa
+      - sha-256
+      - slh-dsa
+      - x25519
+    evidence:
+      - project
 data:
   platforms:
     - name: GitHub
@@ -9,3 +24,6 @@ data:
       orgs:
         - id: 3279138
           name: openssl
+      repos:
+        - id: 7634677
+          name: openssl/openssl

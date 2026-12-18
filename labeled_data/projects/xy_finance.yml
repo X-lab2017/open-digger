@@ -1,0 +1,17 @@
+name: XY Finance
+description: XY Finance coordinates asset transfers between networks. The repositories include XY-Finance/xy-protocol.
+description_zh: XY Finance 协调不同网络之间的资产转移，相关仓库包括 XY-Finance/xy-protocol。
+type: Project
+meta:
+  cryptography:
+    algorithms: []
+    cbom_project: xy-finance
+    evidence:
+      - unconfirmed
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 397836566
+          name: XY-Finance/xy-protocol

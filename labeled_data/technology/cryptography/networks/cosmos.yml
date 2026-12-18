@@ -1,0 +1,80 @@
+name: Cosmos and IBC chains
+name_zh: Cosmos 与 IBC 链
+description: Chains built with Cosmos SDK or centered on inter-blockchain communication.
+description_zh: 使用 Cosmos SDK 或围绕跨链通信协议构建的链。
+type: Tech-2
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - argon2
+      - bip32
+      - bip39
+      - blake2b
+      - blake2s
+      - blake3
+      - bls12-381-pairing
+      - bn254-pairing
+      - chacha20-poly1305
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - frost
+      - groth16
+      - hkdf
+      - hmac
+      - keccak-256
+      - kzg
+      - merkle-tree
+      - pbkdf2
+      - plonk
+      - poseidon
+      - rfc6979
+      - ripemd-160
+      - rsa
+      - scrypt
+      - sha-256
+      - sha-512
+      - sr25519
+      - stark
+      - x25519
+data:
+  labels:
+    - ':projects/agoric'
+    - ':projects/althea'
+    - ':projects/archway'
+    - ':projects/band_protocol'
+    - ':projects/canto'
+    - ':projects/cheqd'
+    - ':projects/chihuahua'
+    - ':projects/cosmoshub'
+    - ':projects/cronos'
+    - ':projects/desmos'
+    - ':projects/dydx'
+    - ':projects/dymension'
+    - ':projects/evmos'
+    - ':projects/fetch_ai'
+    - ':projects/haqq'
+    - ':projects/initia'
+    - ':projects/injective'
+    - ':projects/juno'
+    - ':projects/kava'
+    - ':projects/kujira'
+    - ':projects/likecoin'
+    - ':projects/mantra'
+    - ':projects/neutron'
+    - ':projects/nibiru'
+    - ':projects/noble'
+    - ':projects/nolus'
+    - ':projects/oraichain'
+    - ':projects/osmosis'
+    - ':projects/provenance'
+    - ':projects/sei'
+    - ':projects/terra2'
+    - ':projects/terra_classic'
+    - ':projects/thorchain'
+    - ':projects/xion'
+    - ':projects/xpla'
+    - ':projects/zetachain'
+    - ':projects/zig_chain'

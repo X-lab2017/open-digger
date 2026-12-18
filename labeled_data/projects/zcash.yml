@@ -1,0 +1,39 @@
+name: Zcash
+description: Zcash uses zero-knowledge proofs to verify shielded transactions.
+description_zh: Zcash 通过零知识证明验证屏蔽交易。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - bip32
+      - bip340
+      - bip39
+      - blake2b
+      - blake2s
+      - bls12-381-pairing
+      - chacha20-poly1305
+      - ecdsa-secp256k1
+      - ed25519
+      - groth16
+      - hmac
+      - keccak-256
+      - merkle-tree
+      - plonk
+      - poseidon
+      - redjubjub
+      - rfc6979
+      - ripemd-160
+      - sha-256
+      - sha-512
+      - sinsemilla
+    cbom_project: zcash
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 16122764
+          name: zcash

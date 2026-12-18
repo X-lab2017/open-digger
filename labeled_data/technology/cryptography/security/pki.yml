@@ -1,0 +1,19 @@
+name: Certificates, signing and testing
+name_zh: 证书、签名与测试
+description: Certificate automation, software signatures and cryptographic test vectors.
+description_zh: 证书自动化、软件签名和密码算法测试向量。
+type: Tech-2
+meta:
+  cryptography:
+    algorithms:
+      - aes-gcm
+      - ecdsa
+      - ecdsa-p256
+      - ed25519
+      - rsa
+      - sha-256
+data:
+  labels:
+    - ':projects/certbot'
+    - ':projects/cosign'
+    - ':projects/wycheproof'

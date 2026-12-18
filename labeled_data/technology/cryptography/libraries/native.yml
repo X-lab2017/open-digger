@@ -1,0 +1,36 @@
+name: General-purpose libraries
+name_zh: 通用密码库
+description: Native libraries that combine encryption, authentication and signatures.
+description_zh: 集成加密、认证与签名功能的基础库。
+type: Tech-2
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - argon2
+      - blake2b
+      - chacha20-poly1305
+      - ecdsa
+      - ed25519
+      - ml-dsa-65
+      - ml-kem
+      - rsa
+      - sha-256
+      - slh-dsa
+      - sm2
+      - sm3
+      - sm4
+      - sm9
+      - x25519
+      - xsalsa20-poly1305
+data:
+  labels:
+    - ':companies/amazon/aws_lc'
+    - ':companies/antgroup/tongsuo'
+    - ':companies/google/boringssl'
+    - ':projects/botan'
+    - ':projects/crypto_pp'
+    - ':projects/gmssl'
+    - ':projects/libsodium'
+    - ':projects/openssl'

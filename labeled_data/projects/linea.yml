@@ -1,0 +1,36 @@
+name: Linea
+description: Linea uses validity proofs to verify batches of transactions. The repositories include LFDT-Lineth/lineth-monorepo.
+description_zh: Linea 使用有效性证明验证成批交易，相关仓库包括 LFDT-Lineth/lineth-monorepo。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - blake2b
+      - bls12-381-pairing
+      - bn254-pairing
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - fri
+      - hmac
+      - keccak-256
+      - keccak-f1600
+      - kzg
+      - merkle-tree
+      - mimc
+      - plonk
+      - poseidon
+      - poseidon2
+      - ripemd-160
+      - sha-256
+    cbom_project: linea
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 681656806
+          name: LFDT-Lineth/lineth-monorepo
+        - id: 776988551
+          name: LFDT-Lineth/zkc

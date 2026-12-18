@@ -1,0 +1,19 @@
+name: FROST
+description: FROST implements the FROST threshold Schnorr signature protocol in Rust.
+description_zh: FROST 用 Rust 实现 FROST 门限 Schnorr 签名协议。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ed25519
+      - frost
+      - ristretto255
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 437862440
+          name: ZcashFoundation/frost

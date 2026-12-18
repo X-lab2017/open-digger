@@ -1,0 +1,17 @@
+name: Swift Homomorphic Encryption
+description: Swift Homomorphic Encryption implements homomorphic encryption and private information retrieval in Swift.
+description_zh: Swift Homomorphic Encryption 用 Swift 实现同态加密和隐私信息检索。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bfv
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 816358583
+          name: apple/swift-homomorphic-encryption

@@ -1,0 +1,50 @@
+name: Algorand
+description: Algorand provides software for processing and validating distributed ledger updates. The repositories include algorand/go-algorand.
+description_zh: Algorand 提供处理和验证分布式账本更新的软件，相关仓库包括 algorand/go-algorand。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes-gcm
+      - argon2
+      - bip39
+      - blake2b
+      - bls12-381-pairing
+      - bn254-pairing
+      - chacha20-poly1305
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - falcon
+      - hkdf
+      - hmac
+      - keccak-256
+      - keccak-f1600
+      - merkle-tree
+      - mimc
+      - poseidon
+      - poseidon2
+      - rfc6979
+      - scrypt
+      - sha-256
+      - sha-512
+      - sha3-256
+      - x25519
+    cbom_project: algorand
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 191266671
+          name: algorand/go-algorand
+        - id: 424334211
+          name: algorand/falcon
+        - id: 168464345
+          name: algorand/js-algorand-sdk
+        - id: 212449337
+          name: algorand/pyteal
+        - id: 169124323
+          name: algorand/go-algorand-sdk

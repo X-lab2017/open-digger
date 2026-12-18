@@ -1,0 +1,19 @@
+name: Compound V3
+description: Compound V3 provides smart contracts for decentralized financial services. The repositories include compound-finance/comet.
+description_zh: Compound V3 提供去中心化金融服务的智能合约，相关仓库包括 compound-finance/comet。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+    cbom_project: compound-v3
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 423629307
+          name: compound-finance/comet

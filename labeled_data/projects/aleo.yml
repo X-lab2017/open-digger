@@ -1,0 +1,32 @@
+name: Aleo
+description: Aleo supports private transfers on a distributed ledger. The repositories include aleo-labs-protocol/snarkVM.
+description_zh: Aleo 支持在分布式账本上进行隐私转账，相关仓库包括 aleo-labs-protocol/snarkVM。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - blake2s
+      - bls12-381-pairing
+      - bn254-pairing
+      - ecdsa-secp256k1
+      - keccak-256
+      - keccak-f1600
+      - kzg
+      - merkle-tree
+      - poseidon
+      - poseidon2
+      - sha-256
+      - sha3-256
+      - sumcheck
+    cbom_project: aleo
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 247216177
+          name: aleo-labs-protocol/snarkVM
+        - id: 240971104
+          name: aleo-labs-protocol/snarkOS

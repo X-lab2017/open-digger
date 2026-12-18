@@ -1,0 +1,35 @@
+name: Flow
+description: Flow provides software for processing and validating distributed ledger updates. The repositories include onflow/flow-go.
+description_zh: Flow 提供处理和验证分布式账本更新的软件，相关仓库包括 onflow/flow-go。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - blake2b
+      - bls12-381-pairing
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - hkdf
+      - keccak-256
+      - keccak-f1600
+      - merkle-tree
+      - sha-256
+      - sha3-256
+    cbom_project: flow
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 297778512
+          name: onflow/flow-go
+        - id: 256628396
+          name: onflow/cadence
+        - id: 257314632
+          name: onflow/fcl-js
+        - id: 731358734
+          name: onflow/flow-evm-bridge
+        - id: 256582205
+          name: onflow/flow-go-sdk

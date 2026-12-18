@@ -1,0 +1,19 @@
+name: Mbed TLS
+description: Mbed TLS provides a portable TLS stack for embedded systems.
+description_zh: Mbed TLS 为嵌入式系统提供可移植的 TLS 协议栈。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes-gcm
+      - ecdsa
+      - sha-256
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 97226525
+          name: Mbed-TLS

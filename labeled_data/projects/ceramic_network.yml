@@ -1,0 +1,27 @@
+name: Ceramic Network
+description: Ceramic Network provides infrastructure and tools for blockchain applications. The repositories include ceramicnetwork/js-ceramic.
+description_zh: Ceramic Network 为区块链应用提供基础设施和工具，相关仓库包括 ceramicnetwork/js-ceramic。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - keccak-256
+      - merkle-tree
+      - sha-256
+      - sr25519
+      - x25519
+    cbom_project: ceramic-network
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 242970900
+          name: ceramicnetwork/js-ceramic
+        - id: 599309594
+          name: ceramicnetwork/rust-ceramic

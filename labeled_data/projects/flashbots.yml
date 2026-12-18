@@ -1,0 +1,27 @@
+name: Flashbots
+description: Flashbots provides infrastructure and tools for blockchain applications. The repositories include PBS-Foundation/mev-boost.
+description_zh: Flashbots 为区块链应用提供基础设施和工具，相关仓库包括 PBS-Foundation/mev-boost。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+      - kzg
+      - sha-256
+    cbom_project: flashbots
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 429165235
+          name: PBS-Foundation/mev-boost
+        - id: 822453964
+          name: flashbots/rbuilder
+        - id: 1002798980
+          name: flashbots/rblib
+        - id: 550801231
+          name: flashbots/sync-proxy

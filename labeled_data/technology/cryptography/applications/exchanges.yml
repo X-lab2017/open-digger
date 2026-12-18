@@ -1,0 +1,49 @@
+name: Exchange clients and proofs
+name_zh: 交易接口与储备证明
+description: Exchange API clients, signing tools and public proof systems.
+description_zh: 交易平台的公开客户端、签名工具和证明系统。
+type: Tech-2
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - bip32
+      - bip340
+      - bip39
+      - blake2b
+      - blake2s
+      - blake3
+      - bls12-381-pairing
+      - bn254-pairing
+      - ecdsa
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ecies
+      - ed25519
+      - edwards25519
+      - fri
+      - groth16
+      - hkdf
+      - hmac
+      - keccak-256
+      - merkle-tree
+      - ml-kem
+      - plonk
+      - poseidon
+      - rfc6979
+      - ripemd-160
+      - rsa
+      - sha-256
+      - sha-512
+      - sha3-256
+      - stark
+data:
+  labels:
+    - ':projects/binance'
+    - ':projects/bitget'
+    - ':projects/bybit'
+    - ':projects/coinbase'
+    - ':projects/hyperliquid'
+    - ':projects/kraken'
+    - ':projects/okx'

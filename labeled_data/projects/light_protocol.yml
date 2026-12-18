@@ -1,0 +1,29 @@
+name: Light Protocol
+description: Light Protocol provides tools for generating and verifying cryptographic proofs. The repositories include Lightprotocol/light-protocol.
+description_zh: Light Protocol 提供生成与验证密码学证明的工具，相关仓库包括 Lightprotocol/light-protocol。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bn254-pairing
+      - groth16
+      - keccak-256
+      - merkle-tree
+      - poseidon
+      - poseidon2
+      - sha-256
+      - sumcheck
+    cbom_project: light-protocol
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 429237278
+          name: Lightprotocol/light-protocol
+        - id: 613862578
+          name: Lightprotocol/groth16-solana
+        - id: 1277580014
+          name: Lightprotocol/light-sdks

@@ -1,0 +1,24 @@
+name: ZoKrates
+description: ZoKrates provides a language and toolchain for producing and checking zero-knowledge proofs.
+description_zh: ZoKrates 提供生成和验证零知识证明的语言及工具链。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - blake2b
+      - bls12-381-pairing
+      - bn254-pairing
+      - groth16
+      - keccak-256
+      - kzg
+      - sha-256
+    cbom_project: zokrates
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 38394829
+          name: Zokrates

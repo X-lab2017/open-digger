@@ -1,0 +1,42 @@
+name: Cosmos Hub
+description: Cosmos Hub uses the Gaia client for consensus, staking and interchain transfers.
+description_zh: Cosmos Hub 通过 Gaia 客户端支持共识、质押与跨链转账。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - argon2
+      - bip32
+      - bip39
+      - blake2b
+      - blake2s
+      - blake3
+      - bls12-381-pairing
+      - chacha20-poly1305
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - hmac
+      - keccak-256
+      - rfc6979
+      - ripemd-160
+      - sha-256
+      - sha-512
+    cbom_project: cosmoshub
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 179141420
+          name: cosmos/gaia
+        - id: 51193526
+          name: cosmos/cosmos-sdk
+        - id: 1146106978
+          name: cosmos/platform-relayer
+        - id: 101988156
+          name: cosmos/iavl
+        - id: 181555544
+          name: cosmos/ics23

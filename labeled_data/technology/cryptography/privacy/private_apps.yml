@@ -1,0 +1,63 @@
+name: Privacy applications
+name_zh: 隐私应用
+description: Private transfers, anonymous participation and selective disclosure.
+description_zh: 实现隐私转账、匿名参与和选择性披露的应用。
+type: Tech-2
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - argon2
+      - baby-jubjub
+      - bip32
+      - bip39
+      - blake2b
+      - blake2b-256
+      - blake2s
+      - blake3
+      - bls12-381-pairing
+      - bn254-pairing
+      - chacha20-poly1305
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ecies
+      - ed25519
+      - eddsa-poseidon
+      - groth16
+      - hkdf
+      - hmac
+      - keccak-256
+      - merkle-tree
+      - mimc
+      - ml-kem
+      - pbkdf2
+      - pedersen-hash
+      - plonk
+      - poseidon
+      - poseidon2
+      - redjubjub
+      - rfc6979
+      - ripemd-160
+      - rsa
+      - scrypt
+      - sha-256
+      - sha-512
+      - sha3-256
+      - x25519
+data:
+  labels:
+    - ':projects/encoins'
+    - ':projects/fluidkey'
+    - ':projects/hopr'
+    - ':projects/privacy_boost'
+    - ':projects/privacy_pools_v1'
+    - ':projects/railgun'
+    - ':projects/reclaim_protocol'
+    - ':projects/status'
+    - ':projects/tacit'
+    - ':projects/tornado_cash'
+    - ':projects/umbra'
+    - ':projects/zcash_via_near_intents'
+    - ':projects/zk_email'
+    - ':projects/zkbob'

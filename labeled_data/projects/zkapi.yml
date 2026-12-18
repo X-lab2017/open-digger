@@ -1,0 +1,32 @@
+name: zkAPI
+description: zkAPI provides a Rust interface for zero-knowledge proofs.
+description_zh: zkAPI 为零知识证明提供 Rust 接口。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - blake2b
+      - bn254-pairing
+      - ecdsa-secp256k1
+      - ed25519
+      - groth16
+      - hmac
+      - keccak-256
+      - merkle-tree
+      - pbkdf2
+      - poseidon
+      - scrypt
+      - sha-256
+      - sha3-256
+    cbom_project: zkapi
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1212079883
+          name: ethereum/zkapi

@@ -1,0 +1,30 @@
+name: Zerion Wallet
+description: Zerion Wallet provides wallet software for managing digital assets and authorizing transactions. The repositories include zeriontech/zerion-wallet-extension.
+description_zh: Zerion Wallet 提供用于管理数字资产和授权交易的钱包软件，相关仓库包括 zeriontech/zerion-wallet-extension。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - bip32
+      - bip39
+      - ed25519
+      - hkdf
+      - keccak-256
+      - pbkdf2
+      - sha-256
+    cbom_project: zerion-wallet
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 487361210
+          name: zeriontech/zerion-wallet-extension
+        - id: 229208072
+          name: zeriontech/defi-sdk
+        - id: 1307138563
+          name: zeriontech/wdk-protocol-swidge-zerion

@@ -1,0 +1,19 @@
+name: OpenPGP.js
+description: OpenPGP.js implements OpenPGP encryption and signatures in JavaScript.
+description_zh: OpenPGP.js 用 JavaScript 实现 OpenPGP 加密与签名。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - ed25519
+      - rsa
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 1206249
+          name: openpgpjs

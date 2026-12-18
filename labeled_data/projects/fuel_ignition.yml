@@ -1,0 +1,28 @@
+name: Fuel Ignition
+description: Fuel Ignition provides a separate execution layer for blockchain transactions. The repositories include FuelLabs/fuel-core.
+description_zh: Fuel Ignition 为区块链交易提供独立的执行层，相关仓库包括 FuelLabs/fuel-core。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - ed25519
+      - keccak-256
+      - merkle-tree
+      - sha-256
+    cbom_project: fuel-ignition
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 290882787
+          name: FuelLabs/fuel-core
+        - id: 423275200
+          name: FuelLabs/fuels-rs
+        - id: 457432973
+          name: FuelLabs/fuels-wallet
+        - id: 662251967
+          name: FuelLabs/fuel-bridge

@@ -1,0 +1,27 @@
+name: Alchemy
+description: Alchemy provides infrastructure and tools for blockchain applications. The repositories include alchemyplatform/alchemy-sdk-js.
+description_zh: Alchemy 为区块链应用提供基础设施和工具，相关仓库包括 alchemyplatform/alchemy-sdk-js。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - keccak-256
+    cbom_project: alchemy
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 472927387
+          name: alchemyplatform/alchemy-sdk-js
+        - id: 642965459
+          name: alchemyplatform/aa-sdk
+        - id: 720239677
+          name: alchemyplatform/modular-account
+        - id: 1061974557
+          name: alchemyplatform/smart-wallets-aave

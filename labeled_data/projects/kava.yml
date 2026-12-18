@@ -1,0 +1,20 @@
+name: Kava
+description: Kava provides software for operating a blockchain in the Cosmos ecosystem. The repositories include Kava-Labs/kava.
+description_zh: Kava 提供 Cosmos 生态的区块链运行软件，相关仓库包括 Kava-Labs/kava。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+      - sha-256
+    cbom_project: kava
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 134100708
+          name: Kava-Labs/kava

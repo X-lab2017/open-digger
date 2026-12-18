@@ -1,0 +1,43 @@
+name: Trezor
+description: Trezor provides hardware wallet firmware and a companion desktop application.
+description_zh: Trezor 提供硬件钱包固件和配套桌面应用。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - bip32
+      - bip340
+      - bip39
+      - blake2b
+      - blake2s
+      - bulletproofs
+      - chacha20-poly1305
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - hkdf
+      - hmac
+      - hmac-drbg
+      - keccak-256
+      - keccak-f1600
+      - merkle-tree
+      - pbkdf2
+      - rfc6979
+      - ripemd-160
+      - sha-256
+      - sha-512
+      - sha3-256
+      - x25519
+    cbom_project: trezor
+    evidence:
+      - declaration
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 4146447
+          name: trezor

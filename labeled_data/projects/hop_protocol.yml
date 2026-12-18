@@ -1,0 +1,28 @@
+name: Hop Protocol
+description: Hop Protocol coordinates asset transfers between networks. The repositories include hop-protocol/hop.
+description_zh: Hop Protocol 协调不同网络之间的资产转移，相关仓库包括 hop-protocol/hop。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - bip32
+      - bip39
+      - ecdsa-secp256k1
+      - hmac
+      - keccak-256
+      - merkle-tree
+      - pbkdf2
+      - sha-256
+    cbom_project: hop-protocol
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 305234033
+          name: hop-protocol/hop
+        - id: 969350567
+          name: hop-protocol/messenger

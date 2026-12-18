@@ -1,0 +1,19 @@
+name: libsignal
+description: libsignal supplies cryptographic protocols for Signal messaging clients.
+description_zh: libsignal 为 Signal 消息客户端提供密码协议实现。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - hkdf
+      - x25519
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 294858647
+          name: signalapp/libsignal

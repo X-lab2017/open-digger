@@ -1,0 +1,47 @@
+name: NEAR Intents
+description: NEAR Intents provides intent-based asset exchange, including Zcash integration.
+description_zh: NEAR Intents 通过意图驱动的方式支持包括 Zcash 在内的资产交换。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - bip32
+      - bip39
+      - blake2b
+      - blake2s
+      - blake3
+      - bls12-381-pairing
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - hkdf
+      - keccak-256
+      - merkle-tree
+      - pbkdf2
+      - plonk
+      - redjubjub
+      - ripemd-160
+      - scrypt
+      - sha-256
+      - sha-512
+      - sha3-256
+    cbom_project: zcash-via-near-intents
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1199262665
+          name: chainapsis/vizor-wallet
+        - id: 805376625
+          name: defuse-protocol/defuse-frontend
+        - id: 1040118667
+          name: Near-One/btc-bridge
+        - id: 794998321
+          name: Near-One/btc-light-client-contract
+        - id: 795023266
+          name: near/intents

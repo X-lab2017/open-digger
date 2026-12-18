@@ -1,0 +1,37 @@
+name: Celestia
+description: Celestia provides a modular data availability layer for rollups.
+description_zh: Celestia 为 Rollup 提供模块化数据可用性层。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bip32
+      - bip39
+      - blake2b
+      - chacha20-poly1305
+      - ecdsa-secp256k1
+      - ed25519
+      - groth16
+      - hkdf
+      - keccak-256
+      - merkle-tree
+      - ripemd-160
+      - sha-256
+      - sr25519
+      - x25519
+    cbom_project: celestia
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 396780483
+          name: celestiaorg/celestia-node
+        - id: 221931137
+          name: celestiaorg/celestia-core
+        - id: 975576455
+          name: celestiaorg/celestia-zkevm
+        - id: 1139948712
+          name: celestiaorg/forwarding-relayer

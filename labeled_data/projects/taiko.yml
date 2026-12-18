@@ -1,0 +1,34 @@
+name: Taiko
+description: Taiko uses validity proofs to verify batches of transactions. The repositories include taikoxyz/taiko-mono.
+description_zh: Taiko 使用有效性证明验证成批交易，相关仓库包括 taikoxyz/taiko-mono。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - blake2b
+      - bls12-381-pairing
+      - bn254-pairing
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - groth16
+      - keccak-256
+      - kzg
+      - merkle-tree
+      - plonk
+      - ripemd-160
+      - sha-256
+    cbom_project: taiko
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 518698474
+          name: taikoxyz/taiko-mono
+        - id: 1049511362
+          name: taikoxyz/alethia-reth
+        - id: 1109762388
+          name: taikoxyz/raiko2

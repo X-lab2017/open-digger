@@ -1,0 +1,31 @@
+name: Pocket Network
+description: Pocket Network provides software for processing and validating distributed ledger updates. The repositories include pokt-network/poktroll.
+description_zh: Pocket Network 提供处理和验证分布式账本更新的软件，相关仓库包括 pokt-network/poktroll。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - ecdsa-secp256k1
+      - ed25519
+      - merkle-tree
+      - scrypt
+      - sha-256
+      - sha3-256
+    cbom_project: pocket-network
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 700076083
+          name: pokt-network/poktroll
+        - id: 606546928
+          name: pokt-network/smt
+        - id: 805040632
+          name: pokt-network/shannon-sdk
+        - id: 1152341949
+          name: pokt-network/xpokt-bridge

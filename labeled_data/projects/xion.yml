@@ -1,0 +1,36 @@
+name: XION
+description: XION provides software for operating a blockchain in the Cosmos ecosystem. The repositories include burnt-labs/xion.
+description_zh: XION 提供 Cosmos 生态的区块链运行软件，相关仓库包括 burnt-labs/xion。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - argon2
+      - bip32
+      - bip39
+      - blake2s
+      - bn254-pairing
+      - chacha20-poly1305
+      - ecdsa-secp256k1
+      - ed25519
+      - groth16
+      - pbkdf2
+      - plonk
+      - poseidon
+      - rsa
+      - sha-256
+      - sr25519
+    cbom_project: xion
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 618623881
+          name: burnt-labs/xion
+        - id: 728856155
+          name: burnt-labs/xion.js
+        - id: 487117354
+          name: burnt-labs/contracts

@@ -1,0 +1,28 @@
+name: Financial contracts
+name_zh: 金融合约
+description: Lending, exchange and asset management contracts.
+description_zh: 借贷、交换和资产管理合约。
+type: Tech-2
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - keccak-256
+      - merkle-tree
+      - rsa
+      - sha-256
+data:
+  labels:
+    - ':projects/aave_v3'
+    - ':projects/compound_v2'
+    - ':projects/compound_v3'
+    - ':projects/convex_finance'
+    - ':projects/curvance'
+    - ':projects/four_meme'
+    - ':projects/maple'
+    - ':projects/morpho_blue'
+    - ':projects/uniswap_v3'
+    - ':projects/uniswap_v4'
+    - ':projects/yearn_finance'

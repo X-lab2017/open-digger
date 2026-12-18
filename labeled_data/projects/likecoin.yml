@@ -1,0 +1,25 @@
+name: LikeCoin
+description: LikeCoin provides software for operating a blockchain in the Cosmos ecosystem. The repositories include likecoin/likecoin-chain.
+description_zh: LikeCoin 提供 Cosmos 生态的区块链运行软件，相关仓库包括 likecoin/likecoin-chain。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - hmac
+      - keccak-256
+      - sha-256
+    cbom_project: likecoin
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 142845784
+          name: likecoin/likecoin-chain
+        - id: 901724503
+          name: likecoin/likecoin-op
+        - id: 510235321
+          name: likecoin/likecoin-wallet-connector

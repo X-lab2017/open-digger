@@ -1,0 +1,20 @@
+name: VeraCrypt
+description: VeraCrypt encrypts storage volumes and file containers.
+description_zh: VeraCrypt 为存储卷和文件容器提供加密功能。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - pbkdf2
+      - serpent
+      - twofish
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 7925881
+          name: veracrypt

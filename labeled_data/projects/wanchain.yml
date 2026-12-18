@@ -1,0 +1,34 @@
+name: Wanchain
+description: Wanchain relays messages between blockchain networks. The repositories include wanchain/wanchain-js-sdk.
+description_zh: Wanchain 在不同区块链网络之间传递消息，相关仓库包括 wanchain/wanchain-js-sdk。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - bip32
+      - bip39
+      - bn254-pairing
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - edwards25519
+      - hmac
+      - keccak-256
+      - kzg
+      - pbkdf2
+      - scrypt
+      - sha-256
+      - sha-512
+    cbom_project: wanchain
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 146420194
+          name: wanchain/wanchain-js-sdk
+        - id: 1080298913
+          name: wanchain/smoot_bridge

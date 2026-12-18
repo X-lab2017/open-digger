@@ -1,0 +1,20 @@
+name: zkBob
+description: zkBob uses cryptography to limit the data disclosed by users. The repositories include zkBob/zkbob-contracts.
+description_zh: zkBob 使用密码技术限制用户信息披露范围，相关仓库包括 zkBob/zkbob-contracts。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bn254-pairing
+      - ecdsa-secp256k1
+      - keccak-256
+    cbom_project: zkbob
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 517674062
+          name: zkBob/zkbob-contracts

@@ -1,0 +1,18 @@
+name: ZIG Chain
+description: ZIG Chain publishes network registry data for wallet integration.
+description_zh: ZIG Chain 发布供钱包集成的网络注册信息。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - sha-256
+    cbom_project: zig-chain
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1104745921
+          name: ZIGChain/zigchain-registry

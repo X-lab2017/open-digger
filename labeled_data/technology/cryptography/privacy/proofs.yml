@@ -1,0 +1,55 @@
+name: Proof systems and circuits
+name_zh: 证明系统与电路
+description: Libraries and languages for building, generating and checking proofs.
+description_zh: 构建电路、生成证明和验证证明的开发工具。
+type: Tech-2
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - argon2
+      - baby-jubjub
+      - blake2b
+      - blake2s
+      - blake3
+      - bls12-381-pairing
+      - bn254-pairing
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - edwards25519
+      - fflonk
+      - fri
+      - groth16
+      - hmac
+      - keccak-256
+      - kzg
+      - merkle-tree
+      - mimc
+      - pasta
+      - pbkdf2
+      - pedersen-hash
+      - plonk
+      - poseidon
+      - poseidon2
+      - scrypt
+      - sha-256
+      - sha-512
+      - sha3-256
+      - spartan
+      - stark
+      - sumcheck
+data:
+  labels:
+    - ':companies/consensys/gnark'
+    - ':companies/microsoft/spartan'
+    - ':projects/arkworks'
+    - ':projects/light_protocol'
+    - ':projects/noir'
+    - ':projects/powdr_labs'
+    - ':projects/semaphore_protocol'
+    - ':projects/snarkjs'
+    - ':projects/the_interfold'
+    - ':projects/zkapi'
+    - ':projects/zokrates'

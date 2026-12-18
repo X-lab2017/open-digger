@@ -1,0 +1,33 @@
+name: ZetaChain
+description: ZetaChain provides software for operating a blockchain in the Cosmos ecosystem. The repositories include zeta-chain/node.
+description_zh: ZetaChain 提供 Cosmos 生态的区块链运行软件，相关仓库包括 zeta-chain/node。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - bip32
+      - bip39
+      - blake2b
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - keccak-256
+      - merkle-tree
+      - ripemd-160
+      - sha-256
+    cbom_project: zetachain
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 409867754
+          name: zeta-chain/node
+        - id: 627820309
+          name: zeta-chain/protocol-contracts-evm
+        - id: 633275419
+          name: zeta-chain/toolkit

@@ -1,0 +1,22 @@
+name: libsodium
+description: libsodium provides portable authenticated encryption, signatures and password hashing.
+description_zh: libsodium 提供跨平台的认证加密、签名和口令哈希接口。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - argon2
+      - blake2b
+      - chacha20-poly1305
+      - ed25519
+      - x25519
+      - xsalsa20-poly1305
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 7710647
+          name: jedisct1/libsodium

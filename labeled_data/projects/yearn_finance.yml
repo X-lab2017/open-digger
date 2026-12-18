@@ -1,0 +1,23 @@
+name: Yearn Finance
+description: Yearn Finance provides smart contracts for decentralized financial services. The repositories include yearn/yearn-vaults-v3.
+description_zh: Yearn Finance 提供去中心化金融服务的智能合约，相关仓库包括 yearn/yearn-vaults-v3。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+    cbom_project: yearn-finance
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 501599744
+          name: yearn/yearn-vaults-v3
+        - id: 599287778
+          name: yearn/tokenized-strategy
+        - id: 629197967
+          name: yearn/vault-periphery

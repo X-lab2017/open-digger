@@ -1,0 +1,51 @@
+name: Ledger
+description: Ledger connects hardware wallets to companion applications and device signing tools.
+description_zh: Ledger 提供连接硬件钱包的配套应用与设备签名工具。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - bip32
+      - bip39
+      - blake2b
+      - blake2s
+      - blake3
+      - bls12-381-pairing
+      - ecdsa
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - hkdf
+      - hmac
+      - keccak-256
+      - merkle-tree
+      - ml-kem
+      - pbkdf2
+      - rfc6979
+      - ripemd-160
+      - sha-256
+      - sha-512
+      - sha3-256
+      - sumcheck
+      - x25519
+    cbom_project: ledger
+    evidence:
+      - declaration
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 444497690
+          name: LedgerHQ/ledger-live
+        - id: 59867841
+          name: LedgerHQ/app-ethereum
+        - id: 398306156
+          name: LedgerHQ/app-bitcoin
+        - id: 259954075
+          name: LedgerHQ/app-solana
+        - id: 437930399
+          name: LedgerHQ/ledger-secure-sdk

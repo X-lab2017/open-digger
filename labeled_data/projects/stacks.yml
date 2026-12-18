@@ -1,0 +1,28 @@
+name: Stacks
+description: Stacks provides software for processing and validating distributed ledger updates. The repositories include stacks-network/stacks-core.
+description_zh: Stacks 提供处理和验证分布式账本更新的软件，相关仓库包括 stacks-network/stacks-core。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bip32
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - hmac
+      - keccak-256
+      - merkle-tree
+      - rfc6979
+      - ripemd-160
+      - sha-256
+      - sha-512
+    cbom_project: stacks
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 24375248
+          name: stacks-network/stacks-core

@@ -1,0 +1,20 @@
+name: Botan
+description: Botan provides C++ cryptography, certificate processing and TLS.
+description_zh: Botan 提供 C++ 密码算法、证书处理和 TLS 功能。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes-gcm
+      - ed25519
+      - rsa
+      - sha-256
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 8608254
+          name: randombit/botan

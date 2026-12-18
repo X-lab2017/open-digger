@@ -1,0 +1,21 @@
+name: Liquid Collective
+description: Liquid Collective supports asset staking or validator coordination. The repositories include liquid-collective/liquid-collective-protocol.
+description_zh: Liquid Collective 提供质押服务或验证者协作工具，相关仓库包括 liquid-collective/liquid-collective-protocol。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - keccak-256
+      - sha-256
+    cbom_project: liquid-collective
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 454854993
+          name: liquid-collective/liquid-collective-protocol
+        - id: 927727810
+          name: liquid-collective/tvs

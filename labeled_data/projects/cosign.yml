@@ -1,0 +1,18 @@
+name: Cosign
+description: Cosign signs and verifies container images and other software artifacts.
+description_zh: Cosign 为容器镜像等软件制品提供签名和验证功能。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-p256
+      - sha-256
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 335952417
+          name: sigstore/cosign

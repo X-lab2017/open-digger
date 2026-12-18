@@ -1,0 +1,20 @@
+name: Tink
+description: Tink provides high-level cryptographic APIs and keyset management across languages.
+description_zh: Tink 提供多语言的高级密码接口和密钥集管理功能。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes-gcm
+      - aes-siv
+      - chacha20-poly1305
+      - ed25519
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 68359901
+          name: tink-crypto

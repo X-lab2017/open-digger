@@ -1,0 +1,31 @@
+name: Privacy Boost
+description: Privacy Boost uses cryptography to limit the data disclosed by users. The repositories include sunnyside-io/privacy-boost-ceremony.
+description_zh: Privacy Boost 使用密码技术限制用户信息披露范围，相关仓库包括 sunnyside-io/privacy-boost-ceremony。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - baby-jubjub
+      - bn254-pairing
+      - ecdsa-secp256k1
+      - groth16
+      - hkdf
+      - keccak-256
+      - merkle-tree
+      - poseidon
+      - poseidon2
+      - sha-256
+    cbom_project: privacy-boost
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1183666023
+          name: sunnyside-io/privacy-boost-ceremony
+        - id: 1185504672
+          name: sunnyside-io/privacy-boost-protocol
+        - id: 1142983542
+          name: sunnyside-io/privacy-boost-sdk

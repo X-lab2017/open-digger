@@ -1,0 +1,23 @@
+name: ioTube
+description: ioTube coordinates asset transfers between networks. The repositories include iotubeproject/iotube-contracts.
+description_zh: ioTube 协调不同网络之间的资产转移，相关仓库包括 iotubeproject/iotube-contracts。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - ed25519
+      - keccak-256
+      - sha-256
+    cbom_project: iotube
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 365938081
+          name: iotubeproject/iotube-contracts
+        - id: 286889803
+          name: iotubeproject/ioTube

@@ -1,0 +1,46 @@
+name: ZKsync Era
+description: ZKsync Era uses validity proofs to verify batches of transactions. The repositories include matter-labs/zksync-era.
+description_zh: ZKsync Era 使用有效性证明验证成批交易，相关仓库包括 matter-labs/zksync-era。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bip39
+      - blake2b
+      - blake2s
+      - bls12-381-pairing
+      - bn254-pairing
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - fri
+      - hmac
+      - keccak-256
+      - keccak-f1600
+      - kzg
+      - merkle-tree
+      - plonk
+      - poseidon
+      - poseidon2
+      - ripemd-160
+      - sha-256
+      - sr25519
+    cbom_project: zksync-era
+    evidence:
+      - declaration
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 601974648
+          name: matter-labs/zksync-era
+        - id: 601968207
+          name: matter-labs/era-contracts
+        - id: 324189590
+          name: matter-labs/zksync-wallet-vue
+        - id: 659639897
+          name: matter-labs/anvil-zksync
+        - id: 986453864
+          name: matter-labs/zksync-airbender

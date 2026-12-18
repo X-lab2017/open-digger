@@ -1,0 +1,38 @@
+name: Gem Wallet
+description: Gem Wallet provides wallet software for managing digital assets and authorizing transactions. The repositories include gemwalletcom/wallet.
+description_zh: Gem Wallet 提供用于管理数字资产和授权交易的钱包软件，相关仓库包括 gemwalletcom/wallet。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - argon2
+      - bip32
+      - bip39
+      - blake2b
+      - chacha20-poly1305
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - hkdf
+      - hmac
+      - keccak-256
+      - pbkdf2
+      - scrypt
+      - sha-256
+      - sha-512
+      - sha3-256
+      - x25519
+    cbom_project: gem-wallet
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1192945432
+          name: gemwalletcom/wallet
+        - id: 798047987
+          name: gemwalletcom/contracts

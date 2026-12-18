@@ -1,0 +1,21 @@
+name: Multiparty computation and threshold signatures
+name_zh: 安全多方计算与门限签名
+description: Systems that distribute computation or signing among participants.
+description_zh: 在多个参与方之间分配计算或签名任务的系统。
+type: Tech-2
+meta:
+  cryptography:
+    algorithms:
+      - aby3
+      - ed25519
+      - frost
+      - paillier
+      - ristretto255
+      - shamir
+      - spdz
+data:
+  labels:
+    - ':companies/antgroup/secretflow'
+    - ':projects/frost'
+    - ':projects/mp_spdz'
+    - ':projects/mpyc'

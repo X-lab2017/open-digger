@@ -1,0 +1,20 @@
+name: Exodus
+description: Exodus provides wallet software for managing digital assets and authorizing transactions. The repositories include ExodusMovement/wallet-aggregator-sdk.
+description_zh: Exodus 提供用于管理数字资产和授权交易的钱包软件，相关仓库包括 ExodusMovement/wallet-aggregator-sdk。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - eip712
+    cbom_project: exodus-movement
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 717311347
+          name: ExodusMovement/wallet-aggregator-sdk
+        - id: 285450203
+          name: ExodusMovement/xpub-converter

@@ -1,0 +1,20 @@
+name: TLS implementations
+name_zh: TLS 协议实现
+description: Libraries for authenticated and encrypted transport.
+description_zh: 提供传输层身份认证和加密的协议库。
+type: Tech-2
+meta:
+  cryptography:
+    algorithms:
+      - aes-gcm
+      - chacha20-poly1305
+      - ecdsa
+      - sha-256
+      - x25519
+data:
+  labels:
+    - ':companies/amazon/s2n_tls'
+    - ':projects/gnutls'
+    - ':projects/mbed_tls'
+    - ':projects/rustls'
+    - ':projects/wolfssl'

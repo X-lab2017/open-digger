@@ -1,0 +1,26 @@
+name: Fluidkey
+description: Fluidkey uses cryptography to limit the data disclosed by users. The repositories include fluidkey/fluidkey-earn-module.
+description_zh: Fluidkey 使用密码技术限制用户信息披露范围，相关仓库包括 fluidkey/fluidkey-earn-module。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bip32
+      - ecdsa-secp256k1
+      - keccak-256
+    cbom_project: fluidkey
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 906262540
+          name: fluidkey/fluidkey-earn-module
+        - id: 757718279
+          name: fluidkey/fluidkey-hydrator
+        - id: 738867596
+          name: fluidkey/fluidkey-stealth-account-kit
+        - id: 793593316
+          name: fluidkey/sara

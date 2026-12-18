@@ -1,0 +1,19 @@
+name: Unichain
+description: Unichain provides a separate execution layer for blockchain transactions. The repositories include Uniswap/unichain-node.
+description_zh: Unichain 为区块链交易提供独立的执行层，相关仓库包括 Uniswap/unichain-node。
+type: Project
+meta:
+  cryptography:
+    algorithms: []
+    cbom_project: unichain
+    evidence:
+      - unconfirmed
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 870661261
+          name: Uniswap/unichain-node
+        - id: 843603806
+          name: Uniswap/unichain-contracts

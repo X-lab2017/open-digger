@@ -1,0 +1,29 @@
+name: The Graph
+description: The Graph indexes blockchain data for application queries.
+description_zh: The Graph 为应用查询建立区块链数据索引。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bip32
+      - blake3
+      - ecdsa-secp256k1
+      - ed25519
+      - keccak-256
+      - merkle-tree
+      - sha-256
+      - sha-512
+    cbom_project: the-graph
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 130174051
+          name: graphprotocol/graph-node
+        - id: 161252517
+          name: graphprotocol/contracts
+        - id: 277805840
+          name: graphprotocol/indexer

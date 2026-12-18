@@ -1,0 +1,24 @@
+name: Chihuahua
+description: Chihuahua provides software for operating a blockchain in the Cosmos ecosystem. The repositories include ChihuahuaChain/chihuahua.
+description_zh: Chihuahua 提供 Cosmos 生态的区块链运行软件，相关仓库包括 ChihuahuaChain/chihuahua。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - ecdsa-secp256k1
+      - pbkdf2
+      - sha-256
+    cbom_project: chihuahua
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 437631191
+          name: ChihuahuaChain/chihuahua
+        - id: 1389152852
+          name: ChihuahuaChain/huallet

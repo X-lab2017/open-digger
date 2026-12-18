@@ -1,0 +1,28 @@
+name: Bybit
+description: Bybit publishes client libraries and tools for its trading services. The repositories include bybit-exchange/pybit.
+description_zh: Bybit 发布供交易服务使用的客户端和工具，相关仓库包括 bybit-exchange/pybit。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - hmac
+      - merkle-tree
+      - rsa
+      - sha-256
+    cbom_project: bybit
+    evidence:
+      - declaration
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 458126795
+          name: bybit-exchange/pybit
+        - id: 715188331
+          name: bybit-exchange/bybit.go.api
+        - id: 711870141
+          name: bybit-exchange/bybit-java-api
+        - id: 572852561
+          name: bybit-exchange/merkle-proof

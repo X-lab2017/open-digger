@@ -1,0 +1,21 @@
+name: Hashport
+description: Hashport coordinates asset transfers between networks. The repositories include LimeChain/hashport-contracts.
+description_zh: Hashport 协调不同网络之间的资产转移，相关仓库包括 LimeChain/hashport-contracts。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+    cbom_project: hashport
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 318114559
+          name: LimeChain/hashport-contracts
+        - id: 311608509
+          name: LimeChain/hashport-validator

@@ -1,0 +1,20 @@
+name: LayerZero V2
+description: LayerZero V2 relays messages between blockchain networks. The repositories include LayerZero-Labs/LayerZero-v2.
+description_zh: LayerZero V2 在不同区块链网络之间传递消息，相关仓库包括 LayerZero-Labs/LayerZero-v2。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - blake2b
+      - ecdsa-secp256k1
+      - keccak-256
+    cbom_project: layerzero-v2
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 729046251
+          name: LayerZero-Labs/LayerZero-v2

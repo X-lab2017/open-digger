@@ -1,0 +1,25 @@
+name: Post-quantum cryptography
+name_zh: 后量子密码
+description: Key encapsulation and digital signature implementations, including reference submissions.
+description_zh: 后量子密钥封装和数字签名实现，包括标准化前的参考方案。
+type: Tech-2
+meta:
+  cryptography:
+    algorithms:
+      - dilithium
+      - falcon
+      - kyber
+      - ml-dsa-44
+      - ml-dsa-65
+      - ml-dsa-87
+      - ml-kem
+      - slh-dsa
+      - sphincs-plus
+data:
+  labels:
+    - ':projects/crystals_dilithium'
+    - ':projects/crystals_kyber'
+    - ':projects/mldsa_native'
+    - ':projects/mlkem_native'
+    - ':projects/open_quantum_safe'
+    - ':projects/sphincs_plus'

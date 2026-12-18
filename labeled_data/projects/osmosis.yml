@@ -1,0 +1,21 @@
+name: Osmosis
+description: Osmosis provides software for operating a blockchain in the Cosmos ecosystem. The repositories include osmosis-labs/osmosis.
+description_zh: Osmosis 提供 Cosmos 生态的区块链运行软件，相关仓库包括 osmosis-labs/osmosis。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bip39
+      - ecdsa-secp256k1
+      - ed25519
+      - sha-256
+    cbom_project: osmosis
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 304841810
+          name: osmosis-labs/osmosis

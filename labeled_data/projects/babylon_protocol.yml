@@ -1,0 +1,33 @@
+name: Babylon Protocol
+description: Babylon Protocol supports asset staking or validator coordination. The repositories include babylonlabs-io/babylon.
+description_zh: Babylon Protocol 提供质押服务或验证者协作工具，相关仓库包括 babylonlabs-io/babylon。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bip32
+      - bip340
+      - bls12-381-pairing
+      - ecdsa-secp256k1
+      - ed25519
+      - groth16
+      - hkdf
+      - hmac
+      - keccak-256
+      - merkle-tree
+      - ripemd-160
+      - sha-256
+    cbom_project: babylon-protocol
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 834021930
+          name: babylonlabs-io/babylon
+        - id: 920956011
+          name: babylonlabs-io/babylon-toolkit
+        - id: 836062785
+          name: babylonlabs-io/storage-contract

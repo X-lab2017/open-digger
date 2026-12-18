@@ -1,0 +1,18 @@
+name: anetaBTC
+description: anetaBTC includes an Ergo wallet application for the anetaBTC ecosystem.
+description_zh: anetaBTC 包含基于 Ergo 的 anetaBTC 钱包应用。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bip32
+    cbom_project: anetabtc
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 448313879
+          name: anetabtc/aneta-wallet-app

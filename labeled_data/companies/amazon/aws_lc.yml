@@ -1,0 +1,21 @@
+name: AWS-LC
+description: AWS-LC is a general-purpose cryptographic library developed by AWS.
+description_zh: AWS-LC 是 AWS 开发的通用密码库。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes-gcm
+      - ecdsa
+      - ml-kem
+      - rsa
+      - sha-256
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 263967166
+          name: aws/aws-lc

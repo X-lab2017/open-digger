@@ -1,0 +1,41 @@
+name: Filecoin
+description: Filecoin uses cryptographic proofs to verify storage commitments.
+description_zh: Filecoin 使用密码学证明验证存储承诺。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - blake2b
+      - blake2s
+      - bls12-381-pairing
+      - ecdsa-secp256k1
+      - ed25519
+      - groth16
+      - hkdf
+      - hmac
+      - keccak-256
+      - merkle-tree
+      - pbkdf2
+      - poseidon
+      - rsa
+      - scrypt
+      - sha-256
+    cbom_project: filecoin
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 193681111
+          name: filecoin-project/lotus
+        - id: 113219518
+          name: filecoin-project/venus
+        - id: 566526390
+          name: filecoin-project/lassie
+        - id: 155923580
+          name: filecoin-project/bls-signatures
+        - id: 135468185
+          name: filecoin-project/rust-fil-proofs

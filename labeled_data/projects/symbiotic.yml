@@ -1,0 +1,39 @@
+name: Symbiotic
+description: Symbiotic supports asset staking or validator coordination. The repositories include symbioticfi/core.
+description_zh: Symbiotic 提供质押服务或验证者协作工具，相关仓库包括 symbioticfi/core。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - argon2
+      - bip32
+      - bip39
+      - bls12-381-pairing
+      - bn254-pairing
+      - chacha20-poly1305
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - hmac
+      - keccak-256
+      - merkle-tree
+      - mimc
+      - rfc6979
+      - ripemd-160
+      - sha-256
+      - sha-512
+      - sr25519
+    cbom_project: symbiotic
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 801091477
+          name: symbioticfi/core
+        - id: 828918804
+          name: symbioticfi/relay-contracts
+        - id: 1050404604
+          name: symbioticfi/cosmos-relay-sdk

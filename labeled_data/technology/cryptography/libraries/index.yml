@@ -1,0 +1,46 @@
+name: Cryptographic libraries
+name_zh: 密码算法与基础库
+description: Implementations of cryptographic primitives, including Chinese and post-quantum standards.
+description_zh: 提供密码原语实现，涵盖国密和后量子密码标准。
+type: Tech-1
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - aes-siv
+      - argon2
+      - blake2b
+      - blake3
+      - bls12-381-pairing
+      - bls12-381-signature
+      - chacha20
+      - chacha20-poly1305
+      - dilithium
+      - ecdsa
+      - ed25519
+      - falcon
+      - hkdf
+      - hmac
+      - kyber
+      - ml-dsa-44
+      - ml-dsa-65
+      - ml-dsa-87
+      - ml-kem
+      - rsa
+      - sha-256
+      - sha3-256
+      - slh-dsa
+      - sm2
+      - sm3
+      - sm4
+      - sm9
+      - sphincs-plus
+      - x25519
+      - xsalsa20-poly1305
+data:
+  labels:
+    - native
+    - language
+    - primitive
+    - pq

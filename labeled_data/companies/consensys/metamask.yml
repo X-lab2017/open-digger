@@ -2,10 +2,30 @@ name: MetaMask
 description: MetaMask is a browser extension that enables Ethereum blockchain interaction for web browsing.
 description_zh: MetaMask 是一个浏览器扩展，支持浏览以太坊区块链网站。
 type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - bip32
+      - bip39
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ecies
+      - ed25519
+      - hmac
+      - keccak-256
+      - merkle-tree
+      - pbkdf2
+      - scrypt
+      - sha-256
+      - sha-512
+    cbom_project: metamask
+    evidence:
+      - source
 data:
   platforms:
     - name: GitHub
       type: Code Hosting
       orgs:
         - id: 11744586
-          name: metamask
+          name: MetaMask

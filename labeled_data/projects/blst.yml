@@ -1,0 +1,18 @@
+name: blst
+description: blst implements pairing operations and BLS signatures on BLS12-381.
+description_zh: blst 实现 BLS12-381 曲线上的配对运算和 BLS 签名。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bls12-381-pairing
+      - bls12-381-signature
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 274175095
+          name: supranational/blst

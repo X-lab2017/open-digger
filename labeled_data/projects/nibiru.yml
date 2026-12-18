@@ -1,0 +1,37 @@
+name: Nibiru
+description: Nibiru provides software for operating a blockchain in the Cosmos ecosystem. The repositories include SaiDotFun/nibiru.
+description_zh: Nibiru 提供 Cosmos 生态的区块链运行软件，相关仓库包括 SaiDotFun/nibiru。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bip32
+      - bip39
+      - chacha20-poly1305
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - hkdf
+      - hmac
+      - keccak-256
+      - merkle-tree
+      - rfc6979
+      - ripemd-160
+      - sha-256
+      - sha-512
+      - sr25519
+      - x25519
+    cbom_project: nibiru
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 454511038
+          name: SaiDotFun/nibiru
+        - id: 521905972
+          name: SaiDotFun/ts-sdk
+        - id: 510441458
+          name: SaiDotFun/nibiru-wasm

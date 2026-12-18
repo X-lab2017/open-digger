@@ -1,0 +1,49 @@
+name: Scroll
+description: Scroll uses validity proofs to verify batches of transactions. The repositories include scroll-tech/go-ethereum.
+description_zh: Scroll 使用有效性证明验证成批交易，相关仓库包括 scroll-tech/go-ethereum。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - bip32
+      - bip39
+      - blake2b
+      - bls12-381-pairing
+      - bn254-pairing
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ecies
+      - ed25519
+      - hkdf
+      - hmac
+      - keccak-256
+      - kzg
+      - merkle-tree
+      - pbkdf2
+      - plonk
+      - poseidon
+      - poseidon2
+      - rfc6979
+      - ripemd-160
+      - scrypt
+      - sha-256
+      - sha-512
+      - sumcheck
+    cbom_project: scroll
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 434016589
+          name: scroll-tech/go-ethereum
+        - id: 907490372
+          name: scroll-tech/rollup-node
+        - id: 724195643
+          name: scroll-tech/ceno
+        - id: 811121827
+          name: scroll-tech/scroll-contracts

@@ -1,0 +1,19 @@
+name: rustls
+description: rustls provides a TLS client and server implementation in Rust.
+description_zh: rustls 提供用 Rust 实现的 TLS 客户端和服务端。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes-gcm
+      - chacha20-poly1305
+      - x25519
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 65125397
+          name: rustls

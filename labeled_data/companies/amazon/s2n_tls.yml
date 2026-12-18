@@ -1,0 +1,19 @@
+name: s2n-tls
+description: s2n-tls is a C implementation of TLS developed by AWS.
+description_zh: s2n-tls 是 AWS 开发的 TLS 协议 C 语言实现。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes-gcm
+      - chacha20-poly1305
+      - x25519
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 21287076
+          name: aws/s2n-tls

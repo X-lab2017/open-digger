@@ -1,0 +1,21 @@
+name: Valida
+description: Valida generates verifiable proofs of program execution. The repositories include valida-xyz/valida.
+description_zh: Valida 为程序执行结果生成可验证的证明，相关仓库包括 valida-xyz/valida。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - fri
+      - keccak-256
+      - merkle-tree
+      - poseidon
+    cbom_project: valida
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 625046307
+          name: valida-xyz/valida

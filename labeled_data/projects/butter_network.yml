@@ -1,0 +1,20 @@
+name: Butter Network
+description: Butter Network coordinates asset transfers between networks. The repositories include butternetwork/butter-core-contracts.
+description_zh: Butter Network 协调不同网络之间的资产转移，相关仓库包括 butternetwork/butter-core-contracts。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - keccak-256
+    cbom_project: butter-network
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 481854186
+          name: butternetwork/butter-core-contracts
+        - id: 573513599
+          name: butternetwork/butter-router-contracts

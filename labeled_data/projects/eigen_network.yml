@@ -1,0 +1,27 @@
+name: Eigen Network
+description: Eigen Network generates verifiable proofs of program execution. The repositories include 0xEigenLabs/eigen-zkvm.
+description_zh: Eigen Network 为程序执行结果生成可验证的证明，相关仓库包括 0xEigenLabs/eigen-zkvm。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bls12-381-pairing
+      - bn254-pairing
+      - fri
+      - groth16
+      - keccak-256
+      - merkle-tree
+      - plonk
+      - poseidon
+      - sha-256
+      - stark
+    cbom_project: eigen-network
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 479273080
+          name: 0xEigenLabs/eigen-zkvm

@@ -1,0 +1,23 @@
+name: Privacy Pools V1
+description: Privacy Pools V1 uses cryptography to limit the data disclosed by users. The repositories include 0xbow-io/privacy-pools-core.
+description_zh: Privacy Pools V1 使用密码技术限制用户信息披露范围，相关仓库包括 0xbow-io/privacy-pools-core。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bn254-pairing
+      - groth16
+      - keccak-256
+      - merkle-tree
+      - poseidon
+      - sha-256
+    cbom_project: privacy-pools-v1
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 934375594
+          name: 0xbow-io/privacy-pools-core

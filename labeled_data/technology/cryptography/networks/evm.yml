@@ -1,0 +1,48 @@
+name: EVM networks
+name_zh: EVM 兼容网络
+description: Base networks with Ethereum-compatible execution environments.
+description_zh: 提供以太坊兼容执行环境的基础网络。
+type: Tech-2
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - bip32
+      - bip39
+      - blake2b
+      - blake3
+      - bls12-381-pairing
+      - bls12-381-signature
+      - bn254-pairing
+      - chacha20-poly1305
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ecies
+      - ed25519
+      - hkdf
+      - hmac
+      - keccak-256
+      - keccak-f1600
+      - kzg
+      - merkle-tree
+      - pbkdf2
+      - rfc6979
+      - ripemd-160
+      - rsa
+      - scrypt
+      - sha-256
+      - sha-512
+data:
+  labels:
+    - ':projects/avalanche'
+    - ':projects/berachain'
+    - ':projects/bsc'
+    - ':projects/ethereum'
+    - ':projects/fantom'
+    - ':projects/flare'
+    - ':projects/harmony'
+    - ':projects/monad'
+    - ':projects/tempo'
+    - ':projects/vechain'
+    - ':projects/xrpl_evm'

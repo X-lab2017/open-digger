@@ -1,0 +1,23 @@
+name: Umbra
+description: Umbra uses cryptography to limit the data disclosed by users. The repositories include ScopeLift/umbra-protocol.
+description_zh: Umbra 使用密码技术限制用户信息披露范围，相关仓库包括 ScopeLift/umbra-protocol。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+      - rfc6979
+      - sha-256
+    cbom_project: umbra
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 260485665
+          name: ScopeLift/umbra-protocol
+        - id: 750544575
+          name: ScopeLift/stealth-address-sdk

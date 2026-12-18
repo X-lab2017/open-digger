@@ -1,0 +1,30 @@
+name: Evmos
+description: Evmos provides software for operating a blockchain in the Cosmos ecosystem. The repositories include evmos/evmos.
+description_zh: Evmos 提供 Cosmos 生态的区块链运行软件，相关仓库包括 evmos/evmos。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bip32
+      - bip39
+      - blake2b
+      - bls12-381-pairing
+      - bn254-pairing
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - keccak-256
+      - ripemd-160
+      - sha-256
+    cbom_project: evmos
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 411212454
+          name: evmos/evmos
+        - id: 585868907
+          name: evmos/os

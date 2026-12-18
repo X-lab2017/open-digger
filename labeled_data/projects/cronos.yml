@@ -1,0 +1,26 @@
+name: Cronos
+description: Cronos provides software for operating a blockchain in the Cosmos ecosystem. The repositories include crypto-org-chain/cronos.
+description_zh: Cronos 提供 Cosmos 生态的区块链运行软件，相关仓库包括 crypto-org-chain/cronos。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bip32
+      - bip39
+      - ecdsa-secp256k1
+      - ed25519
+      - keccak-256
+      - sha-256
+      - x25519
+    cbom_project: cronos
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 388427168
+          name: crypto-org-chain/cronos
+        - id: 386260458
+          name: crypto-org-chain/ethermint

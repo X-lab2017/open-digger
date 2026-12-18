@@ -1,0 +1,17 @@
+name: XP Network
+description: XP Network provides infrastructure and tools for blockchain applications. The repositories include XP-NETWORK/bridge-interface.
+description_zh: XP Network 为区块链应用提供基础设施和工具，相关仓库包括 XP-NETWORK/bridge-interface。
+type: Project
+meta:
+  cryptography:
+    algorithms: []
+    cbom_project: xp-network
+    evidence:
+      - unconfirmed
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 429380996
+          name: XP-NETWORK/bridge-interface

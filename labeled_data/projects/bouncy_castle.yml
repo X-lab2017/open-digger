@@ -1,0 +1,22 @@
+name: Bouncy Castle
+description: Bouncy Castle implements cryptographic protocols and certificate formats for Java and C#.
+description_zh: Bouncy Castle 为 Java 和 C# 实现密码协议和证书格式。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - ecdsa
+      - ed25519
+      - ml-dsa-65
+      - ml-kem
+      - rsa
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 4566970
+          name: bcgit

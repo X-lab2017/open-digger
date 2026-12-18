@@ -1,0 +1,41 @@
+name: Stellar
+name_zh: 恒星网络
+description: Stellar processes transfers on a peer-to-peer payment network. The repositories include stellar/stellar-core.
+description_zh: Stellar 处理点对点支付网络中的转账，相关仓库包括 stellar/stellar-core。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - bip39
+      - bls12-381-pairing
+      - bn254-pairing
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - hkdf
+      - hmac
+      - keccak-256
+      - kzg
+      - pbkdf2
+      - poseidon
+      - poseidon2
+      - sha-256
+    cbom_project: stellar
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 27085821
+          name: stellar/stellar-core
+        - id: 485615821
+          name: stellar/rs-soroban-env
+        - id: 1317477641
+          name: stellar/passkey-kit
+        - id: 741380368
+          name: stellar/stellar-rpc
+        - id: 249558623
+          name: stellar/freighter

@@ -1,0 +1,37 @@
+name: Railgun
+description: Railgun uses cryptography to limit the data disclosed by users. The repositories include Railgun-Community/engine.
+description_zh: Railgun 使用密码技术限制用户信息披露范围，相关仓库包括 Railgun-Community/engine。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - baby-jubjub
+      - bip32
+      - bip39
+      - bn254-pairing
+      - chacha20-poly1305
+      - ecies
+      - ed25519
+      - eddsa-poseidon
+      - groth16
+      - hmac
+      - keccak-256
+      - merkle-tree
+      - pbkdf2
+      - poseidon
+      - sha-256
+      - sha-512
+    cbom_project: railgun
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 392212551
+          name: Railgun-Community/engine
+        - id: 541849342
+          name: Railgun-Community/wallet

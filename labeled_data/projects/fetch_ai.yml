@@ -1,0 +1,32 @@
+name: Fetch.ai
+description: Fetch.ai provides software for operating a blockchain in the Cosmos ecosystem. The repositories include fetchai/fetchd.
+description_zh: Fetch.ai 提供 Cosmos 生态的区块链运行软件，相关仓库包括 fetchai/fetchd。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - hmac
+      - keccak-256
+      - pbkdf2
+      - ripemd-160
+      - sha-256
+      - sha-512
+    cbom_project: fetch-ai
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 271322584
+          name: fetchai/fetchd
+        - id: 378897019
+          name: fetchai/cosmpy
+        - id: 333176821
+          name: fetchai/fetch-ethereum-bridge-v1
+        - id: 765170413
+          name: fetchai/cw-fetch-std

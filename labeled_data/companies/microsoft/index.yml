@@ -26,8 +26,10 @@ data:
     - playwright
     - power_toys
     - powershell
+    - seal
     - semantic_kernel
     - skill_opt
+    - spartan
     - vcpkg
     - vscode
   platforms:

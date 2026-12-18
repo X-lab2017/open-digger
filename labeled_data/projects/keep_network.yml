@@ -1,0 +1,22 @@
+name: KEEP Network
+description: KEEP Network supports asset staking or validator coordination. The repositories include threshold-network/keep-core.
+description_zh: KEEP Network 提供质押服务或验证者协作工具，相关仓库包括 threshold-network/keep-core。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bn254-pairing
+      - ecdsa-secp256k1
+      - keccak-256
+      - merkle-tree
+      - sha-256
+    cbom_project: keep-network
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 100431867
+          name: threshold-network/keep-core

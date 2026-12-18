@@ -1,0 +1,22 @@
+name: Across
+description: Across coordinates asset transfers between networks. The repositories include across-protocol/contracts.
+description_zh: Across 协调不同网络之间的资产转移，相关仓库包括 across-protocol/contracts。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+      - merkle-tree
+    cbom_project: across
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 451550088
+          name: across-protocol/contracts
+        - id: 849260574
+          name: across-protocol/toolkit

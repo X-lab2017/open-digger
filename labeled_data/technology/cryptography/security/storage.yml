@@ -1,0 +1,24 @@
+name: Encrypted storage
+name_zh: 加密存储
+description: Protection for files, disks and credential vaults.
+description_zh: 文件、磁盘与凭据库的加密保护。
+type: Tech-2
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - argon2
+      - chacha20
+      - chacha20-poly1305
+      - pbkdf2
+      - scrypt
+      - serpent
+      - twofish
+      - x25519
+data:
+  labels:
+    - ':projects/age'
+    - ':projects/cryptomator'
+    - ':projects/keepassxc'
+    - ':projects/veracrypt'

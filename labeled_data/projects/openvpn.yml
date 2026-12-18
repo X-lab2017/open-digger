@@ -1,0 +1,18 @@
+name: OpenVPN
+description: OpenVPN establishes encrypted tunnels for private networks.
+description_zh: OpenVPN 为虚拟专用网建立加密隧道。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes-gcm
+      - chacha20-poly1305
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 4151993
+          name: OpenVPN/openvpn

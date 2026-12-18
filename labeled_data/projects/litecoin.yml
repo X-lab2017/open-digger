@@ -1,0 +1,37 @@
+name: Litecoin
+name_zh: 莱特币
+description: Litecoin processes transfers on a peer-to-peer payment network. The repositories include litecoin-project/litecoin.
+description_zh: Litecoin 处理点对点支付网络中的转账，相关仓库包括 litecoin-project/litecoin。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - bip32
+      - bip340
+      - blake3
+      - bulletproofs
+      - chacha20-poly1305
+      - ecdsa-secp256k1
+      - ed25519
+      - hkdf
+      - hmac
+      - keccak-f1600
+      - merkle-tree
+      - pbkdf2
+      - rfc6979
+      - ripemd-160
+      - scrypt
+      - sha-256
+      - sha-512
+      - sha3-256
+    cbom_project: litecoin
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 1845120
+          name: litecoin-project

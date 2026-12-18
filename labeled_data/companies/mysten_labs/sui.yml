@@ -2,6 +2,42 @@ name: Sui
 description: Sui is a high-throughput, low-latency smart contract platform using the Move language for asset-oriented programming.
 description_zh: Sui 是一个基于 Move 语言的高吞吐、低延迟智能合约平台，支持面向资产的编程模型。
 type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - argon2
+      - bip32
+      - bip340
+      - bip39
+      - blake2b
+      - blake2b-256
+      - bls12-381-pairing
+      - bn254-pairing
+      - bulletproofs
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ecies
+      - ed25519
+      - groth16
+      - hkdf
+      - hmac
+      - keccak-256
+      - merkle-tree
+      - ml-dsa-65
+      - pbkdf2
+      - poseidon
+      - poseidon2
+      - rfc6979
+      - rsa
+      - sha-256
+      - sha-512
+      - sha3-256
+    cbom_project: sui
+    evidence:
+      - declaration
+      - source
 data:
   platforms:
     - name: GitHub
@@ -53,3 +89,9 @@ data:
           name: MystenLabs/sui-ts-benchmark
         - id: 775491930
           name: MystenLabs/suifrens-display-system
+        - id: 525906391
+          name: MystenLabs/fastcrypto
+        - id: 905880354
+          name: MystenLabs/ts-sdks
+        - id: 1456797641
+          name: MystenLabs/groth16-ceremony

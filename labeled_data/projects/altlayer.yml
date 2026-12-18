@@ -1,0 +1,17 @@
+name: AltLayer
+description: AltLayer provides infrastructure and tools for blockchain applications. The repositories include alt-research2/avail-alt-da-server.
+description_zh: AltLayer 为区块链应用提供基础设施和工具，相关仓库包括 alt-research2/avail-alt-da-server。
+type: Project
+meta:
+  cryptography:
+    algorithms: []
+    cbom_project: altlayer
+    evidence:
+      - unconfirmed
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 963964580
+          name: alt-research2/avail-alt-da-server

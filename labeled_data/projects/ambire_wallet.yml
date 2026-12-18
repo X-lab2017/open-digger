@@ -1,0 +1,35 @@
+name: Ambire Wallet
+description: Ambire Wallet uses programmable accounts to control how transactions are authorized. The repositories include AmbireTech/extension.
+description_zh: Ambire Wallet 通过可编程账户控制交易授权方式，相关仓库包括 AmbireTech/extension。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - bip32
+      - bip39
+      - ecdsa-secp256k1
+      - frost
+      - groth16
+      - hkdf
+      - hmac
+      - keccak-256
+      - merkle-tree
+      - pbkdf2
+      - poseidon
+      - scrypt
+      - sha-256
+    cbom_project: ambire-wallet
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 935935230
+          name: AmbireTech/extension
+        - id: 437601831
+          name: AmbireTech/wallet
+        - id: 1371568318
+          name: AmbireTech/react-native-crypto

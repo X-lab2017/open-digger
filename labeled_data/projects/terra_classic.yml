@@ -1,0 +1,20 @@
+name: Terra Classic
+description: Terra Classic provides software for operating a blockchain in the Cosmos ecosystem. The repositories include classic-terra/core.
+description_zh: Terra Classic 提供 Cosmos 生态的区块链运行软件，相关仓库包括 classic-terra/core。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - ed25519
+      - sha-256
+    cbom_project: terra-classic
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 577877902
+          name: classic-terra/core

@@ -1,0 +1,25 @@
+name: XPLA
+description: XPLA provides software for operating a blockchain in the Cosmos ecosystem. The repositories include xpladev/xpla.
+description_zh: XPLA 提供 Cosmos 生态的区块链运行软件，相关仓库包括 xpladev/xpla。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bip32
+      - bip39
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - keccak-256
+    cbom_project: xpla
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 505373046
+          name: xpladev/xpla
+        - id: 520046285
+          name: xpladev/wallet-provider

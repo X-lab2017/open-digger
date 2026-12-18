@@ -1,0 +1,18 @@
+name: Specialized primitives
+name_zh: 专用密码原语
+description: Implementations of hashes, pairings and password hashing schemes.
+description_zh: 哈希、双线性配对和口令哈希方案的专门实现。
+type: Tech-2
+meta:
+  cryptography:
+    algorithms:
+      - argon2
+      - blake3
+      - bls12-381-pairing
+      - bls12-381-signature
+data:
+  labels:
+    - ':projects/argon2'
+    - ':projects/blake3'
+    - ':projects/bls12_381'
+    - ':projects/blst'

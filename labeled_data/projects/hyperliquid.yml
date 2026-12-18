@@ -1,0 +1,31 @@
+name: Hyperliquid
+description: Hyperliquid publishes client libraries and tools for its trading services. The repositories include hyperliquid-dex/hyperliquid-python-sdk.
+description_zh: Hyperliquid 发布供交易服务使用的客户端和工具，相关仓库包括 hyperliquid-dex/hyperliquid-python-sdk。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - blake3
+      - ecdsa-secp256k1
+      - keccak-256
+    cbom_project: hyperliquid
+    evidence:
+      - declaration
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 621468200
+          name: hyperliquid-dex/hyperliquid-python-sdk
+        - id: 673108916
+          name: hyperliquid-dex/hyperliquid-rust-sdk
+        - id: 828494322
+          name: hyperliquid-dex/node
+        - id: 1034517873
+          name: hyperliquid-dex/order_book_server
+        - id: 626048726
+          name: hyperliquid-dex/contracts
+        - id: 947731281
+          name: hyperliquid-dex/hyper-evm-sync

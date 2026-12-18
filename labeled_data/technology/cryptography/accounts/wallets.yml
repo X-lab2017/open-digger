@@ -1,0 +1,56 @@
+name: Software wallets
+name_zh: 软件钱包
+description: Wallet applications and signing interfaces.
+description_zh: 钱包应用和交易签名接口。
+type: Tech-2
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - argon2
+      - bip32
+      - bip39
+      - blake2b
+      - blake2s
+      - bls12-381-pairing
+      - chacha20-poly1305
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ecies
+      - ed25519
+      - eip712
+      - hkdf
+      - hmac
+      - hmac-drbg
+      - keccak-256
+      - keccak-f1600
+      - md5
+      - merkle-tree
+      - pbkdf2
+      - rfc6979
+      - ripemd-160
+      - rsa
+      - scrypt
+      - sha-1
+      - sha-256
+      - sha-512
+      - sha3-256
+      - sr25519
+      - x25519
+data:
+  labels:
+    - ':companies/consensys/metamask'
+    - ':projects/1inch'
+    - ':projects/bitget_wallet'
+    - ':projects/bitpay'
+    - ':projects/exodus_movement'
+    - ':projects/frame'
+    - ':projects/gem_wallet'
+    - ':projects/imtoken'
+    - ':projects/rabby_wallet'
+    - ':projects/rainbow_wallet'
+    - ':projects/tokenpocket'
+    - ':projects/trust_wallet'
+    - ':projects/unstoppable_wallet'
+    - ':projects/zerion_wallet'

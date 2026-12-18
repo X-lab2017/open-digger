@@ -1,0 +1,21 @@
+name: BoringSSL
+description: BoringSSL is Google's fork of OpenSSL for use in its software.
+description_zh: BoringSSL 是 Google 基于 OpenSSL 开发的密码库。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes-gcm
+      - chacha20-poly1305
+      - ed25519
+      - ml-kem
+      - x25519
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 53174933
+          name: google/boringssl

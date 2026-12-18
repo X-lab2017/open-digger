@@ -1,0 +1,35 @@
+name: Safe
+description: Safe implements smart accounts with configurable signing thresholds and transaction policies.
+description_zh: Safe 实现支持签名阈值和交易策略配置的智能合约账户。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes-gcm
+      - bip32
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - frost
+      - hmac
+      - keccak-256
+      - pbkdf2
+      - sha-256
+      - sha-512
+    cbom_project: safe
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 481196344
+          name: safe-global/safe-wallet-monorepo
+        - id: 139428636
+          name: safe-global/safe-transaction-service
+        - id: 256563361
+          name: safe-global/safe-apps-sdk
+        - id: 478921027
+          name: safe-global/safe-modules-deployments
+        - id: 337806885
+          name: safe-global/safe-core-sdk

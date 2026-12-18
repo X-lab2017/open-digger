@@ -1,0 +1,21 @@
+name: Uniswap V3
+description: Uniswap V3 lets liquidity providers concentrate capital within selected price ranges.
+description_zh: Uniswap V3 允许流动性提供方在指定价格范围内集中资金。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+    cbom_project: uniswap-v3
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 260037952
+          name: Uniswap/v3-core
+        - id: 340473970
+          name: Uniswap/v3-periphery

@@ -1,0 +1,17 @@
+name: MPyC
+description: MPyC implements asynchronous secure multiparty computation in Python.
+description_zh: MPyC 用 Python 实现异步安全多方计算。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - shamir
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 130164550
+          name: lschoe/mpyc

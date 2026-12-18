@@ -1,0 +1,47 @@
+name: Supra
+description: Supra relays messages between blockchain networks. The repositories include Entropy-Foundation/supra-client.
+description_zh: Supra 在不同区块链网络之间传递消息，相关仓库包括 Entropy-Foundation/supra-client。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - bip32
+      - bip39
+      - blake2b
+      - bls12-381-pairing
+      - bn254-pairing
+      - bulletproofs
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - groth16
+      - hkdf
+      - hmac
+      - keccak-256
+      - merkle-tree
+      - poseidon
+      - ripemd-160
+      - rsa
+      - sha-256
+      - sha-512
+      - sha3-256
+      - sr25519
+      - x25519
+    cbom_project: supra
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 368058426
+          name: Entropy-Foundation/supra-client
+        - id: 587766389
+          name: Entropy-Foundation/aptos-core
+        - id: 740529380
+          name: Entropy-Foundation/supra-l1-sdk
+        - id: 655653812
+          name: Entropy-Foundation/bls-miracl-mcl

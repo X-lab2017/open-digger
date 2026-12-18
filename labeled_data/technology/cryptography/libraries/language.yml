@@ -1,0 +1,33 @@
+name: Language APIs
+name_zh: 语言与开发接口
+description: Cryptographic interfaces designed for specific language ecosystems.
+description_zh: 面向不同编程语言生态的密码接口。
+type: Tech-2
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - aes-siv
+      - argon2
+      - blake2b
+      - chacha20
+      - chacha20-poly1305
+      - ecdsa
+      - ed25519
+      - hkdf
+      - hmac
+      - ml-dsa-65
+      - ml-kem
+      - rsa
+      - sha-256
+      - sha3-256
+      - x25519
+data:
+  labels:
+    - ':companies/google/tink'
+    - ':projects/bouncy_castle'
+    - ':projects/cryptoswift'
+    - ':projects/orion_crypto'
+    - ':projects/pyca_cryptography'
+    - ':projects/rustcrypto'

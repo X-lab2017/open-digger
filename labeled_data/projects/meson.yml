@@ -1,0 +1,17 @@
+name: Meson
+description: Meson offers an SDK for integrating cross-chain stablecoin transfers.
+description_zh: Meson 通过开发工具包为应用集成跨链稳定币转账。
+type: Project
+meta:
+  cryptography:
+    algorithms: []
+    cbom_project: meson
+    evidence:
+      - unconfirmed
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 533962901
+          name: MesonFi/meson-to

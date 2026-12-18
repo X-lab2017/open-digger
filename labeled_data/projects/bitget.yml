@@ -1,0 +1,26 @@
+name: Bitget
+description: Bitget publishes client libraries and tools for its trading services. The repositories include BitgetLimited/v3-bitget-api-sdk.
+description_zh: Bitget 发布供交易服务使用的客户端和工具，相关仓库包括 BitgetLimited/v3-bitget-api-sdk。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - hmac
+      - merkle-tree
+      - rsa
+      - sha-256
+    cbom_project: bitget
+    evidence:
+      - declaration
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 273157308
+          name: BitgetLimited/v3-bitget-api-sdk
+        - id: 573249998
+          name: BitgetLimited/proof-of-reserves
+        - id: 676905819
+          name: BitgetLimited/api-rsa-generator

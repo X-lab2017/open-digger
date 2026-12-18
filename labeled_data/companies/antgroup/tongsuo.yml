@@ -1,7 +1,17 @@
 name: Tongsuo
+name_zh: 铜锁
 description: Tongsuo is a modern cryptographic library providing secure communication protocols and algorithms.
 description_zh: 铜锁是一个提供现代密码算法和安全通信协议的密码库。
 type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes-gcm
+      - sm2
+      - sm3
+      - sm4
+    evidence:
+      - project
 data:
   platforms:
     - name: GitHub
@@ -9,3 +19,6 @@ data:
       orgs:
         - id: 102720338
           name: Tongsuo-Project
+      repos:
+        - id: 290136001
+          name: Tongsuo-Project/Tongsuo

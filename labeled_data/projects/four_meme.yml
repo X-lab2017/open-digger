@@ -1,0 +1,25 @@
+name: Four.Meme / OpenFour
+description: Four.Meme / OpenFour provides smart contracts for decentralized financial services. The repositories include four-meme-community/four-meme-ai.
+description_zh: Four.Meme / OpenFour 提供去中心化金融服务的智能合约，相关仓库包括 four-meme-community/four-meme-ai。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+    cbom_project: four-meme
+    evidence:
+      - declaration
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1171308503
+          name: four-meme-community/four-meme-ai
+        - id: 1333698109
+          name: four-meme-community/fourmeme-docs
+        - id: 1366905528
+          name: four-meme-community/openfour-boost-launchpad
+        - id: 1262497207
+          name: four-meme-community/openfour-docs

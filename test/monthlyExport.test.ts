@@ -1,8 +1,10 @@
 import assert from 'assert';
-import { existsSync, mkdtempSync, readFileSync, readdirSync, rmSync } from 'fs';
+import { existsSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'fs';
 import { tmpdir } from 'os';
 import { join } from 'path';
 import type { Task } from '../src/cron';
+import { getLabelData } from '../src/labelDataUtils';
+import { prepareCryptographyExport } from '../src/scripts/prepareCryptographyExport';
 
 const task: Task = require('../src/cron/tasks/monthlyExport');
 const db = require('../src/db/clickhouse');
@@ -35,7 +37,7 @@ describe('Monthly label export', () => {
       return [];
     };
     db.queryStream = async (sql: string, emit: (row: any[]) => void) => {
-      if (sql.includes('children FROM labels')) {
+      if (sql.includes('FROM labels') && sql.includes('type, children')) {
         emit([id, 'Example', '', '', '', 'Project', []]);
         emit([':projects/empty', 'Empty', '', '', '', 'Project', []]);
       } else if (sql.includes('FROM label_hierarchy')) {
@@ -88,13 +90,13 @@ describe('Monthly label export', () => {
       ];
     };
     db.queryStream = async (sql: string, emit: (row: any[]) => void) => {
-      if (sql.includes('children FROM labels')) {
-        assert.match(sql, /type,\s*children\s+FROM labels/i);
+      if (sql.includes('FROM labels') && sql.includes('type, children')) {
+        assert.match(sql, /JSONExtractRaw\(data, 'cryptography'\)/);
         assert.doesNotMatch(sql, /WHERE type IN/i);
         emit([root, 'Domain', '领域', '', '', 'Tech-0', [direct, group]]);
         emit([group, 'Group', '分类', 'Group description', '分类说明', 'Tech-1', [section, shared, unowned]]);
         emit([section, 'Section', '分组', 'Section description', '分组说明', 'Tech-2', [shared]]);
-        emit([shared, 'Shared', '共享项目', 'Project description', '项目说明', 'Project', []]);
+        emit([shared, 'Shared', '共享项目', 'Project description', '项目说明', 'Project', [], '{"algorithms":["sha-256"]}']);
         emit([direct, 'Direct', '', '', '', 'Project', []]);
         emit([unowned, 'Unknown', '', '', '', 'Project', []]);
         emit([foundation, 'Umbrella', '', '', '', 'Foundation', [affiliate]]);
@@ -122,6 +124,9 @@ describe('Monthly label export', () => {
     assert.strictEqual(nested.description, 'Section description');
     assert.strictEqual(nested.description_zh, '分组说明');
     assert.strictEqual(item.description, undefined);
+    assert.deepStrictEqual(item.meta, { cryptography: { algorithms: ['sha-256'] } });
+    assert.deepStrictEqual(read(shared).meta, item.meta);
+    assert.strictEqual(project.meta, undefined);
     assert.strictEqual(read(shared).description_zh, '项目说明');
     assert.deepStrictEqual(nested.children, [item]);
     const published = JSON.parse(readFileSync(join(dir, shared.slice(1), 'openrank.json'), 'utf8'));
@@ -146,6 +151,34 @@ describe('Monthly label export', () => {
     assert.strictEqual(existsSync(join(dir, group.slice(1), 'meta.json')), false);
   });
 
+  it('publishes the cryptography tree with matching project data and source tables', async () => {
+    const domain = 'technology/cryptography';
+    const labels = getLabelData().filter(label => label.meta?.cryptography);
+    db.query = async () => [];
+    db.queryStream = async (sql: string, emit: (row: any[]) => void) => {
+      if (!sql.includes('type, children')) return;
+      for (const label of labels) {
+        emit([label.identifier, label.name, label.name_zh ?? '', label.description, label.description_zh,
+          label.type, label.children, JSON.stringify(label.meta.cryptography)]);
+      }
+    };
+    await task.callback('manual', ['--labels-only']);
+    const metaFile = join(dir, domain, 'meta.json');
+    const original = readFileSync(metaFile, 'utf8');
+    const stale = JSON.parse(original);
+    delete stale.children[0].meta;
+    writeFileSync(metaFile, JSON.stringify(stale));
+    assert.throws(() => prepareCryptographyExport(dir), /:technology\/cryptography\//);
+    assert(!existsSync(join(dir, domain, 'evidence.tsv')));
+
+    writeFileSync(metaFile, original);
+    prepareCryptographyExport(dir);
+    for (const file of ['README.md', 'algorithms.tsv', 'coverage.tsv', 'evidence.tsv']) {
+      assert.deepStrictEqual(readFileSync(join(dir, domain, file)),
+        readFileSync(join(__dirname, '../labeled_data', domain, file)));
+    }
+  });
+
   for (const [kind, child, reason] of [
     ['missing', ':projects/unknown', /missing|unknown|not found/i],
     ['cyclic', ':technology/root', /cycl/i],
@@ -153,7 +186,7 @@ describe('Monthly label export', () => {
     it(`rejects a ${kind} child reference before publishing metadata`, async () => {
       db.query = async () => [];
       db.queryStream = async (sql: string, emit: (row: any[]) => void) => {
-        if (sql.includes('children FROM labels')) emit([':technology/root', 'Root', '', '', '', 'Tech-0', [child]]);
+        if (sql.includes('type, children')) emit([':technology/root', 'Root', '', '', '', 'Tech-0', [child]]);
       };
       await assert.rejects(task.callback('manual', ['--labels-only']), reason);
     });

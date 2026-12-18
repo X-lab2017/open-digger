@@ -1,0 +1,39 @@
+name: TRON
+name_zh: 波场
+description: TRON provides software for processing and validating distributed ledger updates. The repositories include tronprotocol/java-tron.
+description_zh: TRON 提供处理和验证分布式账本更新的软件，相关仓库包括 tronprotocol/java-tron。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - bip32
+      - bip39
+      - blake2b
+      - bn254-pairing
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - hmac
+      - keccak-256
+      - merkle-tree
+      - pbkdf2
+      - ripemd-160
+      - scrypt
+      - sha-256
+      - sha-512
+    cbom_project: tron
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 115411826
+          name: tronprotocol/java-tron
+        - id: 185483754
+          name: tronprotocol/tronbox
+        - id: 119688315
+          name: tronprotocol/wallet-cli
+        - id: 185463648
+          name: tronprotocol/tronweb

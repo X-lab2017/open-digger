@@ -1,0 +1,20 @@
+name: Desmos
+description: Desmos provides software for operating a blockchain in the Cosmos ecosystem. The repositories include desmos-labs/desmos.
+description_zh: Desmos 提供 Cosmos 生态的区块链运行软件，相关仓库包括 desmos-labs/desmos。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bip39
+      - ecdsa-secp256k1
+      - keccak-256
+    cbom_project: desmos
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 196274212
+          name: desmos-labs/desmos

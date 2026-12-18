@@ -1,0 +1,34 @@
+name: Rabby Wallet
+description: Rabby Wallet provides wallet software for managing digital assets and authorizing transactions. The repositories include RabbyHub/Rabby.
+description_zh: Rabby Wallet 提供用于管理数字资产和授权交易的钱包软件，相关仓库包括 RabbyHub/Rabby。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - bip32
+      - bip39
+      - ecdsa-secp256k1
+      - hkdf
+      - keccak-256
+      - pbkdf2
+      - rsa
+      - sha-256
+      - sha-512
+    cbom_project: rabby-wallet
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 356248265
+          name: RabbyHub/Rabby
+        - id: 722053258
+          name: RabbyHub/rabby-mobile
+        - id: 428220487
+          name: RabbyHub/gnosis-sdk
+        - id: 1217700867
+          name: RabbyHub/rabby-bridge

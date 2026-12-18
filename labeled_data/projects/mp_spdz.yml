@@ -1,0 +1,18 @@
+name: MP-SPDZ
+description: MP-SPDZ runs and compares secure multiparty computation protocols.
+description_zh: MP-SPDZ 提供多种安全多方计算协议的执行和比较环境。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - shamir
+      - spdz
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 152511277
+          name: data61/MP-SPDZ

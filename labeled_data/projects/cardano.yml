@@ -1,0 +1,39 @@
+name: Cardano
+description: Cardano uses the Ouroboros proof-of-stake protocol to maintain a public ledger.
+description_zh: Cardano 通过 Ouroboros 权益证明协议维护公共账本。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - blake2b
+      - blake2s
+      - bls12-381-pairing
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - hmac
+      - keccak-256
+      - kzg
+      - merkle-tree
+      - pbkdf2
+      - plonk
+      - poseidon
+      - sha-256
+      - sha-512
+      - sha3-256
+    cbom_project: cardano
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 188299874
+          name: IntersectMBO/cardano-node
+        - id: 403852780
+          name: IntersectMBO/mithril
+        - id: 73861563
+          name: IntersectMBO/plutus
+        - id: 242097174
+          name: IntersectMBO/cardano-addresses

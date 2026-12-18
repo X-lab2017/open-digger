@@ -1,0 +1,27 @@
+name: Tacit
+description: Tacit uses cryptography to limit the data disclosed by users. The repositories include ERC8244/dapps.
+description_zh: Tacit 使用密码技术限制用户信息披露范围，相关仓库包括 ERC8244/dapps。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - ed25519
+      - hkdf
+      - hmac
+      - keccak-256
+      - ml-kem
+      - sha-256
+      - sha3-256
+      - x25519
+    cbom_project: tacit
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1345928107
+          name: ERC8244/dapps

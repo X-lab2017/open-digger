@@ -1,0 +1,33 @@
+name: Provenance
+description: Provenance provides software for operating a blockchain in the Cosmos ecosystem. The repositories include provenance-io/provenance.
+description_zh: Provenance 提供 Cosmos 生态的区块链运行软件，相关仓库包括 provenance-io/provenance。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bip39
+      - blake2b
+      - blake2s
+      - blake3
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - keccak-256
+      - merkle-tree
+      - ripemd-160
+      - sha-256
+      - sha-512
+    cbom_project: provenance
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 328709047
+          name: provenance-io/provenance
+        - id: 327074369
+          name: provenance-io/provwasm
+        - id: 429185151
+          name: provenance-io/walletconnect-js

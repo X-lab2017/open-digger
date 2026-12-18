@@ -1,0 +1,93 @@
+id	name	primitive	vocabulary
+aby3	ABY3	MPC	OpenDigger
+aes	AES	Encryption	Crypto-cbom
+aes-gcm	AES-GCM	Encryption	Crypto-cbom
+aes-siv	AES-SIV	Encryption	Crypto-cbom
+argon2	ARGON2	KDF	Crypto-cbom
+baby-jubjub	BABY-JUBJUB	Other	Crypto-cbom
+bfv	Brakerski/Fan–Vercauteren homomorphic encryption	Encryption	Crypto-cbom
+bgv	BGV	Encryption	OpenDigger
+bip32	BIP32	KDF	Crypto-cbom
+bip340	BIP340	Signature	Crypto-cbom
+bip39	BIP39	KDF	Crypto-cbom
+blake2b	BLAKE2B	Hash	Crypto-cbom
+blake2b-256	BLAKE2B-256	Hash	Crypto-cbom
+blake2s	BLAKE2S	Hash	Crypto-cbom
+blake3	BLAKE3	Hash	Crypto-cbom
+bls12-381-pairing	BLS12-381-PAIRING	Other	Crypto-cbom
+bls12-381-signature	BLS signatures over BLS12-381	Signature	Crypto-cbom
+bn254-pairing	BN254-PAIRING	Other	Crypto-cbom
+bulletproofs	Bulletproofs range proofs	ZK-Proof	Crypto-cbom
+bulletproofs-plus	Bulletproofs+	Proof	OpenDigger
+chacha20	CHACHA20	Encryption	Crypto-cbom
+chacha20-poly1305	CHACHA20-POLY1305	Encryption	Crypto-cbom
+ckks	CKKS approximate homomorphic encryption	Encryption	Crypto-cbom
+clsag	CLSAG	Signature	OpenDigger
+dilithium	CRYSTALS-Dilithium (pre-standard)	Signature	Crypto-cbom
+ecdsa	ECDSA	Signature	Crypto-cbom
+ecdsa-p256	ECDSA-P256	Signature	Crypto-cbom
+ecdsa-secp256k1	ECDSA-SECP256K1	Signature	Crypto-cbom
+ecies	ECIES	Encryption	Crypto-cbom
+ed25519	ED25519	Signature	Crypto-cbom
+eddsa-poseidon	EDDSA-POSEIDON	Signature	Crypto-cbom
+edwards25519	EDWARDS25519	Other	Crypto-cbom
+eip712	EIP-712 typed data signing	Encoding	OpenDigger
+elgamal	ElGamal group encryption	Encryption	Crypto-cbom
+falcon	Falcon signatures	Signature	Crypto-cbom
+fflonk	FFLONK	Proof	OpenDigger
+fri	FRI	Other	Crypto-cbom
+frost	FROST threshold Schnorr signatures	MPC-TSS	Crypto-cbom
+groth16	GROTH16	ZK-Proof	Crypto-cbom
+halo2	Halo 2	Proof	OpenDigger
+hkdf	HKDF	KDF	Crypto-cbom
+hmac	HMAC	MAC	Crypto-cbom
+hmac-drbg	HMAC-DRBG	Other	Crypto-cbom
+keccak-256	KECCAK-256	Hash	Crypto-cbom
+keccak-f1600	KECCAK-F1600	Other	Crypto-cbom
+kyber	CRYSTALS-Kyber (pre-standard)	KEM	Crypto-cbom
+kzg	KZG	Commitment	Crypto-cbom
+md5	MD5	Hash	Crypto-cbom
+merkle-tree	Merkle hash-tree commitment	Commitment	Crypto-cbom
+mimc	MiMC hash family	Hash	Crypto-cbom
+ml-dsa-44	ML-DSA-44	Signature	Crypto-cbom
+ml-dsa-65	ML-DSA-65	Signature	Crypto-cbom
+ml-dsa-87	ML-DSA-87	Signature	Crypto-cbom
+ml-kem	ML-KEM	KEM	Crypto-cbom
+paillier	Paillier	Encryption	OpenDigger
+pasta	PASTA	Other	Crypto-cbom
+pbkdf2	PBKDF2	KDF	Crypto-cbom
+pedersen-commitment	Pedersen commitment	Commitment	OpenDigger
+pedersen-hash	Pedersen hash over a twisted Edwards curve	Hash	Crypto-cbom
+plonk	PLONK polynomial interactive oracle proof	ZK-Proof	Crypto-cbom
+poseidon	POSEIDON	Hash	Crypto-cbom
+poseidon2	POSEIDON2	Hash	Crypto-cbom
+redjubjub	REDJUBJUB	Signature	Crypto-cbom
+rfc6979	RFC6979	KDF	Crypto-cbom
+ripemd-160	RIPEMD-160	Hash	Crypto-cbom
+ristretto255	ristretto255 prime-order group	Other	Crypto-cbom
+rsa	RSA	Signature	Crypto-cbom
+scrypt	SCRYPT	KDF	Crypto-cbom
+serpent	Serpent	Encryption	OpenDigger
+sha-1	SHA-1	Hash	Crypto-cbom
+sha-256	SHA-256	Hash	Crypto-cbom
+sha-384	SHA-384	Hash	Crypto-cbom
+sha-512	SHA-512	Hash	Crypto-cbom
+sha3-256	SHA3-256	Hash	Crypto-cbom
+shamir	Shamir secret sharing	Secret sharing	OpenDigger
+sinsemilla	Sinsemilla hash	Hash	Crypto-cbom
+slh-dsa	Stateless Hash-Based Digital Signature Algorithm	Signature	Crypto-cbom
+sm2	SM2	Public key	OpenDigger
+sm3	SM3 cryptographic hash	Hash	Crypto-cbom
+sm4	SM4 block cipher	Encryption	Crypto-cbom
+sm9	SM9	Identity-based cryptography	OpenDigger
+spartan	Spartan	Proof	OpenDigger
+spdz	SPDZ	MPC	OpenDigger
+sphincs-plus	SPHINCS+ (pre-standard)	Signature	Crypto-cbom
+sr25519	SR25519	Signature	Crypto-cbom
+stark	STARK	ZK-Proof	Crypto-cbom
+stark-pedersen	STARK-PEDERSEN	Hash	Crypto-cbom
+sumcheck	Sum-check over a finite field	Other	Crypto-cbom
+tfhe	TFHE gate bootstrapping	Encryption	Crypto-cbom
+twofish	TWOFISH	Encryption	Crypto-cbom
+x25519	X25519	Key-Agreement	Crypto-cbom
+xsalsa20-poly1305	XSALSA20-POLY1305	Encryption	Crypto-cbom

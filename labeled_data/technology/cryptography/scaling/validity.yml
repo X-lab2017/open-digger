@@ -1,0 +1,53 @@
+name: Validity proofs and rollups
+name_zh: 有效性证明与扩容
+description: Scaling networks with proof-based validation.
+description_zh: 使用有效性证明验证执行结果的扩容网络。
+type: Tech-2
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - bip32
+      - bip39
+      - blake2b
+      - blake2s
+      - bls12-381-pairing
+      - bn254-pairing
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ecies
+      - ed25519
+      - fri
+      - groth16
+      - hkdf
+      - hmac
+      - keccak-256
+      - keccak-f1600
+      - kzg
+      - merkle-tree
+      - mimc
+      - pbkdf2
+      - plonk
+      - poseidon
+      - poseidon2
+      - rfc6979
+      - ripemd-160
+      - scrypt
+      - sha-256
+      - sha-384
+      - sha-512
+      - sha3-256
+      - sr25519
+      - stark-pedersen
+      - sumcheck
+data:
+  labels:
+    - ':projects/cronos_zkevm'
+    - ':projects/linea'
+    - ':projects/loopring'
+    - ':projects/polygon_zkevm'
+    - ':projects/scroll'
+    - ':projects/starknet'
+    - ':projects/taiko'
+    - ':projects/zksync_era'

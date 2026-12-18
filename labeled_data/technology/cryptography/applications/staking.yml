@@ -1,0 +1,47 @@
+name: Staking and validation
+name_zh: 质押与验证
+description: Staking, validator coordination and shared security.
+description_zh: 质押协议、验证者协作和共享安全。
+type: Tech-2
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - argon2
+      - bip32
+      - bip340
+      - bip39
+      - bls12-381-pairing
+      - bn254-pairing
+      - chacha20-poly1305
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ecies
+      - ed25519
+      - groth16
+      - hkdf
+      - hmac
+      - keccak-256
+      - kzg
+      - merkle-tree
+      - mimc
+      - pbkdf2
+      - rfc6979
+      - ripemd-160
+      - rsa
+      - scrypt
+      - sha-256
+      - sha-512
+      - sr25519
+data:
+  labels:
+    - ':projects/babylon_protocol'
+    - ':projects/eigencloud'
+    - ':projects/keep_network'
+    - ':projects/kelp'
+    - ':projects/lido'
+    - ':projects/liquid_collective'
+    - ':projects/rocket_pool'
+    - ':projects/ssv_network'
+    - ':projects/symbiotic'

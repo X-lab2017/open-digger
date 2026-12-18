@@ -1,0 +1,28 @@
+name: Axelar
+description: Axelar relays messages between blockchain networks. The repositories include axelarnetwork/axelar-core.
+description_zh: Axelar 在不同区块链网络之间传递消息，相关仓库包括 axelarnetwork/axelar-core。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - ed25519
+      - hmac
+      - keccak-256
+      - sha-256
+    cbom_project: axelar
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 279955748
+          name: axelarnetwork/axelar-core
+        - id: 324080735
+          name: axelarnetwork/tofn
+        - id: 320711099
+          name: axelarnetwork/axelar-cgp-solidity
+        - id: 496991655
+          name: axelarnetwork/axelar-gmp-sdk-solidity

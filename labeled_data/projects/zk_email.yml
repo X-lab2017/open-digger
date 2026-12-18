@@ -1,0 +1,33 @@
+name: ZK Email
+description: ZK Email verifies selected properties of signed email using zero-knowledge proofs.
+description_zh: ZK Email 使用零知识证明验证已签名电子邮件的指定属性。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bn254-pairing
+      - ecdsa-secp256k1
+      - ed25519
+      - groth16
+      - hkdf
+      - hmac
+      - keccak-256
+      - pbkdf2
+      - plonk
+      - poseidon
+      - rsa
+      - sha-256
+    cbom_project: zk-email
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 516236309
+          name: zkemail/zk-email-verify
+        - id: 769395822
+          name: zkemail/email-tx-builder
+        - id: 862049597
+          name: zkemail/zk-email-sdk-js

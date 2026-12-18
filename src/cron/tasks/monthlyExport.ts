@@ -339,18 +339,21 @@ const task: Task = {
       // without adding them to the costly monthly time-series queries.
       const rows = new Map<string, LabelRow>();
       const owners = new Map<string, string>();
-      const labelDataSql = 'SELECT id, name, name_zh, description, description_zh, type, children FROM labels';
+      // Other label metadata can contain internal aggregation controls.
+      const labelDataSql = `SELECT id, name, name_zh, description, description_zh, type, children,
+        JSONExtractRaw(data, 'cryptography') FROM labels`;
       let labelCount = 0;
       await queryStream(labelDataSql, row => {
-        const [id, name, name_zh, description, description_zh, type, children] = row;
-        rows.set(id, { id, name, name_zh, description, description_zh, type, children });
+        const [id, name, name_zh, description, description_zh, type, children, crypto] = row;
+        const meta = crypto ? { cryptography: JSON.parse(crypto) } : undefined;
+        rows.set(id, { id, name, name_zh, description, description_zh, type, children, meta });
         if (!labels.includes(type)) return;
         labelCount++;
         const dir = join(exportBasePath, id.substring(1));
         mkdirSync(dir, { recursive: true });
         updateMetaData(join(dir, 'meta.json'), {
           type: 'label', updatedAt: Date.now(), labels: [], repos: [], contributions: [],
-          id, name, name_zh, description, description_zh, label_type: type,
+          id, name, name_zh, description, description_zh, label_type: type, meta,
         }, true);
       });
 

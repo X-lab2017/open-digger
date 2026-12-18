@@ -1,0 +1,24 @@
+name: Symbiosis
+description: Symbiosis coordinates asset transfers between networks. The repositories include symbiosis-finance/js-sdk.
+description_zh: Symbiosis 协调不同网络之间的资产转移，相关仓库包括 symbiosis-finance/js-sdk。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+      - sha-256
+    cbom_project: symbiosis
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 473089450
+          name: symbiosis-finance/js-sdk
+        - id: 607692047
+          name: symbiosis-finance/core-contracts
+        - id: 1271111612
+          name: symbiosis-finance/wdk-protocol-swidge-symbiosis

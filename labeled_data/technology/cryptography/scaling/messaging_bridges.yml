@@ -1,0 +1,48 @@
+name: Cross-chain messaging
+name_zh: 跨链消息
+description: Protocols that verify messages between chains.
+description_zh: 验证不同链之间消息的协议。
+type: Tech-2
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - bip32
+      - bip39
+      - blake2b
+      - bls12-381-pairing
+      - bn254-pairing
+      - bulletproofs
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - edwards25519
+      - groth16
+      - hkdf
+      - hmac
+      - keccak-256
+      - kzg
+      - merkle-tree
+      - pbkdf2
+      - plonk
+      - poseidon
+      - ripemd-160
+      - rsa
+      - scrypt
+      - sha-256
+      - sha-512
+      - sha3-256
+      - sr25519
+      - x25519
+data:
+  labels:
+    - ':projects/axelar'
+    - ':projects/ccip'
+    - ':projects/composable_finance'
+    - ':projects/hyperlane'
+    - ':projects/layerzero_v2'
+    - ':projects/nomad'
+    - ':projects/portal'
+    - ':projects/supra'
+    - ':projects/wanchain'

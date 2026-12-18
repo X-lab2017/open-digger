@@ -1,0 +1,24 @@
+name: Oraichain
+description: Oraichain provides software for operating a blockchain in the Cosmos ecosystem. The repositories include oraichain/orai.
+description_zh: Oraichain 提供 Cosmos 生态的区块链运行软件，相关仓库包括 oraichain/orai。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bip39
+      - ecdsa-secp256k1
+      - sha-256
+    cbom_project: oraichain
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 288762317
+          name: oraichain/orai
+        - id: 829586871
+          name: oraichain/oraichain-sdk
+        - id: 600101384
+          name: oraichain/node_balancer

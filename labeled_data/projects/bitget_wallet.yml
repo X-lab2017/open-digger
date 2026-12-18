@@ -1,0 +1,21 @@
+name: Bitget Wallet
+description: Bitget Wallet provides wallet software for managing digital assets and authorizing transactions. The repositories include bitgetwallet/bkswapv2.
+description_zh: Bitget Wallet 提供用于管理数字资产和授权交易的钱包软件，相关仓库包括 bitgetwallet/bkswapv2。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+    cbom_project: bitget-wallet
+    evidence:
+      - declaration
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 563808328
+          name: bitgetwallet/bkswapv2
+        - id: 775369124
+          name: bitgetwallet/solana-swap

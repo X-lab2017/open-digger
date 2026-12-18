@@ -1,0 +1,18 @@
+name: ENCOINS
+description: ENCOINS uses cryptography to limit the data disclosed by users. The repositories include encryptedcoins/encoins-core-v2.
+description_zh: ENCOINS 使用密码技术限制用户信息披露范围，相关仓库包括 encryptedcoins/encoins-core-v2。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - blake2b-256
+    cbom_project: encoins
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 796684265
+          name: encryptedcoins/encoins-core-v2

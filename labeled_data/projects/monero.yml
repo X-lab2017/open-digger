@@ -1,0 +1,20 @@
+name: Monero
+name_zh: 门罗币
+description: Monero uses ring signatures and range proofs to protect transaction privacy.
+description_zh: Monero 利用环签名和范围证明保护交易隐私。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bulletproofs-plus
+      - clsag
+      - keccak-256
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 7450663
+          name: monero-project

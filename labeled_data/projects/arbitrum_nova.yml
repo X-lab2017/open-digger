@@ -1,0 +1,18 @@
+name: Arbitrum Nova
+description: Arbitrum Nova shares Arbitrum governance tooling and uses the Nitro execution stack.
+description_zh: Arbitrum Nova 与 Arbitrum 共用治理工具和 Nitro 执行技术。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - keccak-256
+    cbom_project: arbitrum-nova
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 603137750
+          name: ArbitrumFoundation/governance

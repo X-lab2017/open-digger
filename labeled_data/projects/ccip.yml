@@ -1,0 +1,24 @@
+name: Chainlink CCIP
+description: Chainlink CCIP relays messages between blockchain networks. The repositories include smartcontractkit/chainlink-ccip.
+description_zh: Chainlink CCIP 在不同区块链网络之间传递消息，相关仓库包括 smartcontractkit/chainlink-ccip。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - ed25519
+      - keccak-256
+      - merkle-tree
+      - sha-256
+    cbom_project: ccip
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 821004141
+          name: smartcontractkit/chainlink-ccip
+        - id: 764125766
+          name: smartcontractkit/chainlink-local

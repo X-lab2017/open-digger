@@ -1,0 +1,35 @@
+name: Composable Finance
+description: Composable Finance relays messages between blockchain networks. The repositories include ComposableFi/composable-ibc.
+description_zh: Composable Finance 在不同区块链网络之间传递消息，相关仓库包括 ComposableFi/composable-ibc。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bip32
+      - bip39
+      - blake2b
+      - bn254-pairing
+      - ecdsa-secp256k1
+      - ed25519
+      - keccak-256
+      - kzg
+      - merkle-tree
+      - plonk
+      - ripemd-160
+      - sha-256
+      - sha-512
+      - sr25519
+    cbom_project: composable-finance
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 460789235
+          name: ComposableFi/composable-ibc
+        - id: 855967537
+          name: ComposableFi/sp1-tendermint
+        - id: 952078836
+          name: ComposableFi/mantis-sdk

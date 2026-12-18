@@ -1,0 +1,18 @@
+name: Certbot
+description: Certbot automates certificate issuance and renewal over ACME.
+description_zh: Certbot 通过 ACME 协议自动申请和续订证书。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa
+      - rsa
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 17889013
+          name: certbot

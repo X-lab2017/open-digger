@@ -1,0 +1,45 @@
+name: Status
+description: Status uses cryptography to limit the data disclosed by users. The repositories include status-im/status-go.
+description_zh: Status 使用密码技术限制用户信息披露范围，相关仓库包括 status-im/status-go。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - argon2
+      - bip32
+      - bip39
+      - blake2b
+      - bls12-381-pairing
+      - chacha20-poly1305
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ecies
+      - ed25519
+      - hkdf
+      - hmac
+      - keccak-256
+      - merkle-tree
+      - pbkdf2
+      - poseidon
+      - scrypt
+      - sha-256
+      - sha-512
+      - x25519
+    cbom_project: status
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 61047867
+          name: status-im/status-go
+        - id: 116221698
+          name: status-im/nimbus-eth1
+        - id: 142473731
+          name: status-im/nim-blscurve
+        - id: 1248290112
+          name: status-im/status-python-sdk

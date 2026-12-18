@@ -1,0 +1,17 @@
+name: Argon2
+description: Argon2 provides the reference implementation of the memory-hard password hashing scheme.
+description_zh: Argon2 提供这一内存困难口令哈希算法的参考实现。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - argon2
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 43629790
+          name: P-H-C/phc-winner-argon2

@@ -1,0 +1,21 @@
+name: Canto
+description: Canto provides software for operating a blockchain in the Cosmos ecosystem. The repositories include Canto-Network/Canto.
+description_zh: Canto 提供 Cosmos 生态的区块链运行软件，相关仓库包括 Canto-Network/Canto。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bip39
+      - ecdsa-secp256k1
+      - ed25519
+      - keccak-256
+    cbom_project: canto
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 511953434
+          name: Canto-Network/Canto

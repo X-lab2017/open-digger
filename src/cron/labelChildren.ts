@@ -5,6 +5,15 @@ interface Label {
   name_zh: string;
   description?: string;
   description_zh?: string;
+  meta?: {
+    cryptography: {
+      algorithms: string[];
+      evidence?: string[];
+      cbom_project?: string;
+      source?: string;
+      attribution?: string;
+    };
+  };
 }
 
 export interface LabelRow extends Label {
@@ -67,6 +76,7 @@ export function buildLabelChildren(
     visiting.add(id);
     const label = rows.get(id)!;
     const node: Child = summary(label);
+    if (label.meta) node.meta = label.meta;
     // Keep project and initiator summaries compact when embedding them in many trees.
     if (label.type.startsWith('Tech-')) {
       if (label.description) node.description = label.description;

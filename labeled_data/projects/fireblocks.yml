@@ -1,0 +1,35 @@
+name: Fireblocks
+description: Fireblocks provides software for managing keys and signing transactions. The repositories include fireblocks/mpc-lib.
+description_zh: Fireblocks 提供密钥管理和交易签名软件，相关仓库包括 fireblocks/mpc-lib。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bip32
+      - ecdsa
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - frost
+      - hmac
+      - keccak-256
+      - sha-256
+      - sha-512
+      - x25519
+    cbom_project: fireblocks
+    evidence:
+      - declaration
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 673830016
+          name: fireblocks/mpc-lib
+        - id: 572359520
+          name: fireblocks/recovery
+        - id: 653280559
+          name: fireblocks/ts-sdk
+        - id: 205871464
+          name: fireblocks/fireblocks-sdk-py

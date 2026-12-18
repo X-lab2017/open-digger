@@ -1,0 +1,18 @@
+name: TenSEAL
+description: TenSEAL performs homomorphic operations on encrypted tensors using Microsoft SEAL.
+description_zh: TenSEAL 基于 Microsoft SEAL 对密文张量执行同态运算。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bfv
+      - ckks
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 236181743
+          name: OpenMined/TenSEAL

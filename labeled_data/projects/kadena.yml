@@ -1,0 +1,18 @@
+name: Kadena
+description: Kadena provides software for processing and validating distributed ledger updates. The repositories include kadena-io/chainweb-node.
+description_zh: Kadena 提供处理和验证分布式账本更新的软件，相关仓库包括 kadena-io/chainweb-node。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - sha3-256
+    cbom_project: kadena
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 175973818
+          name: kadena-io/chainweb-node

@@ -1,0 +1,45 @@
+name: Hiero (Hedera)
+description: Hiero (Hedera) provides software for processing and validating distributed ledger updates. The repositories include hiero-ledger/hiero-consensus-node.
+description_zh: Hiero (Hedera) 提供处理和验证分布式账本更新的软件，相关仓库包括 hiero-ledger/hiero-consensus-node。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - bip32
+      - bip39
+      - blake2b
+      - bls12-381-pairing
+      - bn254-pairing
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - hmac
+      - keccak-256
+      - kzg
+      - merkle-tree
+      - pbkdf2
+      - plonk
+      - poseidon
+      - rsa
+      - sha-256
+      - sha-512
+      - sha3-256
+      - sumcheck
+      - x25519
+    cbom_project: hedera
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 261828887
+          name: hiero-ledger/hiero-consensus-node
+        - id: 198903637
+          name: hiero-ledger/hiero-sdk-js
+        - id: 546243993
+          name: hiero-ledger/hiero-cryptography
+        - id: 1108570787
+          name: hiero-ledger/hiero-contracts

@@ -1,0 +1,41 @@
+name: Mixin
+description: Mixin processes transfers on a peer-to-peer payment network. The repositories include MixinNetwork/mixin.
+description_zh: Mixin 处理点对点支付网络中的转账，相关仓库包括 MixinNetwork/mixin。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - argon2
+      - bip32
+      - bip39
+      - blake2b
+      - blake3
+      - ecdsa-secp256k1
+      - ecies
+      - ed25519
+      - hkdf
+      - hmac
+      - keccak-256
+      - md5
+      - pbkdf2
+      - ripemd-160
+      - rsa
+      - sha-256
+      - sha-512
+      - sha3-256
+      - x25519
+    cbom_project: mixin
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 131300489
+          name: MixinNetwork/mixin
+        - id: 131245864
+          name: MixinNetwork/ios-app
+        - id: 287169469
+          name: MixinNetwork/mixin_bot_sdk_dart

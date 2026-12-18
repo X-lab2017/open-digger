@@ -1,0 +1,19 @@
+name: EverRise
+description: EverRise coordinates asset transfers between networks. The repositories include everrise-ecosystem/contracts-public.
+description_zh: EverRise 协调不同网络之间的资产转移，相关仓库包括 everrise-ecosystem/contracts-public。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+    cbom_project: everrise
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 419896998
+          name: everrise-ecosystem/contracts-public

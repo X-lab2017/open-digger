@@ -1,0 +1,21 @@
+name: Homomorphic encryption
+name_zh: 同态加密
+description: Libraries and compilers that support computation on ciphertexts.
+description_zh: 支持在密文上执行运算的密码库和编译器。
+type: Tech-2
+meta:
+  cryptography:
+    algorithms:
+      - bfv
+      - bgv
+      - ckks
+      - tfhe
+data:
+  labels:
+    - ':companies/apple/swift_homomorphic_encryption'
+    - ':companies/microsoft/seal'
+    - ':companies/zama/concrete'
+    - ':companies/zama/tfhe_rs'
+    - ':projects/lattigo'
+    - ':projects/openfhe'
+    - ':projects/tenseal'

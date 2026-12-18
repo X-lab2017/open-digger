@@ -1,0 +1,56 @@
+name: Wallets and custody
+name_zh: 钱包与密钥托管
+description: Tools for key management, authorization and signing.
+description_zh: 密钥管理、授权与签名工具。
+type: Tech-1
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - argon2
+      - bip32
+      - bip340
+      - bip39
+      - blake2b
+      - blake2s
+      - blake3
+      - bls12-381-pairing
+      - bulletproofs
+      - chacha20-poly1305
+      - ecdsa
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ecies
+      - ed25519
+      - eip712
+      - frost
+      - groth16
+      - hkdf
+      - hmac
+      - hmac-drbg
+      - keccak-256
+      - keccak-f1600
+      - kzg
+      - md5
+      - merkle-tree
+      - ml-kem
+      - pbkdf2
+      - poseidon
+      - poseidon2
+      - rfc6979
+      - ripemd-160
+      - rsa
+      - scrypt
+      - sha-1
+      - sha-256
+      - sha-512
+      - sha3-256
+      - sr25519
+      - sumcheck
+      - x25519
+data:
+  labels:
+    - wallets
+    - contracts
+    - custody

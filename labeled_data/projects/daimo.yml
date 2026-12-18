@@ -1,0 +1,24 @@
+name: Daimo
+description: Daimo uses programmable accounts to control how transactions are authorized. The repositories include daimo-eth/daimo.
+description_zh: Daimo 通过可编程账户控制交易授权方式，相关仓库包括 daimo-eth/daimo。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bip39
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - keccak-256
+      - sha-256
+    cbom_project: daimo
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 606929732
+          name: daimo-eth/daimo
+        - id: 1237186481
+          name: daimo-eth/sdk

@@ -1,0 +1,31 @@
+name: Verifiable execution
+name_zh: 可验证执行
+description: Virtual machines that prove program execution.
+description_zh: 为程序执行过程生成证明的虚拟机。
+type: Tech-2
+meta:
+  cryptography:
+    algorithms:
+      - blake2b
+      - bls12-381-pairing
+      - bn254-pairing
+      - ecdsa-secp256k1
+      - fri
+      - groth16
+      - halo2
+      - keccak-256
+      - keccak-f1600
+      - merkle-tree
+      - plonk
+      - poseidon
+      - poseidon2
+      - rsa
+      - sha-256
+      - stark
+data:
+  labels:
+    - ':projects/eigen_network'
+    - ':projects/risc_zero'
+    - ':projects/sp1'
+    - ':projects/valida'
+    - ':projects/zkmove'
