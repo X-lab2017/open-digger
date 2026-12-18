@@ -1,0 +1,28 @@
+name: Shido
+description: Shido maintains a Cosmos SDK fork for the Shido network.
+description_zh: Shido 为 Shido 网络维护 Cosmos SDK 分支。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bip32
+      - bip39
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - hmac
+      - rfc6979
+      - ripemd-160
+      - sha-256
+      - sha-512
+      - sr25519
+    cbom_project: shido
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 778933995
+          name: ShidoGlobal/cosmos-sdk

@@ -1,0 +1,33 @@
+name: gnark
+description: gnark provides Go libraries for compiling zero-knowledge circuits and verifying proofs.
+description_zh: gnark 为零知识电路编译和证明验证提供 Go 语言库。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - blake2b
+      - bls12-381-pairing
+      - bn254-pairing
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - fri
+      - keccak-256
+      - kzg
+      - mimc
+      - plonk
+      - poseidon
+      - poseidon2
+      - sha-256
+      - sumcheck
+    cbom_project: linea-prover
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 242781085
+          name: Consensys-Incorporated/gnark
+        - id: 249487917
+          name: Consensys-Incorporated/gnark-crypto

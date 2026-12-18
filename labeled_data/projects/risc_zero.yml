@@ -1,0 +1,35 @@
+name: RISC Zero
+description: RISC Zero proves RISC-V program execution in a zero-knowledge virtual machine.
+description_zh: RISC Zero 通过零知识虚拟机证明 RISC-V 程序执行结果。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - blake2b
+      - bls12-381-pairing
+      - bn254-pairing
+      - ecdsa-secp256k1
+      - fri
+      - groth16
+      - keccak-256
+      - keccak-f1600
+      - merkle-tree
+      - plonk
+      - poseidon
+      - poseidon2
+      - rsa
+      - sha-256
+    cbom_project: risc-zero
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 461330861
+          name: risc0/risc0
+        - id: 753309728
+          name: risc0/risc0-ethereum
+        - id: 842701059
+          name: risc0/zirgen

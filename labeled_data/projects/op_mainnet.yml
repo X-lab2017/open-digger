@@ -1,0 +1,40 @@
+name: Optimism
+description: Optimism provides the OP Stack for operating Ethereum rollups.
+description_zh: Optimism 通过 OP Stack 提供运行以太坊 Rollup 的软件。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - bip39
+      - blake2b
+      - bls12-381-pairing
+      - bn254-pairing
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ecies
+      - ed25519
+      - hkdf
+      - hmac
+      - keccak-256
+      - keccak-f1600
+      - kzg
+      - merkle-tree
+      - pbkdf2
+      - plonk
+      - rfc6979
+      - ripemd-160
+      - scrypt
+      - sha-256
+      - sha-512
+    cbom_project: op-mainnet
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 58791460
+          name: ethereum-optimism

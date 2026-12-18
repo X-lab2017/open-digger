@@ -1,0 +1,21 @@
+name: Aave V3
+description: Aave V3 uses smart contracts to manage collateral, deposits and loans.
+description_zh: Aave V3 通过智能合约管理抵押品、存款和借贷。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+    cbom_project: aave-v3
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 389913398
+          name: aave/aave-v3-core
+        - id: 1008887773
+          name: aave/aave-sdk

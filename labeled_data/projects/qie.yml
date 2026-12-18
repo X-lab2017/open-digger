@@ -1,0 +1,19 @@
+name: QIE
+description: QIE provides software for processing and validating distributed ledger updates. The repositories include qieadmin/qie.
+description_zh: QIE 提供处理和验证分布式账本更新的软件，相关仓库包括 qieadmin/qie。
+type: Project
+meta:
+  cryptography:
+    algorithms: []
+    cbom_project: qie
+    evidence:
+      - unconfirmed
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1222382922
+          name: qieadmin/qie
+        - id: 1160777870
+          name: qieadmin/qie-lend-sdk

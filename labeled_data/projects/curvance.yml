@@ -1,0 +1,22 @@
+name: Curvance
+description: Curvance provides smart contracts for decentralized financial services. The repositories include curvance/curvance-contracts.
+description_zh: Curvance 提供去中心化金融服务的智能合约，相关仓库包括 curvance/curvance-contracts。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+      - merkle-tree
+    cbom_project: curvance
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 445346964
+          name: curvance/curvance-contracts
+        - id: 1038941362
+          name: curvance/curvance-sdk

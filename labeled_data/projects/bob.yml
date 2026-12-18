@@ -1,0 +1,26 @@
+name: BOB
+description: BOB supports transfers and settlement across connected networks. The repositories include bob-collective/bob.
+description_zh: BOB 支持互联网络之间的转账与结算，相关仓库包括 bob-collective/bob。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bip32
+      - bip39
+      - ecdsa-secp256k1
+      - keccak-256
+      - merkle-tree
+      - ripemd-160
+      - sha-256
+    cbom_project: bob
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 671016974
+          name: bob-collective/bob
+        - id: 698172396
+          name: bob-collective/bitcoin-spv

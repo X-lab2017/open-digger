@@ -1,0 +1,23 @@
+name: Messaging and tunnels
+name_zh: 消息加密与安全隧道
+description: End-to-end messaging, mail encryption and virtual private networks.
+description_zh: 端到端消息、邮件加密及虚拟专用网。
+type: Tech-2
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - blake2s
+      - chacha20-poly1305
+      - ed25519
+      - hkdf
+      - rsa
+      - x25519
+data:
+  labels:
+    - ':projects/gopenpgp'
+    - ':projects/libsignal'
+    - ':projects/openpgpjs'
+    - ':projects/openvpn'
+    - ':projects/wireguard'

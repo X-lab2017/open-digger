@@ -1,0 +1,27 @@
+name: powdr labs
+description: powdr labs provides tools for generating and verifying cryptographic proofs. The repositories include powdr-labs/powdr.
+description_zh: powdr labs 提供生成与验证密码学证明的工具，相关仓库包括 powdr-labs/powdr。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bn254-pairing
+      - ecdsa-secp256k1
+      - fri
+      - keccak-256
+      - plonk
+      - poseidon
+      - poseidon2
+      - sha-256
+      - stark
+      - sumcheck
+    cbom_project: powdr-labs
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 134055894
+          name: powdr-labs

@@ -1,0 +1,50 @@
+name: Asset bridges
+name_zh: 跨链资产桥
+description: Cross-network transfers, routing and wrapped assets.
+description_zh: 跨网络转账、路由和封装资产。
+type: Tech-2
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - bip32
+      - bip39
+      - blake2b
+      - bn254-pairing
+      - ecdsa
+      - ecdsa-secp256k1
+      - ed25519
+      - frost
+      - hmac
+      - keccak-256
+      - merkle-tree
+      - pbkdf2
+      - ripemd-160
+      - scrypt
+      - sha-256
+      - sha-512
+      - sha3-256
+      - sr25519
+data:
+  labels:
+    - ':projects/across'
+    - ':projects/anetabtc'
+    - ':projects/boringdao'
+    - ':projects/butter_network'
+    - ':projects/debridge'
+    - ':projects/everrise'
+    - ':projects/gasp'
+    - ':projects/hashport'
+    - ':projects/hop_protocol'
+    - ':projects/iotube'
+    - ':projects/meson'
+    - ':projects/multichain'
+    - ':projects/pepeteam_bridge'
+    - ':projects/pumpbtc'
+    - ':projects/relaychain'
+    - ':projects/rosen_bridge'
+    - ':projects/stargate'
+    - ':projects/symbiosis'
+    - ':projects/tbtc'
+    - ':projects/wbtc'
+    - ':projects/xy_finance'

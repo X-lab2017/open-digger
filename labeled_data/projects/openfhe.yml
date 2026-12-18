@@ -1,0 +1,20 @@
+name: OpenFHE
+description: OpenFHE implements fully homomorphic encryption schemes and switching between them.
+description_zh: OpenFHE 实现多种全同态加密方案及方案间的转换。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bfv
+      - bgv
+      - ckks
+      - tfhe
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 89259445
+          name: openfheorg

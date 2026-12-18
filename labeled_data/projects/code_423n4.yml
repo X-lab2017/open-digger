@@ -1,0 +1,19 @@
+name: Code4rena
+description: Code4rena provides infrastructure and tools for blockchain applications. The repositories include code-423n4/contracts.
+description_zh: Code4rena 为区块链应用提供基础设施和工具，相关仓库包括 code-423n4/contracts。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - keccak-256
+      - merkle-tree
+    cbom_project: code-423n4
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 423895368
+          name: code-423n4/contracts

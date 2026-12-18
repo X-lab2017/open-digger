@@ -1,0 +1,19 @@
+name: Microsoft SEAL
+description: Microsoft SEAL supports arithmetic on encrypted integers and approximate numbers.
+description_zh: Microsoft SEAL 支持对加密整数和近似数执行算术运算。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bfv
+      - bgv
+      - ckks
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 156787357
+          name: microsoft/SEAL

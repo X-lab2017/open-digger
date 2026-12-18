@@ -1,0 +1,45 @@
+name: Internet Computer
+description: Internet Computer provides software for processing and validating distributed ledger updates. The repositories include dfinity/ic.
+description_zh: Internet Computer 提供处理和验证分布式账本更新的软件，相关仓库包括 dfinity/ic。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - argon2
+      - bip32
+      - bip340
+      - bls12-381-pairing
+      - bls12-381-signature
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - edwards25519
+      - hkdf
+      - hmac
+      - keccak-256
+      - merkle-tree
+      - pbkdf2
+      - poseidon
+      - ripemd-160
+      - rsa
+      - sha-256
+      - sha-512
+      - sha3-256
+    cbom_project: internet-computer
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 365701873
+          name: dfinity/ic
+        - id: 264296843
+          name: dfinity/cdk-rs
+        - id: 675647111
+          name: dfinity/oisy-wallet
+        - id: 920746165
+          name: dfinity/vetkeys

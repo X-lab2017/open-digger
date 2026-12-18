@@ -1,0 +1,29 @@
+name: Livepeer
+description: Livepeer provides infrastructure and tools for blockchain applications. The repositories include livepeer/go-livepeer.
+description_zh: Livepeer 为区块链应用提供基础设施和工具，相关仓库包括 livepeer/go-livepeer。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - hmac
+      - keccak-256
+      - merkle-tree
+      - sha-256
+    cbom_project: livepeer
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 94728962
+          name: livepeer/go-livepeer
+        - id: 89298984
+          name: livepeer/protocol
+        - id: 422333443
+          name: livepeer/arbitrum-lpt-bridge
+        - id: 450660654
+          name: livepeer/go-api-client

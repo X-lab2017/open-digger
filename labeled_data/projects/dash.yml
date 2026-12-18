@@ -1,0 +1,49 @@
+name: Dash
+description: Dash processes transfers on a peer-to-peer payment network. The repositories include dashpay/dash.
+description_zh: Dash 处理点对点支付网络中的转账，相关仓库包括 dashpay/dash。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - argon2
+      - bip32
+      - bip340
+      - bip39
+      - blake3
+      - bls12-381-pairing
+      - chacha20-poly1305
+      - ecdsa-secp256k1
+      - ed25519
+      - hkdf
+      - hmac
+      - keccak-f1600
+      - merkle-tree
+      - ml-kem
+      - pbkdf2
+      - redjubjub
+      - rfc6979
+      - ripemd-160
+      - rsa
+      - scrypt
+      - sha-256
+      - sha-512
+      - sha3-256
+      - sinsemilla
+      - slh-dsa
+    cbom_project: dash
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 19352450
+          name: dashpay/dash
+        - id: 424232911
+          name: dashpay/platform
+        - id: 20371637
+          name: dashpay/dash-wallet
+        - id: 95724582
+          name: dashpay/dashd-rpc

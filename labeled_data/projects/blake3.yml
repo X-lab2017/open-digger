@@ -1,0 +1,17 @@
+name: BLAKE3
+description: BLAKE3 provides the official C and Rust implementations of the parallel hash function.
+description_zh: BLAKE3 提供该并行哈希函数的官方 C 和 Rust 实现。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - blake3
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 57586839
+          name: BLAKE3-team

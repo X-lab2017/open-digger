@@ -10,6 +10,7 @@ data:
     - angular
     - bazel
     - beam
+    - boringssl
     - coredns
     - dart
     - firebase
@@ -29,6 +30,7 @@ data:
     - opentelemetry
     - openxla
     - tensorflow
+    - tink
     - vitess
   platforms:
     - name: GitHub

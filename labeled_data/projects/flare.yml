@@ -1,0 +1,37 @@
+name: Flare
+description: Flare supports smart contracts in an Ethereum-compatible execution environment. The repositories include flare-foundation/go-flare.
+description_zh: Flare 支持在以太坊兼容环境中执行智能合约，相关仓库包括 flare-foundation/go-flare。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - bip32
+      - bip39
+      - bls12-381-pairing
+      - bn254-pairing
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - hmac
+      - keccak-256
+      - kzg
+      - merkle-tree
+      - pbkdf2
+      - ripemd-160
+      - rsa
+      - sha-256
+    cbom_project: flare
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 540136736
+          name: flare-foundation/go-flare
+        - id: 946703455
+          name: flare-foundation/flare-ai-kit
+        - id: 760430846
+          name: flare-foundation/flare-smart-contracts-v2

@@ -1,0 +1,50 @@
+name: Ethereum
+name_zh: 以太坊
+description: Ethereum includes execution, consensus and cryptographic components for a programmable public ledger.
+description_zh: Ethereum 为可编程公共账本提供执行客户端、共识客户端和密码组件。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - bip32
+      - bip39
+      - blake2b
+      - blake3
+      - bls12-381-pairing
+      - bls12-381-signature
+      - bn254-pairing
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ecies
+      - ed25519
+      - hkdf
+      - hmac
+      - keccak-256
+      - keccak-f1600
+      - kzg
+      - merkle-tree
+      - pbkdf2
+      - rfc6979
+      - ripemd-160
+      - scrypt
+      - sha-256
+      - sha-512
+    cbom_project: ethereum
+    evidence:
+      - declaration
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 15452919
+          name: ethereum/go-ethereum
+        - id: 139952333
+          name: sigp/lighthouse
+        - id: 521089251
+          name: sigp/enr
+        - id: 210944178
+          name: ethereum/js-ethereum-cryptography

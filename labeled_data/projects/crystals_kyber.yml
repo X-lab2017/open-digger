@@ -1,0 +1,17 @@
+name: CRYSTALS-Kyber
+description: CRYSTALS-Kyber provides the reference code for the lattice-based Kyber submission.
+description_zh: CRYSTALS-Kyber 提供基于格的 Kyber 密钥封装方案的参考代码。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - kyber
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 93712960
+          name: pq-crystals/kyber

@@ -1,0 +1,35 @@
+name: The Interfold
+description: The Interfold provides confidential computation tools for smart contracts.
+description_zh: The Interfold 为智能合约提供机密计算工具。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - argon2
+      - bn254-pairing
+      - ecdsa-secp256k1
+      - ed25519
+      - keccak-256
+      - kzg
+      - merkle-tree
+      - plonk
+      - poseidon
+      - poseidon2
+      - sha-256
+      - sumcheck
+    cbom_project: the-interfold
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1420738996
+          name: theinterfold/CRISP
+        - id: 801339558
+          name: theinterfold/interfold
+        - id: 1273134925
+          name: theinterfold/the-interfold-governance

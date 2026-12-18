@@ -1,0 +1,31 @@
+name: HOPR
+description: HOPR uses cryptography to limit the data disclosed by users. The repositories include hoprnet/hoprnet.
+description_zh: HOPR 使用密码技术限制用户信息披露范围，相关仓库包括 hoprnet/hoprnet。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - baby-jubjub
+      - blake3
+      - ecdsa-secp256k1
+      - ed25519
+      - keccak-256
+      - rsa
+      - sha-256
+      - x25519
+    cbom_project: hopr
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 286462146
+          name: hoprnet/hoprnet
+        - id: 1053224020
+          name: hoprnet/blokli
+        - id: 567633870
+          name: hoprnet/hopr-sdk
+        - id: 1076384291
+          name: hoprnet/contracts

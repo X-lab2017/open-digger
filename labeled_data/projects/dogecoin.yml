@@ -1,0 +1,41 @@
+name: Dogecoin
+name_zh: 狗狗币
+description: Dogecoin processes transfers on a peer-to-peer payment network. The repositories include dogecoin/dogecoin.
+description_zh: Dogecoin 处理点对点支付网络中的转账，相关仓库包括 dogecoin/dogecoin。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - bip32
+      - bip340
+      - bip39
+      - bn254-pairing
+      - ecdsa-secp256k1
+      - falcon
+      - groth16
+      - hkdf
+      - hmac
+      - merkle-tree
+      - pbkdf2
+      - plonk
+      - rfc6979
+      - ripemd-160
+      - rsa
+      - scrypt
+      - sha-1
+      - sha-256
+      - sha-512
+    cbom_project: dogecoin
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 6122353
+          name: dogecoin
+      repos:
+        - id: 433772198
+          name: dogecoinfoundation/libdogecoin

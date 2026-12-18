@@ -1,0 +1,19 @@
+name: GnuTLS
+description: GnuTLS implements TLS and DTLS with a C API.
+description_zh: GnuTLS 通过 C 接口提供 TLS 和 DTLS 实现。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes-gcm
+      - chacha20-poly1305
+      - x25519
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 19371921
+          name: gnutls

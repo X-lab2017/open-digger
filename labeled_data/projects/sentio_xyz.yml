@@ -1,0 +1,21 @@
+name: sentio.xyz
+description: sentio.xyz provides infrastructure and tools for blockchain applications. The repositories include sentioxyz/sentio-sdk.
+description_zh: sentio.xyz 为区块链应用提供基础设施和工具，相关仓库包括 sentioxyz/sentio-sdk。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - keccak-256
+      - sha-256
+    cbom_project: sentio-xyz
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1164759141
+          name: sentioxyz/sentio-sdk
+        - id: 659743930
+          name: sentioxyz/typemove

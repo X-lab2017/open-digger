@@ -1,0 +1,44 @@
+name: IOTA
+description: IOTA provides software for processing and validating distributed ledger updates. The repositories include iotaledger/iota.
+description_zh: IOTA 提供处理和验证分布式账本更新的软件，相关仓库包括 iotaledger/iota。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bip32
+      - bip39
+      - blake2b
+      - blake3
+      - bls12-381-pairing
+      - bn254-pairing
+      - chacha20-poly1305
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ecies
+      - ed25519
+      - groth16
+      - hkdf
+      - hmac
+      - keccak-256
+      - merkle-tree
+      - poseidon
+      - scrypt
+      - sha-256
+      - sha-512
+      - sha3-256
+    cbom_project: iota
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 760353685
+          name: iotaledger/iota
+        - id: 786721399
+          name: iotaledger/wasp
+        - id: 260261978
+          name: iotaledger/firefly
+        - id: 863962100
+          name: iotaledger/iota-rust-sdk

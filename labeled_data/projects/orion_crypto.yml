@@ -1,0 +1,20 @@
+name: Orion
+description: Orion provides high-level and low-level cryptography interfaces in Rust.
+description_zh: Orion 为 Rust 应用提供高级密码接口和底层原语。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - argon2
+      - blake2b
+      - chacha20-poly1305
+      - x25519
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 120498667
+          name: orion-rs/orion

@@ -1,0 +1,34 @@
+name: Harmony
+description: Harmony supports smart contracts in an Ethereum-compatible execution environment. The repositories include harmony-one/harmony.
+description_zh: Harmony 支持在以太坊兼容环境中执行智能合约，相关仓库包括 harmony-one/harmony。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - blake2b
+      - bls12-381-pairing
+      - bn254-pairing
+      - ecdsa-secp256k1
+      - keccak-256
+      - merkle-tree
+      - ripemd-160
+      - rsa
+      - sha-256
+    cbom_project: harmony
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 134344706
+          name: harmony-one/harmony
+        - id: 232386463
+          name: harmony-one/pyhmy
+        - id: 550591351
+          name: harmony-one/layerzero-bridge.appengine
+        - id: 1362035944
+          name: harmony-one/erc20

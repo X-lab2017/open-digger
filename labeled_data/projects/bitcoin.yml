@@ -1,7 +1,29 @@
 name: Bitcoin
-description: Bitcoin Core integration/staging tree for development and testing.
-description_zh: 比特币核心集成/测试树，用于开发和测试。
+name_zh: 比特币
 type: Project
+description: Bitcoin provides a full node and a secp256k1 library for validating transactions and blocks.
+description_zh: Bitcoin 提供用于验证交易和区块的全节点软件和 secp256k1 密码库。
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - bip32
+      - bip340
+      - chacha20-poly1305
+      - ecdsa-secp256k1
+      - ed25519
+      - hkdf
+      - hmac
+      - keccak-f1600
+      - merkle-tree
+      - rfc6979
+      - ripemd-160
+      - sha-256
+      - sha-512
+      - sha3-256
+    cbom_project: bitcoin
+    evidence:
+      - source
 data:
   platforms:
     - name: GitHub
@@ -9,3 +31,6 @@ data:
       orgs:
         - id: 528860
           name: bitcoin
+      repos:
+        - id: 16648618
+          name: bitcoin-core/secp256k1

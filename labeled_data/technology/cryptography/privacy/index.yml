@@ -1,0 +1,74 @@
+name: Privacy-preserving computation
+name_zh: 隐私计算与零知识证明
+description: Protocols and tools for computation over hidden inputs and verification of results.
+description_zh: 在隐藏输入的前提下进行计算、验证结果的协议与工具。
+type: Tech-1
+meta:
+  cryptography:
+    algorithms:
+      - aby3
+      - aes
+      - aes-gcm
+      - argon2
+      - baby-jubjub
+      - bfv
+      - bgv
+      - bip32
+      - bip39
+      - blake2b
+      - blake2b-256
+      - blake2s
+      - blake3
+      - bls12-381-pairing
+      - bn254-pairing
+      - chacha20-poly1305
+      - ckks
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ecies
+      - ed25519
+      - eddsa-poseidon
+      - edwards25519
+      - fflonk
+      - fri
+      - frost
+      - groth16
+      - halo2
+      - hkdf
+      - hmac
+      - keccak-256
+      - keccak-f1600
+      - kzg
+      - merkle-tree
+      - mimc
+      - ml-kem
+      - paillier
+      - pasta
+      - pbkdf2
+      - pedersen-hash
+      - plonk
+      - poseidon
+      - poseidon2
+      - redjubjub
+      - rfc6979
+      - ripemd-160
+      - ristretto255
+      - rsa
+      - scrypt
+      - sha-256
+      - sha-512
+      - sha3-256
+      - shamir
+      - spartan
+      - spdz
+      - stark
+      - sumcheck
+      - tfhe
+      - x25519
+data:
+  labels:
+    - fhe
+    - mpc
+    - proofs
+    - vm
+    - private_apps

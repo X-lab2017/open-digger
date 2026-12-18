@@ -1,0 +1,46 @@
+name: Hardware and custody
+name_zh: 硬件钱包与托管
+description: Device signing and institutional custody software.
+description_zh: 设备端签名及机构托管软件。
+type: Tech-2
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - bip32
+      - bip340
+      - bip39
+      - blake2b
+      - blake2s
+      - blake3
+      - bls12-381-pairing
+      - bulletproofs
+      - chacha20-poly1305
+      - ecdsa
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - frost
+      - hkdf
+      - hmac
+      - hmac-drbg
+      - keccak-256
+      - keccak-f1600
+      - merkle-tree
+      - ml-kem
+      - pbkdf2
+      - poseidon
+      - rfc6979
+      - ripemd-160
+      - sha-256
+      - sha-512
+      - sha3-256
+      - sumcheck
+      - x25519
+data:
+  labels:
+    - ':projects/bitgo'
+    - ':projects/fireblocks'
+    - ':projects/ledger'
+    - ':projects/trezor'

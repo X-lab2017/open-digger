@@ -1,0 +1,24 @@
+name: Frame
+description: Frame provides wallet software for managing digital assets and authorizing transactions. The repositories include floating/frame.
+description_zh: Frame 提供用于管理数字资产和授权交易的钱包软件，相关仓库包括 floating/frame。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - bip32
+      - bip39
+      - ecdsa-secp256k1
+      - keccak-256
+      - sha-256
+      - sha-512
+    cbom_project: frame
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 124593250
+          name: floating/frame

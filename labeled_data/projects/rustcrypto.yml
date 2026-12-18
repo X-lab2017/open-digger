@@ -1,0 +1,21 @@
+name: RustCrypto
+description: RustCrypto develops interoperable Rust implementations of cryptographic primitives.
+description_zh: RustCrypto 提供遵循统一接口的 Rust 密码原语实现。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes-gcm
+      - blake2b
+      - chacha20-poly1305
+      - sha-256
+      - sha3-256
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 22351541
+          name: RustCrypto

@@ -1,0 +1,26 @@
+name: opBNB
+description: opBNB provides a separate execution layer for blockchain transactions. The repositories include bnb-chain/opbnb.
+description_zh: opBNB 为区块链交易提供独立的执行层，相关仓库包括 bnb-chain/opbnb。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bn254-pairing
+      - ecdsa-secp256k1
+      - keccak-256
+      - keccak-f1600
+      - kzg
+      - merkle-tree
+      - sha-256
+    cbom_project: opbnb
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 647141516
+          name: bnb-chain/opbnb
+        - id: 719497772
+          name: bnb-chain/opbnb-bridge-bot

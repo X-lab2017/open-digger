@@ -1,0 +1,19 @@
+name: GopenPGP
+description: GopenPGP provides a high-level Go interface to OpenPGP.
+description_zh: GopenPGP 提供面向 Go 的高级 OpenPGP 接口。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - ed25519
+      - rsa
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 186550423
+          name: ProtonMail/gopenpgp

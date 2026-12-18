@@ -1,0 +1,58 @@
+name: Scaling and interoperability
+name_zh: 扩容与跨链互操作
+description: Protocols for scaling execution, exchanging messages and transferring assets.
+description_zh: 扩展执行能力、交换跨链消息和转移资产的协议。
+type: Tech-1
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - bip32
+      - bip39
+      - blake2b
+      - blake2s
+      - blake3
+      - bls12-381-pairing
+      - bn254-pairing
+      - bulletproofs
+      - chacha20-poly1305
+      - ecdsa
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ecies
+      - ed25519
+      - edwards25519
+      - fri
+      - frost
+      - groth16
+      - hkdf
+      - hmac
+      - keccak-256
+      - keccak-f1600
+      - kzg
+      - merkle-tree
+      - mimc
+      - pbkdf2
+      - plonk
+      - poseidon
+      - poseidon2
+      - rfc6979
+      - ripemd-160
+      - rsa
+      - scrypt
+      - sha-256
+      - sha-384
+      - sha-512
+      - sha3-256
+      - sr25519
+      - stark-pedersen
+      - sumcheck
+      - x25519
+data:
+  labels:
+    - validity
+    - rollups
+    - channels
+    - messaging_bridges
+    - bridges

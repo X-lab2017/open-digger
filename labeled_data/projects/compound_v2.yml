@@ -1,0 +1,21 @@
+name: Compound V2
+description: Compound V2 provides smart contracts for decentralized financial services. The repositories include compound-finance/compound-protocol.
+description_zh: Compound V2 提供去中心化金融服务的智能合约，相关仓库包括 compound-finance/compound-protocol。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+    cbom_project: compound-v2
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 200305501
+          name: compound-finance/compound-protocol
+        - id: 645562499
+          name: compound-finance/compound-governance

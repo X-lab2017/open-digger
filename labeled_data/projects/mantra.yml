@@ -1,0 +1,22 @@
+name: MANTRA
+description: MANTRA provides software for operating a blockchain in the Cosmos ecosystem. The repositories include MANTRA-Chain/mantrachain.
+description_zh: MANTRA 提供 Cosmos 生态的区块链运行软件，相关仓库包括 MANTRA-Chain/mantrachain。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+      - sha-256
+    cbom_project: mantra
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 852678285
+          name: MANTRA-Chain/mantrachain
+        - id: 851553277
+          name: MANTRA-Chain/mantra-dex

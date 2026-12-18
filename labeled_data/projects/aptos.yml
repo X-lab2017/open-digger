@@ -1,0 +1,51 @@
+name: Aptos
+description: Aptos executes Move contracts and validates transactions on a proof-of-stake network.
+description_zh: Aptos 在权益证明网络上执行 Move 合约并验证交易。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - bip32
+      - bip39
+      - blake2b
+      - bls12-381-pairing
+      - bn254-pairing
+      - bulletproofs
+      - chacha20-poly1305
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - groth16
+      - hkdf
+      - hmac
+      - keccak-256
+      - merkle-tree
+      - poseidon
+      - poseidon2
+      - ripemd-160
+      - rsa
+      - sha-256
+      - sha-512
+      - sha3-256
+      - slh-dsa
+      - x25519
+    cbom_project: aptos
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 462597790
+          name: aptos-labs/aptos-core
+        - id: 703114651
+          name: aptos-labs/aptos-ts-sdk
+        - id: 564076036
+          name: aptos-labs/aptos-names-contracts
+        - id: 878038823
+          name: aptos-labs/keyless-zk-proofs
+        - id: 715406092
+          name: aptos-labs/aptos-python-sdk

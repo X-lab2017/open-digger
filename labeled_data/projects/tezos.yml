@@ -1,0 +1,38 @@
+name: Tezos
+description: Tezos provides software for processing and validating distributed ledger updates. The repositories include tezos/tezos-mirror.
+description_zh: Tezos 提供处理和验证分布式账本更新的软件，相关仓库包括 tezos/tezos-mirror。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - blake2b
+      - blake2s
+      - bls12-381-pairing
+      - bn254-pairing
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - frost
+      - groth16
+      - hkdf
+      - hmac
+      - kzg
+      - merkle-tree
+      - poseidon
+      - redjubjub
+      - ripemd-160
+      - sha-256
+      - sha-512
+      - sha3-256
+    cbom_project: tezos
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 496197976
+          name: tezos/tezos-mirror
+        - id: 657112254
+          name: trilitech/tezos-rust-sdk

@@ -5,6 +5,24 @@ interface Label {
   name_zh: string;
   description?: string;
   description_zh?: string;
+  meta?: Record<string, unknown>;
+}
+
+// labels.data also feeds metric aggregation and location matching. Reserve
+// top-level keys only. The structure of each public field belongs to its consumer.
+const internalMetaKeys = new Set(['internal', 'deduplicate_org_repos', 'includes', 'developers']);
+
+export function parsePublicLabelMeta(data: string): Label['meta'] {
+  if (!data) return;
+  let raw: unknown;
+  try {
+    raw = JSON.parse(data);
+  } catch {
+    return;
+  }
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return;
+  const fields = Object.entries(raw).filter(([key]) => !key.startsWith('_') && !internalMetaKeys.has(key));
+  return fields.length ? Object.fromEntries(fields) : undefined;
 }
 
 export interface LabelRow extends Label {
@@ -67,6 +85,7 @@ export function buildLabelChildren(
     visiting.add(id);
     const label = rows.get(id)!;
     const node: Child = summary(label);
+    if (label.meta) node.meta = label.meta;
     // Keep project and initiator summaries compact when embedding them in many trees.
     if (label.type.startsWith('Tech-')) {
       if (label.description) node.description = label.description;

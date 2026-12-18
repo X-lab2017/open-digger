@@ -1,0 +1,19 @@
+name: TokenPocket
+description: TokenPocket provides wallet software for managing digital assets and authorizing transactions. The repositories include TP-Lab/TokenPocket.
+description_zh: TokenPocket 提供用于管理数字资产和授权交易的钱包软件，相关仓库包括 TP-Lab/TokenPocket。
+type: Project
+meta:
+  cryptography:
+    algorithms: []
+    cbom_project: tokenpocket-94ac05886e
+    evidence:
+      - unconfirmed
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 146153925
+          name: TP-Lab/TokenPocket
+        - id: 141107312
+          name: TP-Lab/tp-js-sdk

@@ -1,0 +1,22 @@
+name: Streaming Fast
+description: Streaming Fast provides infrastructure and tools for blockchain applications. The repositories include streamingfast/substreams.
+description_zh: Streaming Fast 为区块链应用提供基础设施和工具，相关仓库包括 streamingfast/substreams。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - hmac
+      - keccak-256
+      - sha-256
+    cbom_project: streaming-fast
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 460936035
+          name: streamingfast/substreams
+        - id: 396876570
+          name: streamingfast/firehose-ethereum

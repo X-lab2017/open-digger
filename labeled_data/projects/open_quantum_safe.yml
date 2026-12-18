@@ -1,0 +1,22 @@
+name: Open Quantum Safe
+description: Open Quantum Safe provides liboqs for evaluating post-quantum key encapsulation and signatures.
+description_zh: Open Quantum Safe 通过 liboqs 提供后量子密钥封装与签名方案的评测工具。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - falcon
+      - ml-dsa-44
+      - ml-dsa-65
+      - ml-dsa-87
+      - ml-kem
+      - slh-dsa
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 20689385
+          name: open-quantum-safe

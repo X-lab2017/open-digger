@@ -1,0 +1,28 @@
+name: Kraken
+description: Kraken publishes client libraries and tools for its trading services. The repositories include krakenfx/kraken-cli.
+description_zh: Kraken 发布供交易服务使用的客户端和工具，相关仓库包括 krakenfx/kraken-cli。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ed25519
+      - hmac
+      - sha-256
+      - sha-512
+    cbom_project: kraken
+    evidence:
+      - declaration
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1174829564
+          name: krakenfx/kraken-cli
+        - id: 982984214
+          name: krakenfx/api-go
+        - id: 166903965
+          name: krakenfx/kraken-wsclient-py
+        - id: 1333942872
+          name: krakenfx/kraken-api-sdk

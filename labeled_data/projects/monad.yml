@@ -1,0 +1,38 @@
+name: Monad
+description: Monad supports smart contracts in an Ethereum-compatible execution environment. The repositories include category-labs/monad-bft.
+description_zh: Monad 支持在以太坊兼容环境中执行智能合约，相关仓库包括 category-labs/monad-bft。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - blake2b
+      - blake3
+      - bls12-381-pairing
+      - bn254-pairing
+      - chacha20-poly1305
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - hmac
+      - keccak-256
+      - kzg
+      - merkle-tree
+      - pbkdf2
+      - rfc6979
+      - ripemd-160
+      - scrypt
+      - sha-256
+    cbom_project: monad
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 608266597
+          name: category-labs/monad-bft
+        - id: 578246631
+          name: category-labs/monad
+        - id: 1165967746
+          name: category-labs/monad-std

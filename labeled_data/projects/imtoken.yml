@@ -1,0 +1,49 @@
+name: imToken
+description: imToken provides wallet software for managing digital assets and authorizing transactions. The repositories include consenlabs/token-core-monorepo.
+description_zh: imToken 提供用于管理数字资产和授权交易的钱包软件，相关仓库包括 consenlabs/token-core-monorepo。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - bip32
+      - bip39
+      - blake2b
+      - blake2s
+      - bls12-381-pairing
+      - chacha20-poly1305
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - hkdf
+      - hmac
+      - keccak-256
+      - keccak-f1600
+      - md5
+      - merkle-tree
+      - pbkdf2
+      - rfc6979
+      - ripemd-160
+      - rsa
+      - scrypt
+      - sha-1
+      - sha-256
+      - sha-512
+      - sha3-256
+      - sr25519
+      - x25519
+    cbom_project: imtoken
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 552787159
+          name: consenlabs/token-core-monorepo
+        - id: 217230842
+          name: consenlabs/imkey-core
+        - id: 251536196
+          name: consenlabs/imkey-manager

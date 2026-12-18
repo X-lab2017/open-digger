@@ -1,0 +1,18 @@
+name: BoringDAO
+description: BoringDAO coordinates asset transfers between networks. The repositories include BoringDAO/boringDAO-bridge.
+description_zh: BoringDAO 协调不同网络之间的资产转移，相关仓库包括 BoringDAO/boringDAO-bridge。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa
+    cbom_project: boringdao
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 341404472
+          name: BoringDAO/boringDAO-bridge

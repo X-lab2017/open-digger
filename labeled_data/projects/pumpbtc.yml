@@ -1,0 +1,17 @@
+name: PumpBTC
+description: PumpBTC coordinates asset transfers between networks. The repositories include pumpbtc/pumpBTC-contract.
+description_zh: PumpBTC 协调不同网络之间的资产转移，相关仓库包括 pumpbtc/pumpBTC-contract。
+type: Project
+meta:
+  cryptography:
+    algorithms: []
+    cbom_project: pumpbtc
+    evidence:
+      - unconfirmed
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 811399237
+          name: pumpbtc/pumpBTC-contract

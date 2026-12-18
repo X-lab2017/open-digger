@@ -1,0 +1,32 @@
+name: Rainbow Wallet
+description: Rainbow Wallet provides wallet software for managing digital assets and authorizing transactions. The repositories include rainbow-me/browser-extension.
+description_zh: Rainbow Wallet 提供用于管理数字资产和授权交易的钱包软件，相关仓库包括 rainbow-me/browser-extension。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes-gcm
+      - bip32
+      - bip39
+      - ecdsa-secp256k1
+      - ed25519
+      - hmac
+      - keccak-256
+      - merkle-tree
+      - pbkdf2
+      - rsa
+      - sha-256
+    cbom_project: rainbow-wallet
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 542889195
+          name: rainbow-me/browser-extension
+        - id: 176777353
+          name: rainbow-me/rainbow
+        - id: 1156546981
+          name: rainbow-me/staking-contract

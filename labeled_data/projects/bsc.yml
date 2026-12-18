@@ -1,0 +1,45 @@
+name: BNB Smart Chain
+description: BNB Smart Chain supports smart contracts in an Ethereum-compatible execution environment. The repositories include bnb-chain/bsc.
+description_zh: BNB Smart Chain 支持在以太坊兼容环境中执行智能合约，相关仓库包括 bnb-chain/bsc。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - bip32
+      - blake2b
+      - bls12-381-pairing
+      - bn254-pairing
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ecies
+      - ed25519
+      - hkdf
+      - hmac
+      - keccak-256
+      - keccak-f1600
+      - kzg
+      - merkle-tree
+      - pbkdf2
+      - rfc6979
+      - ripemd-160
+      - scrypt
+      - sha-256
+      - sha-512
+    cbom_project: bsc
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 265775217
+          name: bnb-chain/bsc
+        - id: 1022161482
+          name: bnb-chain/reth-bsc
+        - id: 265463689
+          name: bnb-chain/bsc-genesis-contract
+        - id: 186134447
+          name: bnb-chain/tss-lib

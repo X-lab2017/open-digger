@@ -1,0 +1,39 @@
+name: Payment channels and sidechains
+name_zh: 支付通道与侧链
+description: Off-chain payments and connected networks.
+description_zh: 链下支付与互联网络。
+type: Tech-2
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - bip32
+      - bip39
+      - blake2b
+      - bls12-381-pairing
+      - bn254-pairing
+      - chacha20-poly1305
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ecies
+      - ed25519
+      - hkdf
+      - hmac
+      - keccak-256
+      - kzg
+      - merkle-tree
+      - pbkdf2
+      - rfc6979
+      - ripemd-160
+      - scrypt
+      - sha-256
+      - sha-512
+      - x25519
+data:
+  labels:
+    - ':projects/bob'
+    - ':projects/gnosis'
+    - ':projects/hemi'
+    - ':projects/lightning_network'
+    - ':projects/polygon'

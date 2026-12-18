@@ -1,0 +1,33 @@
+name: arkworks
+description: arkworks provides modular Rust libraries for finite fields, elliptic curves and proof systems.
+description_zh: arkworks 为有限域、椭圆曲线和证明系统提供模块化 Rust 库。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - baby-jubjub
+      - blake2b
+      - blake2s
+      - bls12-381-pairing
+      - bn254-pairing
+      - ecdsa-secp256k1
+      - ed25519
+      - edwards25519
+      - groth16
+      - kzg
+      - merkle-tree
+      - pasta
+      - poseidon
+      - sha-256
+      - sha-512
+      - sha3-256
+    cbom_project: arkworks
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 70917002
+          name: arkworks-rs

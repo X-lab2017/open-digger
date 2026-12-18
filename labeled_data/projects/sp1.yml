@@ -1,0 +1,18 @@
+name: SP1
+description: SP1 proves execution of RISC-V programs using a zero-knowledge virtual machine.
+description_zh: SP1 通过零知识虚拟机证明 RISC-V 程序的执行结果。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - fri
+      - stark
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 727489129
+          name: succinctlabs/sp1

@@ -1,0 +1,27 @@
+name: Multichain
+description: Multichain coordinates asset transfers between networks. The repositories include anyswap/CrossChain-Router.
+description_zh: Multichain 协调不同网络之间的资产转移，相关仓库包括 anyswap/CrossChain-Router。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - blake2b
+      - ecdsa-secp256k1
+      - ed25519
+      - hmac
+      - keccak-256
+      - merkle-tree
+      - ripemd-160
+      - sha-256
+      - sha-512
+      - sha3-256
+    cbom_project: multichain
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 355137206
+          name: anyswap/CrossChain-Router

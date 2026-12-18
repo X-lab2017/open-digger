@@ -1,0 +1,37 @@
+name: MultiversX
+description: MultiversX provides software for processing and validating distributed ledger updates. The repositories include multiversx/mx-chain-go.
+description_zh: MultiversX 提供处理和验证分布式账本更新的软件，相关仓库包括 multiversx/mx-chain-go。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - bip39
+      - blake2b
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - hmac
+      - keccak-256
+      - merkle-tree
+      - pbkdf2
+      - ripemd-160
+      - scrypt
+      - sha-256
+      - sha-512
+    cbom_project: multiversx
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 145102495
+          name: multiversx/mx-chain-go
+        - id: 231771029
+          name: multiversx/mx-sdk-rs
+        - id: 342608525
+          name: multiversx/mx-exchange-sc
+        - id: 345950329
+          name: multiversx/mx-bridge-eth-go

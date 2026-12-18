@@ -1,0 +1,32 @@
+name: THORChain
+description: THORChain provides software for operating a blockchain in the Cosmos ecosystem. The repositories include thorchain/thornode.
+description_zh: THORChain 提供 Cosmos 生态的区块链运行软件，相关仓库包括 thorchain/thornode。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - bip32
+      - bip39
+      - blake2b
+      - ecdsa-secp256k1
+      - ed25519
+      - frost
+      - hmac
+      - pbkdf2
+      - scrypt
+      - sha-256
+      - sr25519
+      - stark
+    cbom_project: thorchain
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 250426267
+          name: thorchain/thornode
+        - id: 1109544731
+          name: thorchain/TCSwap

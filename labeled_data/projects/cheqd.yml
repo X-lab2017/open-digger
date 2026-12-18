@@ -1,0 +1,27 @@
+name: Cheqd
+description: Cheqd provides software for operating a blockchain in the Cosmos ecosystem. The repositories include cheqd/cheqd-node.
+description_zh: Cheqd 提供 Cosmos 生态的区块链运行软件，相关仓库包括 cheqd/cheqd-node。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - bip32
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - rsa
+      - sha-256
+    cbom_project: cheqd
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 352898787
+          name: cheqd/cheqd-node
+        - id: 485324673
+          name: cheqd/did-provider-cheqd

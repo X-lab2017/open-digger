@@ -6,6 +6,7 @@ data:
     - aws_amplify
     - aws_cdk
     - aws_distro_for_opentelemetry
+    - aws_lc
     - babelfish_for_postgresql
     - bottlerocket
     - cli_agent_orchestrator
@@ -13,6 +14,7 @@ data:
     - firecracker
     - freertos
     - opensearch
+    - s2n_tls
   platforms:
     - name: GitHub
       type: Code Hosting

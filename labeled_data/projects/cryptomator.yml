@@ -1,0 +1,18 @@
+name: Cryptomator
+description: Cryptomator encrypts files locally before they are synchronized to cloud storage.
+description_zh: Cryptomator 在文件同步到云端前进行本地加密。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes-gcm
+      - scrypt
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 11850518
+          name: cryptomator

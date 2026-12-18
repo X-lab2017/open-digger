@@ -1,0 +1,39 @@
+name: TON
+description: TON provides software for processing and validating distributed ledger updates. The repositories include ton-blockchain/ton.
+description_zh: TON 提供处理和验证分布式账本更新的软件，相关仓库包括 ton-blockchain/ton。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - bip39
+      - blake2b
+      - bls12-381-pairing
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - edwards25519
+      - hmac
+      - keccak-256
+      - merkle-tree
+      - pbkdf2
+      - rsa
+      - sha-256
+      - sha-512
+      - x25519
+    cbom_project: ton
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 206946371
+          name: ton-blockchain/ton
+        - id: 1078390932
+          name: ton-blockchain/acton
+        - id: 1014392148
+          name: ton-blockchain/tolk-bench
+        - id: 556309779
+          name: ton-blockchain/token-bridge

@@ -2,6 +2,7 @@ name: ConsenSys
 type: Company
 data:
   labels:
+    - gnark
     - metamask
   platforms:
     - name: GitHub

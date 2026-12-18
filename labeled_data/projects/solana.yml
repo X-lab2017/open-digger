@@ -1,0 +1,47 @@
+name: Solana (Agave)
+description: Solana (Agave) includes the Agave validator and SDKs for building and signing Solana transactions.
+description_zh: Solana (Agave) 包括 Agave 验证节点和构建、签署 Solana 交易的开发工具。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bip32
+      - bip39
+      - blake3
+      - bls12-381-pairing
+      - bn254-pairing
+      - bulletproofs
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - elgamal
+      - fri
+      - groth16
+      - hmac
+      - keccak-256
+      - merkle-tree
+      - pbkdf2
+      - poseidon
+      - ristretto255
+      - sha-256
+      - sha-512
+      - stark
+      - x25519
+    cbom_project: solana
+    evidence:
+      - declaration
+      - onchain
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 750164628
+          name: anza-xyz/agave
+        - id: 551698491
+          name: anza-xyz/wallet-standard
+        - id: 1171286827
+          name: anza-xyz/cryptography
+        - id: 927110558
+          name: anza-xyz/solana-sdk

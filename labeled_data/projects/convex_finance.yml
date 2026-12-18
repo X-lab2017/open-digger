@@ -1,0 +1,26 @@
+name: Convex Finance
+description: Convex Finance provides smart contracts for decentralized financial services. The repositories include convex-eth/platform.
+description_zh: Convex Finance 提供去中心化金融服务的智能合约，相关仓库包括 convex-eth/platform。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - keccak-256
+      - merkle-tree
+      - rsa
+      - sha-256
+    cbom_project: convex-finance
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 344398634
+          name: convex-eth/platform
+        - id: 1211030111
+          name: convex-eth/voting

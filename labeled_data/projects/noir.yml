@@ -1,0 +1,29 @@
+name: Noir
+description: Noir is a programming language for writing zero-knowledge circuits.
+description_zh: Noir 是编写零知识电路的编程语言。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - blake2s
+      - blake3
+      - bls12-381-pairing
+      - bn254-pairing
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - keccak-256
+      - pedersen-hash
+      - poseidon
+      - poseidon2
+      - sha-256
+    cbom_project: noir
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 72610319
+          name: noir-lang

@@ -1,0 +1,31 @@
+name: Starknet
+description: Starknet uses STARK proofs to verify computation on an Ethereum scaling network.
+description_zh: Starknet 通过 STARK 证明验证以太坊扩容网络中的计算。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - blake2s
+      - ed25519
+      - fri
+      - keccak-256
+      - merkle-tree
+      - poseidon
+      - sha-256
+      - sha-384
+      - sha-512
+      - sha3-256
+      - stark-pedersen
+    cbom_project: starknet
+    evidence:
+      - declaration
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 405032082
+          name: software-mansion/pathfinder
+        - id: 431103060
+          name: software-mansion/starknet.py

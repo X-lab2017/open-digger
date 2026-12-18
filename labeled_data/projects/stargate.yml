@@ -1,0 +1,22 @@
+name: Stargate
+description: Stargate coordinates asset transfers between networks. The repositories include stargate-protocol/stargate.
+description_zh: Stargate 协调不同网络之间的资产转移，相关仓库包括 stargate-protocol/stargate。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+      - sha-256
+    cbom_project: stargate
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 470727014
+          name: stargate-protocol/stargate
+        - id: 778042886
+          name: stargate-protocol/stargate-v2

@@ -1,0 +1,22 @@
+name: TAC
+description: TAC provides software for processing and validating distributed ledger updates. The repositories include TacBuild/tacchain.
+description_zh: TAC 提供处理和验证分布式账本更新的软件，相关仓库包括 TacBuild/tacchain。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ed25519
+      - keccak-256
+      - sha-256
+    cbom_project: tac
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 902287897
+          name: TacBuild/tacchain
+        - id: 895589583
+          name: TacBuild/tac-sdk

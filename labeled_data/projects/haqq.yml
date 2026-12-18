@@ -1,0 +1,36 @@
+name: HAQQ
+description: HAQQ provides software for operating a blockchain in the Cosmos ecosystem. The repositories include haqq-network/haqq.
+description_zh: HAQQ 提供 Cosmos 生态的区块链运行软件，相关仓库包括 haqq-network/haqq。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - bip32
+      - bip39
+      - blake2b
+      - bls12-381-pairing
+      - bn254-pairing
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - hmac
+      - keccak-256
+      - pbkdf2
+      - ripemd-160
+      - sha-256
+      - sha-512
+    cbom_project: haqq
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 505536713
+          name: haqq-network/haqq
+        - id: 520074825
+          name: haqq-network/haqq-wallet
+        - id: 1245860443
+          name: haqq-network/haqq-ibc-eureka

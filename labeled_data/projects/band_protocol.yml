@@ -1,0 +1,31 @@
+name: Band Protocol
+description: Band Protocol provides software for operating a blockchain in the Cosmos ecosystem. The repositories include bandprotocol/chain.
+description_zh: Band Protocol 提供 Cosmos 生态的区块链运行软件，相关仓库包括 bandprotocol/chain。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - bip39
+      - ecdsa-secp256k1
+      - hkdf
+      - keccak-256
+      - rfc6979
+      - sha-256
+      - sha-512
+    cbom_project: band-protocol
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 313859125
+          name: bandprotocol/chain
+        - id: 298217502
+          name: bandprotocol/bandchain.js
+        - id: 871122712
+          name: bandprotocol/falcon
+        - id: 604358930
+          name: bandprotocol/tunnel-tss-router-contracts

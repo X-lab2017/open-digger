@@ -1,0 +1,41 @@
+name: SSV Network
+description: SSV Network supports asset staking or validator coordination. The repositories include ssvlabs/ssv.
+description_zh: SSV Network 提供质押服务或验证者协作工具，相关仓库包括 ssvlabs/ssv。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - bip32
+      - bip39
+      - bls12-381-pairing
+      - ecdsa-secp256k1
+      - ecies
+      - hkdf
+      - hmac
+      - keccak-256
+      - kzg
+      - merkle-tree
+      - pbkdf2
+      - rsa
+      - scrypt
+      - sha-256
+    cbom_project: ssv-network
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 321061073
+          name: ssvlabs/ssv
+        - id: 267242906
+          name: ssvlabs/eth2-key-manager
+        - id: 355841622
+          name: ssvlabs/ssv-network
+        - id: 872930356
+          name: ssvlabs/ssv-sdk
+        - id: 670177387
+          name: ssvlabs/ssv-dkg

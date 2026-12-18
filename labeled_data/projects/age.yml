@@ -1,0 +1,19 @@
+name: age
+description: age encrypts files for one or more recipients or with a passphrase.
+description_zh: age 支持面向多个接收者或使用口令加密文件。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - chacha20-poly1305
+      - scrypt
+      - x25519
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 187403699
+          name: FiloSottile/age

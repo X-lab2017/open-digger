@@ -1,0 +1,20 @@
+name: Nomad
+description: Nomad relays messages between blockchain networks. The repositories include nomad-xyz/monorepo.
+description_zh: Nomad 在不同区块链网络之间传递消息，相关仓库包括 nomad-xyz/monorepo。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+      - merkle-tree
+    cbom_project: nomad
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 455316425
+          name: nomad-xyz/monorepo

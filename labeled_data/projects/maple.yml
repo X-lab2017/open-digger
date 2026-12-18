@@ -1,0 +1,22 @@
+name: Maple
+description: Maple provides smart contracts for decentralized financial services. The repositories include maple-labs/pool-v2.
+description_zh: Maple 提供去中心化金融服务的智能合约，相关仓库包括 maple-labs/pool-v2。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - keccak-256
+    cbom_project: maple
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 588203623
+          name: maple-labs/pool-v2
+        - id: 588389235
+          name: maple-labs/maple-core-v2
+        - id: 452805650
+          name: maple-labs/maple-js

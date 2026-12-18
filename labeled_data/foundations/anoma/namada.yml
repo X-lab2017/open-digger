@@ -1,7 +1,32 @@
 name: Namada
-description: Testnet configurations and coordination for the Namada network.
-description_zh: Namada 网络的测试网配置与协调。
 type: Project
+description: Namada supports shielded transfers across multiple assets.
+description_zh: Namada 支持多资产的隐私转账。
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - argon2
+      - bip32
+      - bip39
+      - blake2b
+      - blake2s
+      - bls12-381-pairing
+      - chacha20-poly1305
+      - ecdsa-secp256k1
+      - ed25519
+      - groth16
+      - keccak-256
+      - merkle-tree
+      - redjubjub
+      - ripemd-160
+      - scrypt
+      - sha-256
+      - sha-512
+    cbom_project: namada
+    evidence:
+      - source
 data:
   platforms:
     - name: GitHub
@@ -12,7 +37,7 @@ data:
         - id: 793445666
           name: anoma/namada-indexer
         - id: 510559980
-          name: anoma/namada
+          name: namada-net/namada
         - id: 878794533
           name: anoma/namada-chain-registry
         - id: 786759202
@@ -32,7 +57,7 @@ data:
         - id: 741246785
           name: anoma/namada-shielded-airdrop
         - id: 311750322
-          name: anoma/masp
+          name: namada-net/masp
         - id: 742533181
           name: anoma/namada-shielded-expedition
         - id: 768063276
@@ -65,3 +90,5 @@ data:
           name: anoma/namada-whitepaper
         - id: 562981418
           name: anoma/namada-testnets-2
+        - id: 982885688
+          name: namada-net/namada-sdkjs

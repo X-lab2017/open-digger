@@ -1,0 +1,19 @@
+name: Loopring
+name_zh: 路印协议
+description: Loopring provides an archived JavaScript client for the Loopring exchange protocol.
+description_zh: Loopring 保留了路印交易协议的早期 JavaScript 客户端。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+    cbom_project: loopring-c75da9fc14
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 104778921
+          name: LoopringSecondary/loopring.js

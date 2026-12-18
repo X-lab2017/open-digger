@@ -1,0 +1,17 @@
+name: SPHINCS+
+description: SPHINCS+ provides the reference code for stateless hash-based signatures.
+description_zh: SPHINCS+ 提供无状态哈希签名方案的参考代码。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - sphincs-plus
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 129023430
+          name: sphincs/sphincsplus

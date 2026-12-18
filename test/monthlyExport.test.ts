@@ -3,6 +3,7 @@ import { existsSync, mkdtempSync, readFileSync, readdirSync, rmSync } from 'fs';
 import { tmpdir } from 'os';
 import { join } from 'path';
 import type { Task } from '../src/cron';
+import { parsePublicLabelMeta } from '../src/cron/labelChildren';
 
 const task: Task = require('../src/cron/tasks/monthlyExport');
 const db = require('../src/db/clickhouse');
@@ -35,7 +36,7 @@ describe('Monthly label export', () => {
       return [];
     };
     db.queryStream = async (sql: string, emit: (row: any[]) => void) => {
-      if (sql.includes('children FROM labels')) {
+      if (sql.includes('children, data FROM labels')) {
         emit([id, 'Example', '', '', '', 'Project', []]);
         emit([':projects/empty', 'Empty', '', '', '', 'Project', []]);
       } else if (sql.includes('FROM label_hierarchy')) {
@@ -88,8 +89,7 @@ describe('Monthly label export', () => {
       ];
     };
     db.queryStream = async (sql: string, emit: (row: any[]) => void) => {
-      if (sql.includes('children FROM labels')) {
-        assert.match(sql, /type,\s*children\s+FROM labels/i);
+      if (sql.includes('children, data FROM labels')) {
         assert.doesNotMatch(sql, /WHERE type IN/i);
         emit([root, 'Domain', '领域', '', '', 'Tech-0', [direct, group]]);
         emit([group, 'Group', '分类', 'Group description', '分类说明', 'Tech-1', [section, shared, unowned]]);
@@ -146,6 +146,43 @@ describe('Monthly label export', () => {
     assert.strictEqual(existsSync(join(dir, group.slice(1), 'meta.json')), false);
   });
 
+  it('exports public metadata unchanged on labels and nested children, clearing stale values on refresh', async () => {
+    const root = ':technology/domain';
+    const group = root + '/group';
+    const project = ':projects/example';
+    const settings = { deduplicate_org_repos: true, internal: { limit: 10 }, _private: 'hidden' };
+    const catalog = { version: '2', details: { includes: ['a', 'b'], values: [0, false, null, { key: 'value' }] } };
+    let data = JSON.stringify({ ...catalog, ...settings });
+    db.query = async () => [];
+    db.queryStream = async (sql: string, emit: (row: any[]) => void) => {
+      if (!sql.includes('children, data FROM labels')) return;
+      emit([root, 'Domain', '', '', '', 'Tech-0', [group], '{"source":"catalog"}']);
+      emit([group, 'Group', '', '', '', 'Tech-1', [project], '{"code":"01","internal":{"limit":5}}']);
+      emit([project, 'Example', '', '', '', 'Project', [], data]);
+      emit([':divisions/AD', 'Andorra', '', '', '', 'Division-0', [],
+        '{"alpha2":"AD","includes":["Andorra"],"developers":[{"count":1}]}']);
+    };
+    const read = (id: string) => JSON.parse(readFileSync(join(dir, id.slice(1), 'meta.json'), 'utf8'));
+    await task.callback('manual', ['--labels-only']);
+    const domain = read(root);
+    assert.deepStrictEqual(domain.meta, { source: 'catalog' });
+    assert.deepStrictEqual(domain.children[0].meta, { code: '01' });
+    assert.deepStrictEqual(domain.children[0].children[0].meta, catalog);
+    assert.deepStrictEqual(read(project).meta, catalog);
+    assert.deepStrictEqual(read(':divisions/AD').meta, { alpha2: 'AD' });
+
+    data = JSON.stringify(settings);
+    await task.callback('manual', ['--labels-only']);
+    assert(!('meta' in read(project)));
+    assert(!('meta' in read(root).children[0].children[0]));
+  });
+
+  it('omits empty, invalid and non-object label metadata', () => {
+    for (const data of ['', '{}', '{', 'null', 'false', '42', '"text"', '["value"]']) {
+      assert.strictEqual(parsePublicLabelMeta(data), undefined);
+    }
+  });
+
   for (const [kind, child, reason] of [
     ['missing', ':projects/unknown', /missing|unknown|not found/i],
     ['cyclic', ':technology/root', /cycl/i],
@@ -153,7 +190,7 @@ describe('Monthly label export', () => {
     it(`rejects a ${kind} child reference before publishing metadata`, async () => {
       db.query = async () => [];
       db.queryStream = async (sql: string, emit: (row: any[]) => void) => {
-        if (sql.includes('children FROM labels')) emit([':technology/root', 'Root', '', '', '', 'Tech-0', [child]]);
+        if (sql.includes('children, data FROM labels')) emit([':technology/root', 'Root', '', '', '', 'Tech-0', [child]]);
       };
       await assert.rejects(task.callback('manual', ['--labels-only']), reason);
     });

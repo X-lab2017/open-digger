@@ -1,0 +1,49 @@
+name: OKX
+name_zh: 欧易
+description: OKX publishes client libraries and tools for its trading services. The repositories include okx/js-wallet-sdk.
+description_zh: OKX 发布供交易服务使用的客户端和工具，相关仓库包括 okx/js-wallet-sdk。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bip32
+      - bip39
+      - blake2b
+      - blake2s
+      - bls12-381-pairing
+      - ecdsa
+      - ecdsa-secp256k1
+      - ed25519
+      - fri
+      - hmac
+      - keccak-256
+      - merkle-tree
+      - plonk
+      - poseidon
+      - rfc6979
+      - ripemd-160
+      - sha-256
+      - stark
+    cbom_project: okx
+    evidence:
+      - declaration
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 684997986
+          name: okx/js-wallet-sdk
+        - id: 667304220
+          name: okx/go-wallet-sdk
+        - id: 607647307
+          name: okx/threshold-lib
+        - id: 578015154
+          name: okx/proof-of-reserves
+        - id: 833925684
+          name: okx/proof-of-reserves-v2
+        - id: 921459804
+          name: okx/okx-dex-sdk
+        - id: 666386995
+          name: okx/AccountAbstraction

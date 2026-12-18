@@ -1,0 +1,21 @@
+name: deBridge
+description: deBridge coordinates asset transfers between networks. The repositories include debridge-finance/debridge-contracts-v1.
+description_zh: deBridge 协调不同网络之间的资产转移，相关仓库包括 debridge-finance/debridge-contracts-v1。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+    cbom_project: debridge
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 359559777
+          name: debridge-finance/debridge-contracts-v1
+        - id: 511161034
+          name: debridge-finance/hardhat-debridge

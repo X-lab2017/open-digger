@@ -1,0 +1,19 @@
+name: KeePassXC
+description: KeePassXC manages credentials in encrypted local databases.
+description_zh: KeePassXC 通过加密的本地数据库管理登录凭据。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - argon2
+      - chacha20
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 22534815
+          name: keepassxreboot

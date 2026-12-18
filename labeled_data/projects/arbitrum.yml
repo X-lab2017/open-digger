@@ -1,0 +1,35 @@
+name: Arbitrum
+description: Arbitrum uses Nitro to execute transactions and settle rollup state on Ethereum.
+description_zh: Arbitrum 通过 Nitro 执行交易并在以太坊上结算 Rollup 状态。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bls12-381-pairing
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - hmac
+      - keccak-256
+      - keccak-f1600
+      - kzg
+      - merkle-tree
+      - sha-256
+    cbom_project: arbitrum
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 410897288
+          name: OffchainLabs/nitro
+        - id: 665178789
+          name: OffchainLabs/stylus-sdk-rs
+        - id: 523662491
+          name: OffchainLabs/token-bridge-contracts
+        - id: 637266749
+          name: OffchainLabs/nitro-contracts
+        - id: 469667543
+          name: OffchainLabs/arbitrum-sdk

@@ -1,0 +1,40 @@
+name: Spruce
+description: Spruce provides infrastructure and tools for blockchain applications. The repositories include spruceid/ssi.
+description_zh: Spruce 为区块链应用提供基础设施和工具，相关仓库包括 spruceid/ssi。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - bip32
+      - blake2b
+      - blake2s
+      - bls12-381-pairing
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ecies
+      - ed25519
+      - hkdf
+      - hmac
+      - keccak-256
+      - kzg
+      - ripemd-160
+      - rsa
+      - sha-256
+      - sha-512
+      - x25519
+    cbom_project: spruce
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 285008103
+          name: spruceid/ssi
+        - id: 870738438
+          name: spruceid/sprucekit-mobile
+        - id: 1040281914
+          name: spruceid/opencred-dc-api

@@ -1,0 +1,25 @@
+name: Morpho Blue
+description: Morpho Blue provides smart contracts for decentralized financial services. The repositories include morpho-org/morpho-blue.
+description_zh: Morpho Blue 提供去中心化金融服务的智能合约，相关仓库包括 morpho-org/morpho-blue。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - keccak-256
+      - sha-256
+    cbom_project: morpho-blue
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 658054230
+          name: morpho-org/morpho-blue
+        - id: 687042890
+          name: morpho-org/metamorpho
+        - id: 829304716
+          name: morpho-org/sdks

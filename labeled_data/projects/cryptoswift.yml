@@ -1,0 +1,21 @@
+name: CryptoSwift
+description: CryptoSwift implements ciphers and message authentication in Swift.
+description_zh: CryptoSwift 用 Swift 实现加密和消息认证算法。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - chacha20
+      - hmac
+      - sha-256
+      - sha3-256
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 21535619
+          name: krzyzanowskim/CryptoSwift

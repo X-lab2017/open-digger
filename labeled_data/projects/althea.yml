@@ -1,0 +1,29 @@
+name: Althea
+description: Althea provides software for operating a blockchain in the Cosmos ecosystem. The repositories include AltheaFoundation/althea-L1.
+description_zh: Althea 提供 Cosmos 生态的区块链运行软件，相关仓库包括 AltheaFoundation/althea-L1。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bip39
+      - chacha20-poly1305
+      - ecdsa-secp256k1
+      - ed25519
+      - hkdf
+      - keccak-256
+      - ripemd-160
+      - sha-256
+      - sr25519
+      - x25519
+    cbom_project: althea
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 195728363
+          name: AltheaFoundation/althea-L1
+        - id: 1143361818
+          name: AltheaFoundation/cometbft

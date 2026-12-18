@@ -1,0 +1,26 @@
+name: Rosen Bridge
+description: Rosen Bridge coordinates asset transfers between networks. The repositories include rosen-bridge/contract.
+description_zh: Rosen Bridge 协调不同网络之间的资产转移，相关仓库包括 rosen-bridge/contract。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bip32
+      - blake2b
+      - frost
+      - merkle-tree
+      - sha-256
+    cbom_project: rosen-bridge
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 526908199
+          name: rosen-bridge/contract
+        - id: 798228949
+          name: rosen-bridge/rosen-sdk
+        - id: 525691357
+          name: rosen-bridge/guard-service

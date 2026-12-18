@@ -1,0 +1,85 @@
+name: Other base networks
+name_zh: 其他基础网络
+description: Base protocols, distributed computation and decentralized storage networks.
+description_zh: 基础协议、分布式计算与去中心化存储网络。
+type: Tech-2
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - argon2
+      - bip32
+      - bip340
+      - bip39
+      - blake2b
+      - blake2b-256
+      - blake2s
+      - blake3
+      - bls12-381-pairing
+      - bls12-381-signature
+      - bn254-pairing
+      - bulletproofs
+      - chacha20-poly1305
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ecies
+      - ed25519
+      - edwards25519
+      - elgamal
+      - falcon
+      - fri
+      - frost
+      - groth16
+      - hkdf
+      - hmac
+      - keccak-256
+      - keccak-f1600
+      - kzg
+      - merkle-tree
+      - mimc
+      - ml-dsa-65
+      - pbkdf2
+      - plonk
+      - poseidon
+      - poseidon2
+      - redjubjub
+      - rfc6979
+      - ripemd-160
+      - ristretto255
+      - rsa
+      - scrypt
+      - sha-256
+      - sha-512
+      - sha3-256
+      - slh-dsa
+      - sr25519
+      - stark
+      - sumcheck
+      - x25519
+data:
+  labels:
+    - ':companies/mysten_labs/sui'
+    - ':projects/algorand'
+    - ':projects/aptos'
+    - ':projects/axiome'
+    - ':projects/cardano'
+    - ':projects/filecoin'
+    - ':projects/flow'
+    - ':projects/hedera'
+    - ':projects/internet_computer'
+    - ':projects/iota'
+    - ':projects/kadena'
+    - ':projects/luxa'
+    - ':projects/multiversx'
+    - ':projects/near'
+    - ':projects/pocket_network'
+    - ':projects/polkadot'
+    - ':projects/qie'
+    - ':projects/shido'
+    - ':projects/solana'
+    - ':projects/stacks'
+    - ':projects/tac'
+    - ':projects/tezos'
+    - ':projects/ton'
+    - ':projects/tron'

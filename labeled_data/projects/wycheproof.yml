@@ -1,0 +1,20 @@
+name: Wycheproof
+description: Wycheproof provides cryptographic test vectors for checking implementations.
+description_zh: Wycheproof 提供用于检验密码算法实现的测试向量。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes-gcm
+      - ecdsa
+      - ed25519
+      - rsa
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 73226302
+          name: C2SP/wycheproof

@@ -1,0 +1,21 @@
+name: PyCA cryptography
+description: PyCA cryptography provides Python APIs for cryptographic primitives and X.509 certificates.
+description_zh: PyCA cryptography 为 Python 提供密码原语和 X.509 证书接口。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes-gcm
+      - ed25519
+      - hkdf
+      - rsa
+      - x25519
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 11939484
+          name: pyca/cryptography

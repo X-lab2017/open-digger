@@ -1,0 +1,31 @@
+name: Hardhat
+description: Hardhat provides infrastructure and tools for blockchain applications. The repositories include NomicFoundation/hardhat.
+description_zh: Hardhat 为区块链应用提供基础设施和工具，相关仓库包括 NomicFoundation/hardhat。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - bip32
+      - bip39
+      - blake2b
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - hmac
+      - keccak-256
+      - kzg
+      - ripemd-160
+      - scrypt
+      - sha-256
+      - sha3-256
+    cbom_project: hardhat
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 38917137
+          name: NomicFoundation

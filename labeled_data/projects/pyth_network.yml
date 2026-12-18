@@ -1,0 +1,26 @@
+name: Pyth Network
+description: Pyth Network delivers market prices to smart contracts through an oracle network.
+description_zh: Pyth Network 通过预言机网络向智能合约提供市场价格。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bip32
+      - ecdsa-secp256k1
+      - ed25519
+      - keccak-256
+      - merkle-tree
+      - sha-256
+      - sha3-256
+    cbom_project: pyth-network
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 425803244
+          name: pyth-network/pyth-crosschain
+        - id: 1173565731
+          name: pyth-network/pyth-lazer-public

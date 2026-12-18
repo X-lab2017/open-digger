@@ -1,0 +1,44 @@
+name: Polkadot
+name_zh: 波卡
+description: Polkadot coordinates consensus and messaging across connected parachains.
+description_zh: Polkadot 协调平行链之间的共识与消息传递。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - bip39
+      - blake2b
+      - bls12-381-pairing
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ecies
+      - ed25519
+      - hkdf
+      - hmac
+      - keccak-256
+      - merkle-tree
+      - pbkdf2
+      - rfc6979
+      - ripemd-160
+      - sha-256
+      - sha-512
+      - sr25519
+      - x25519
+    cbom_project: polkadot
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 674559306
+          name: paritytech/polkadot-sdk
+        - id: 241884669
+          name: paritytech/smoldot
+        - id: 138737291
+          name: paritytech/finality-grandpa
+        - id: 237876143
+          name: paritytech/parity-bridges-common

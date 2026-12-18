@@ -1,0 +1,39 @@
+name: Trust Wallet
+description: Trust Wallet provides wallet software for managing digital assets and authorizing transactions. The repositories include trustwallet/wallet-core.
+description_zh: Trust Wallet 提供用于管理数字资产和授权交易的钱包软件，相关仓库包括 trustwallet/wallet-core。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - bip32
+      - bip39
+      - blake2b
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - hmac
+      - hmac-drbg
+      - keccak-256
+      - merkle-tree
+      - pbkdf2
+      - rfc6979
+      - ripemd-160
+      - scrypt
+      - sha-256
+      - sha-512
+      - sha3-256
+      - sr25519
+      - x25519
+    cbom_project: trust-wallet
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 170738310
+          name: trustwallet/wallet-core
+        - id: 1172105371
+          name: trustwallet/trust-connect-sdk

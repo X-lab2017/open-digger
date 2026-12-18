@@ -6,6 +6,7 @@ data:
     - foundationdb
     - mlx
     - swift
+    - swift_homomorphic_encryption
   platforms:
     - name: GitHub
       type: Code Hosting

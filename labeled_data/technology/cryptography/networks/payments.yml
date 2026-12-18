@@ -1,0 +1,59 @@
+name: Payment networks
+name_zh: 支付网络
+description: Ledgers designed for payments and settlement.
+description_zh: 面向支付和结算的账本。
+type: Tech-2
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - argon2
+      - bip32
+      - bip340
+      - bip39
+      - blake2b
+      - blake3
+      - bls12-381-pairing
+      - bn254-pairing
+      - bulletproofs
+      - chacha20-poly1305
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ecies
+      - ed25519
+      - falcon
+      - groth16
+      - hkdf
+      - hmac
+      - keccak-256
+      - keccak-f1600
+      - kzg
+      - md5
+      - merkle-tree
+      - ml-kem
+      - pbkdf2
+      - plonk
+      - poseidon
+      - poseidon2
+      - redjubjub
+      - rfc6979
+      - ripemd-160
+      - rsa
+      - scrypt
+      - sha-1
+      - sha-256
+      - sha-512
+      - sha3-256
+      - sinsemilla
+      - slh-dsa
+      - x25519
+data:
+  labels:
+    - ':projects/bitcoin'
+    - ':projects/dash'
+    - ':projects/dogecoin'
+    - ':projects/kaspa'
+    - ':projects/litecoin'
+    - ':projects/mixin'
+    - ':projects/stellar'
+    - ':projects/xrp_ledger'

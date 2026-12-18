@@ -1,0 +1,19 @@
+name: Semaphore
+description: Semaphore lets participants prove group membership without revealing their identity.
+description_zh: Semaphore 允许参与者在隐藏身份的同时证明群组成员资格。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - groth16
+      - merkle-tree
+      - poseidon
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 179699830
+          name: semaphore-protocol/semaphore

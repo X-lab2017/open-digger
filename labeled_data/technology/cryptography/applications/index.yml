@@ -1,0 +1,54 @@
+name: Financial protocols and tooling
+name_zh: 金融协议与开发工具
+description: Applications of cryptography in trading, finance and developer infrastructure.
+description_zh: 密码学在交易、金融及开发基础设施中的应用。
+type: Tech-1
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - argon2
+      - bip32
+      - bip340
+      - bip39
+      - blake2b
+      - blake2s
+      - blake3
+      - bls12-381-pairing
+      - bn254-pairing
+      - chacha20-poly1305
+      - ecdsa
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ecies
+      - ed25519
+      - edwards25519
+      - fri
+      - groth16
+      - hkdf
+      - hmac
+      - keccak-256
+      - kzg
+      - merkle-tree
+      - mimc
+      - ml-kem
+      - pbkdf2
+      - plonk
+      - poseidon
+      - rfc6979
+      - ripemd-160
+      - rsa
+      - scrypt
+      - sha-256
+      - sha-512
+      - sha3-256
+      - sr25519
+      - stark
+      - x25519
+data:
+  labels:
+    - exchanges
+    - defi
+    - staking
+    - tooling

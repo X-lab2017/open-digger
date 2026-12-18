@@ -1,0 +1,35 @@
+name: Cronos zkEVM
+description: Cronos zkEVM uses validity proofs to verify batches of transactions. The repositories include cronos-labs/cronos-zkevm.
+description_zh: Cronos zkEVM 使用有效性证明验证成批交易，相关仓库包括 cronos-labs/cronos-zkevm。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bip39
+      - blake2b
+      - blake2s
+      - bls12-381-pairing
+      - bn254-pairing
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - fri
+      - keccak-256
+      - kzg
+      - merkle-tree
+      - plonk
+      - poseidon
+      - poseidon2
+      - ripemd-160
+      - sha-256
+      - sr25519
+    cbom_project: cronos-zkevm
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 645186326
+          name: cronos-labs/cronos-zkevm

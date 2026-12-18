@@ -1,0 +1,20 @@
+name: Uniswap V4
+description: Uniswap V4 supports programmable hooks for liquidity pools and token swaps.
+description_zh: Uniswap V4 通过可编程钩子扩展流动性池和代币兑换功能。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - keccak-256
+    cbom_project: uniswap-v4
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 424697566
+          name: Uniswap/v4-core
+        - id: 492783228
+          name: Uniswap/v4-periphery

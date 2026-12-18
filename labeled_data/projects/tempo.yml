@@ -1,0 +1,41 @@
+name: Tempo
+description: Tempo supports smart contracts in an Ethereum-compatible execution environment. The repositories include tempoxyz/tempo.
+description_zh: Tempo 支持在以太坊兼容环境中执行智能合约，相关仓库包括 tempoxyz/tempo。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - bip32
+      - bip39
+      - blake3
+      - bls12-381-pairing
+      - chacha20-poly1305
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ecies
+      - ed25519
+      - hkdf
+      - hmac
+      - keccak-256
+      - kzg
+      - rsa
+      - scrypt
+      - sha-256
+    cbom_project: tempo
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 994992847
+          name: tempoxyz/tempo
+        - id: 1141417139
+          name: tempoxyz/mpp-rs
+        - id: 1087223275
+          name: tempoxyz/tempo-std
+        - id: 1191056006
+          name: tempoxyz/bridgerton

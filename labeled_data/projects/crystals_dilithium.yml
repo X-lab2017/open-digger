@@ -1,0 +1,17 @@
+name: CRYSTALS-Dilithium
+description: CRYSTALS-Dilithium provides the reference code for the lattice-based Dilithium signature submission.
+description_zh: CRYSTALS-Dilithium 提供基于格的 Dilithium 签名方案的参考代码。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - dilithium
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 111993521
+          name: pq-crystals/dilithium

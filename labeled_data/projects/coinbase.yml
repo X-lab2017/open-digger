@@ -1,0 +1,51 @@
+name: Coinbase
+description: Coinbase publishes multiparty cryptography libraries and wallet development tools.
+description_zh: Coinbase 发布多方密码库和钱包开发工具。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - bip32
+      - bip340
+      - blake2b
+      - blake2s
+      - bn254-pairing
+      - ecdsa
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ecies
+      - ed25519
+      - edwards25519
+      - hkdf
+      - hmac
+      - keccak-256
+      - ml-kem
+      - rfc6979
+      - ripemd-160
+      - rsa
+      - sha-256
+      - sha-512
+      - sha3-256
+    cbom_project: coinbase
+    evidence:
+      - declaration
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 726094728
+          name: coinbase/cb-mpc
+        - id: 424027493
+          name: coinbase/kryptology
+        - id: 184357431
+          name: coinbase/coinbase-wallet-sdk
+        - id: 763829389
+          name: coinbase/smart-wallet
+        - id: 964133781
+          name: coinbase/cdp-sdk
+        - id: 881569514
+          name: coinbase/agentkit

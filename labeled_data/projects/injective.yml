@@ -1,0 +1,27 @@
+name: Injective
+description: Injective provides software for operating a blockchain in the Cosmos ecosystem. The repositories include InjectiveFoundation/injective-core.
+description_zh: Injective 提供 Cosmos 生态的区块链运行软件，相关仓库包括 InjectiveFoundation/injective-core。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bip32
+      - bip39
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - keccak-256
+      - ripemd-160
+      - sha-256
+    cbom_project: injective
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 567645988
+          name: InjectiveFoundation/injective-core
+        - id: 216141966
+          name: InjectiveLabs/injective-ts

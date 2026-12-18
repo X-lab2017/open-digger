@@ -1,0 +1,20 @@
+name: GmSSL
+description: GmSSL implements Chinese cryptographic standards for signing, encryption and secure communication.
+description_zh: GmSSL 实现用于签名、加密和安全通信的国密算法。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - sm2
+      - sm3
+      - sm4
+      - sm9
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 27359183
+          name: guanzhi/GmSSL

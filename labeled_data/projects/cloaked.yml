@@ -1,0 +1,38 @@
+name: Cloaked
+description: Cloaked uses programmable accounts to control how transactions are authorized. The repositories include cloakedxyz/account.
+description_zh: Cloaked 通过可编程账户控制交易授权方式，相关仓库包括 cloakedxyz/account。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - bip32
+      - bip39
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - keccak-256
+      - merkle-tree
+      - pbkdf2
+      - poseidon
+      - poseidon2
+      - sha-256
+    cbom_project: cloaked
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1304078418
+          name: cloakedxyz/account
+        - id: 1188187204
+          name: cloakedxyz/clkd-privacy-pools
+        - id: 1149005360
+          name: cloakedxyz/clkd-recovery
+        - id: 1098528242
+          name: cloakedxyz/clkd-stealth
+        - id: 1395763483
+          name: cloakedxyz/clkd-puddle

@@ -1,0 +1,19 @@
+name: Lattigo
+description: Lattigo implements lattice-based homomorphic encryption and multiparty protocols in Go.
+description_zh: Lattigo 用 Go 实现基于格的同态加密与多方协议。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bfv
+      - bgv
+      - ckks
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 201955121
+          name: tuneinsight/lattigo

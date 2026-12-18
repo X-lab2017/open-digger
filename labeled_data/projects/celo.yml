@@ -1,0 +1,45 @@
+name: Celo
+description: Celo provides a separate execution layer for blockchain transactions. The repositories include celo-org/celo-blockchain.
+description_zh: Celo 为区块链交易提供独立的执行层，相关仓库包括 celo-org/celo-blockchain。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - bip32
+      - bip39
+      - blake2b
+      - blake2s
+      - bls12-381-pairing
+      - bn254-pairing
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ecies
+      - ed25519
+      - hkdf
+      - hmac
+      - keccak-256
+      - pbkdf2
+      - rfc6979
+      - ripemd-160
+      - scrypt
+      - sha-256
+      - sha-512
+      - sha3-256
+    cbom_project: celo
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 126412552
+          name: celo-org/celo-blockchain
+        - id: 197642503
+          name: celo-org/celo-monorepo
+        - id: 246558194
+          name: celo-org/celo-threshold-bls-rs
+        - id: 721652376
+          name: celo-org/developer-tooling

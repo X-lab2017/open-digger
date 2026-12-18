@@ -1,0 +1,20 @@
+name: Crypto++
+description: Crypto++ offers C++ implementations of ciphers, hashes and public-key schemes.
+description_zh: Crypto++ 提供分组密码、哈希和公钥算法的 C++ 实现。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - ecdsa
+      - rsa
+      - sha-256
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 36832736
+          name: weidai11/cryptopp

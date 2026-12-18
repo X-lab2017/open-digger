@@ -1,0 +1,56 @@
+name: Infrastructure and tooling
+name_zh: 基础设施与开发工具
+description: Developer frameworks, data services and infrastructure clients.
+description_zh: 开发框架、数据服务及基础设施客户端。
+type: Tech-2
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - bip32
+      - bip39
+      - blake2b
+      - blake2s
+      - blake3
+      - bls12-381-pairing
+      - bn254-pairing
+      - chacha20-poly1305
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ecies
+      - ed25519
+      - groth16
+      - hkdf
+      - hmac
+      - keccak-256
+      - kzg
+      - merkle-tree
+      - ripemd-160
+      - rsa
+      - scrypt
+      - sha-256
+      - sha-512
+      - sha3-256
+      - sr25519
+      - x25519
+data:
+  labels:
+    - ':companies/paradigm/foundry'
+    - ':projects/alchemy'
+    - ':projects/altlayer'
+    - ':projects/celestia'
+    - ':projects/ceramic_network'
+    - ':projects/code_423n4'
+    - ':projects/figment'
+    - ':projects/flashbots'
+    - ':projects/hardhat'
+    - ':projects/lit_protocol'
+    - ':projects/livepeer'
+    - ':projects/mywish'
+    - ':projects/pyth_network'
+    - ':projects/sentio_xyz'
+    - ':projects/spruce'
+    - ':projects/streaming_fast'
+    - ':projects/the_graph'
+    - ':projects/xp_network'

@@ -1,0 +1,41 @@
+name: Kaspa
+description: Kaspa processes transfers on a peer-to-peer payment network. The repositories include kaspanet/rusty-kaspa.
+description_zh: Kaspa 处理点对点支付网络中的转账，相关仓库包括 kaspanet/rusty-kaspa。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - argon2
+      - bip32
+      - bip340
+      - bip39
+      - blake2b
+      - blake3
+      - bn254-pairing
+      - chacha20-poly1305
+      - ecdsa-secp256k1
+      - groth16
+      - hmac
+      - keccak-256
+      - merkle-tree
+      - pbkdf2
+      - poseidon
+      - poseidon2
+      - ripemd-160
+      - sha-256
+      - sha-512
+    cbom_project: kaspa
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 514979191
+          name: kaspanet/rusty-kaspa
+        - id: 135978888
+          name: kaspanet/kaspad
+        - id: 1137609991
+          name: kaspanet/kaspa-python-sdk

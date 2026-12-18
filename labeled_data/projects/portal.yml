@@ -1,0 +1,27 @@
+name: Wormhole Portal
+description: Wormhole Portal relays messages between blockchain networks. The repositories include wormhole-foundation/wormhole.
+description_zh: Wormhole Portal 在不同区块链网络之间传递消息，相关仓库包括 wormhole-foundation/wormhole。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - ed25519
+      - keccak-256
+      - sha-256
+      - sha-512
+      - sha3-256
+    cbom_project: portal
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 282684311
+          name: wormhole-foundation/wormhole
+        - id: 653234967
+          name: wormhole-foundation/wormhole-solidity-sdk
+        - id: 905846153
+          name: wormhole-foundation/queries-staking

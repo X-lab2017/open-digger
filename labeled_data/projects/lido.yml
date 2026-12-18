@@ -1,0 +1,30 @@
+name: Lido
+description: Lido supports asset staking or validator coordination. The repositories include lidofinance/core.
+description_zh: Lido 提供质押服务或验证者协作工具，相关仓库包括 lidofinance/core。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bls12-381-pairing
+      - ecdsa-secp256k1
+      - keccak-256
+      - merkle-tree
+      - sha-256
+    cbom_project: lido
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 280159108
+          name: lidofinance/core
+        - id: 631200841
+          name: lidofinance/diffyscan
+        - id: 671813316
+          name: lidofinance/lido-ethereum-sdk
+        - id: 557286628
+          name: lidofinance/reef-knot
+        - id: 742469972
+          name: lidofinance/dual-governance

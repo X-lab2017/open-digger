@@ -1,0 +1,18 @@
+name: Spartan
+description: Spartan implements succinct zero-knowledge proofs without a trusted setup.
+description_zh: Spartan 实现无需可信设置的简洁零知识证明。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - spartan
+      - sumcheck
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 228483989
+          name: microsoft/Spartan

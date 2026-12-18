@@ -1,0 +1,31 @@
+name: Polygon zkEVM
+description: Polygon zkEVM uses validity proofs to verify batches of transactions. The repositories include 0xPolygon/zkevm-node.
+description_zh: Polygon zkEVM 使用有效性证明验证成批交易，相关仓库包括 0xPolygon/zkevm-node。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - blake2b
+      - bls12-381-pairing
+      - bn254-pairing
+      - ecdsa-secp256k1
+      - keccak-256
+      - kzg
+      - merkle-tree
+      - poseidon
+      - ripemd-160
+      - sha-256
+    cbom_project: polygon-zkevm
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 426316612
+          name: 0xPolygon/zkevm-node
+        - id: 455526827
+          name: 0xPolygon/zkevm-bridge-service
+        - id: 775429429
+          name: 0xPolygon/cdk-contracts-tooling

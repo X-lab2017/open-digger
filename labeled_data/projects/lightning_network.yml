@@ -1,0 +1,30 @@
+name: Lightning Network
+description: Lightning Network routes Bitcoin payments through off-chain payment channels.
+description_zh: Lightning Network 通过链下支付通道路由比特币付款。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bip32
+      - chacha20-poly1305
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - hkdf
+      - hmac
+      - merkle-tree
+      - ripemd-160
+      - scrypt
+      - sha-256
+    cbom_project: lightning-network
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 49765480
+          name: lightningnetwork/lnd
+        - id: 49765768
+          name: lightningnetwork/lightning-onion

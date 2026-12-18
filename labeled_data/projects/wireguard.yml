@@ -1,0 +1,19 @@
+name: WireGuard
+description: WireGuard uses a compact authenticated key exchange to protect VPN traffic.
+description_zh: WireGuard 通过认证密钥交换保护虚拟专用网流量。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - blake2s
+      - chacha20-poly1305
+      - x25519
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 13991055
+          name: WireGuard

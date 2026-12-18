@@ -1,0 +1,37 @@
+name: Mantle
+description: Mantle provides a separate execution layer for blockchain transactions. The repositories include mantlenetworkio/mantle.
+description_zh: Mantle 为区块链交易提供独立的执行层，相关仓库包括 mantlenetworkio/mantle。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - bip32
+      - bip39
+      - blake2b
+      - bn254-pairing
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ecies
+      - hmac
+      - keccak-256
+      - kzg
+      - merkle-tree
+      - pbkdf2
+      - ripemd-160
+      - scrypt
+      - sha-256
+      - sha-512
+    cbom_project: mantle
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 521462910
+          name: mantlenetworkio/mantle
+        - id: 637690003
+          name: mantlenetworkio/mantle-token-contracts

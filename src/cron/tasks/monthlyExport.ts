@@ -15,7 +15,7 @@ import { getLogger } from '../../utils';
 import getConfig from '../../config';
 import { EOL } from 'os';
 import { LabelUtil } from '../../labelDataUtils';
-import { buildLabelChildren, LabelRow, MonthlyOpenrank } from '../labelChildren';
+import { buildLabelChildren, LabelRow, MonthlyOpenrank, parsePublicLabelMeta } from '../labelChildren';
 
 const task: Task = {
   cron: '0 0 5 * *',
@@ -339,18 +339,19 @@ const task: Task = {
       // without adding them to the costly monthly time-series queries.
       const rows = new Map<string, LabelRow>();
       const owners = new Map<string, string>();
-      const labelDataSql = 'SELECT id, name, name_zh, description, description_zh, type, children FROM labels';
+      const labelDataSql = 'SELECT id, name, name_zh, description, description_zh, type, children, data FROM labels';
       let labelCount = 0;
       await queryStream(labelDataSql, row => {
-        const [id, name, name_zh, description, description_zh, type, children] = row;
-        rows.set(id, { id, name, name_zh, description, description_zh, type, children });
+        const [id, name, name_zh, description, description_zh, type, children, data] = row;
+        const meta = parsePublicLabelMeta(data);
+        rows.set(id, { id, name, name_zh, description, description_zh, type, children, meta });
         if (!labels.includes(type)) return;
         labelCount++;
         const dir = join(exportBasePath, id.substring(1));
         mkdirSync(dir, { recursive: true });
         updateMetaData(join(dir, 'meta.json'), {
           type: 'label', updatedAt: Date.now(), labels: [], repos: [], contributions: [],
-          id, name, name_zh, description, description_zh, label_type: type,
+          id, name, name_zh, description, description_zh, label_type: type, meta,
         }, true);
       });
 

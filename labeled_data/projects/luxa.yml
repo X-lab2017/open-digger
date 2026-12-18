@@ -1,0 +1,21 @@
+name: Luxa
+description: Luxa provides software for processing and validating distributed ledger updates. The repositories include luxaecosystem/luxa-chain.
+description_zh: Luxa 提供处理和验证分布式账本更新的软件，相关仓库包括 luxaecosystem/luxa-chain。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - ed25519
+    cbom_project: luxa
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1409494251
+          name: luxaecosystem/luxa-chain
+        - id: 1441266228
+          name: luxaecosystem/luxa-lang

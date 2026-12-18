@@ -1,0 +1,25 @@
+name: Gasp
+description: Gasp coordinates asset transfers between networks. The repositories include gasp-xyz/gasp-monorepo.
+description_zh: Gasp 协调不同网络之间的资产转移，相关仓库包括 gasp-xyz/gasp-monorepo。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - bn254-pairing
+      - ecdsa-secp256k1
+      - keccak-256
+      - merkle-tree
+      - pbkdf2
+      - scrypt
+      - sr25519
+    cbom_project: gasp
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 716998844
+          name: gasp-xyz/gasp-monorepo

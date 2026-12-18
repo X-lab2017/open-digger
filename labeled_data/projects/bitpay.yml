@@ -1,0 +1,28 @@
+name: BitPay
+description: BitPay provides wallet software for managing digital assets and authorizing transactions. The repositories include bitpay/wallet.
+description_zh: BitPay 提供用于管理数字资产和授权交易的钱包软件，相关仓库包括 bitpay/wallet。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - hmac
+      - merkle-tree
+      - ripemd-160
+      - sha-256
+    cbom_project: bitpay
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 18141084
+          name: bitpay/wallet
+        - id: 257546973
+          name: bitpay/nodejs-bitpay-client
+        - id: 30316427
+          name: bitpay/bitcore-node
+        - id: 22446353
+          name: bitpay/csharp-bitpay-client

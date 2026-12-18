@@ -1,0 +1,20 @@
+name: Kelp
+description: Kelp supports asset staking or validator coordination. The repositories include Kelp-DAO/LRT-rsETH.
+description_zh: Kelp 提供质押服务或验证者协作工具，相关仓库包括 Kelp-DAO/LRT-rsETH。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+      - merkle-tree
+    cbom_project: kelp
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 754732175
+          name: Kelp-DAO/LRT-rsETH

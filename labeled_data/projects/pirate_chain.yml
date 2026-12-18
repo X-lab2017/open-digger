@@ -1,0 +1,44 @@
+name: Pirate Chain
+description: Pirate Chain supports private transfers on a distributed ledger. The repositories include PirateNetwork/pirate.
+description_zh: Pirate Chain 支持在分布式账本上进行隐私转账，相关仓库包括 PirateNetwork/pirate。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - argon2
+      - bip32
+      - bip39
+      - blake2b
+      - blake2s
+      - bls12-381-pairing
+      - chacha20-poly1305
+      - ecdsa-secp256k1
+      - ecies
+      - ed25519
+      - groth16
+      - hmac
+      - keccak-f1600
+      - merkle-tree
+      - pbkdf2
+      - redjubjub
+      - rfc6979
+      - ripemd-160
+      - rsa
+      - scrypt
+      - sha-256
+      - sha-512
+      - sha3-256
+    cbom_project: pirate-chain
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 214512403
+          name: PirateNetwork/pirate
+        - id: 1125871210
+          name: PirateNetwork/Stashi-Wallet

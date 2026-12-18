@@ -1,0 +1,21 @@
+name: Rocket Pool
+description: Rocket Pool supports asset staking or validator coordination. The repositories include rocket-pool/rocketpool.
+description_zh: Rocket Pool 提供质押服务或验证者协作工具，相关仓库包括 rocket-pool/rocketpool。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+      - merkle-tree
+      - sha-256
+    cbom_project: rocket-pool
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 91771548
+          name: rocket-pool/rocketpool

@@ -1,0 +1,29 @@
+name: Hyperlane
+description: Hyperlane relays messages between blockchain networks. The repositories include hyperlane-xyz/hyperlane-monorepo.
+description_zh: Hyperlane 在不同区块链网络之间传递消息，相关仓库包括 hyperlane-xyz/hyperlane-monorepo。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bip32
+      - bn254-pairing
+      - ecdsa-secp256k1
+      - ed25519
+      - keccak-256
+      - merkle-tree
+      - ripemd-160
+      - sha-256
+      - sr25519
+      - x25519
+    cbom_project: hyperlane
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 437973582
+          name: hyperlane-xyz/hyperlane-monorepo
+        - id: 929397974
+          name: hyperlane-xyz/superchain-xerc20

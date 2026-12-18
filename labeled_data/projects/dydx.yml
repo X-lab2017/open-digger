@@ -1,0 +1,25 @@
+name: dYdX
+description: dYdX provides software for operating a blockchain in the Cosmos ecosystem. The repositories include dydxprotocol/v4-chain.
+description_zh: dYdX 提供 Cosmos 生态的区块链运行软件，相关仓库包括 dydxprotocol/v4-chain。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bip32
+      - bip39
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - hmac
+      - ripemd-160
+      - sha-256
+    cbom_project: dydx
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 672075834
+          name: dydxprotocol/v4-chain

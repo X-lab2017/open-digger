@@ -1,0 +1,24 @@
+name: Agoric
+description: Agoric provides software for operating a blockchain in the Cosmos ecosystem. The repositories include Agoric/agoric-sdk.
+description_zh: Agoric 提供 Cosmos 生态的区块链运行软件，相关仓库包括 Agoric/agoric-sdk。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - ed25519
+      - keccak-256
+      - sha-256
+      - sha-512
+    cbom_project: agoric
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 219012610
+          name: Agoric/agoric-sdk
+        - id: 717179975
+          name: Agoric/dapp-offer-up

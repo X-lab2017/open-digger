@@ -1,0 +1,19 @@
+name: mldsa-native
+description: mldsa-native implements the FIPS 204 digital signature standard.
+description_zh: mldsa-native 实现 FIPS 204 规定的数字签名算法。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ml-dsa-44
+      - ml-dsa-65
+      - ml-dsa-87
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 927821804
+          name: pq-code-package/mldsa-native

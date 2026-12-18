@@ -1,0 +1,19 @@
+name: Axiome
+description: Axiome provides software for processing and validating distributed ledger updates. The repositories include axiome-pro/axm-node.
+description_zh: Axiome 提供处理和验证分布式账本更新的软件，相关仓库包括 axiome-pro/axm-node。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bip39
+      - ed25519
+    cbom_project: axiome
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 772624639
+          name: axiome-pro/axm-node

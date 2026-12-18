@@ -1,0 +1,39 @@
+name: Binance
+name_zh: 币安
+description: Binance publishes exchange API clients, signing examples and solvency proofs.
+description_zh: Binance 发布交易接口客户端、签名示例和偿付能力证明。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bn254-pairing
+      - ed25519
+      - groth16
+      - hmac
+      - merkle-tree
+      - poseidon
+      - rsa
+      - sha-256
+    cbom_project: binance
+    evidence:
+      - declaration
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 257171886
+          name: binance/binance-connector-python
+        - id: 261664036
+          name: binance/binance-connector-js
+        - id: 621815083
+          name: binance/binance-connector-go
+        - id: 574841721
+          name: binance/binance-connector-rust
+        - id: 270965996
+          name: binance/binance-signature-examples
+        - id: 596060119
+          name: binance/zkmerkle-proof-of-solvency
+        - id: 567246079
+          name: binance/asymmetric-key-generator

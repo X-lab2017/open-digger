@@ -1,0 +1,32 @@
+name: BitGo
+description: BitGo provides software for managing keys and signing transactions. The repositories include BitGo/BitGoJS.
+description_zh: BitGo 提供密钥管理和交易签名软件，相关仓库包括 BitGo/BitGoJS。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bip32
+      - ecdsa-secp256k1
+      - ed25519
+      - hmac
+      - keccak-256
+      - merkle-tree
+      - pbkdf2
+      - poseidon
+      - sha-256
+      - sha-512
+    cbom_project: bitgo
+    evidence:
+      - declaration
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 20121980
+          name: BitGo/BitGoJS
+        - id: 284779573
+          name: BitGo/eth-multisig-v4
+        - id: 120351084
+          name: BitGo/wallet-recovery-wizard

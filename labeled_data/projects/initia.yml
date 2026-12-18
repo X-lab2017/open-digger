@@ -1,0 +1,33 @@
+name: Initia
+description: Initia provides software for operating a blockchain in the Cosmos ecosystem. The repositories include initia-labs/initia.
+description_zh: Initia 提供 Cosmos 生态的区块链运行软件，相关仓库包括 initia-labs/initia。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bip32
+      - bip39
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ed25519
+      - hmac
+      - keccak-256
+      - merkle-tree
+      - ripemd-160
+      - sha-256
+    cbom_project: initia
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 703964262
+          name: initia-labs/initia
+        - id: 1060063733
+          name: initia-labs/CometKMS
+        - id: 564120689
+          name: initia-labs/initia.js
+        - id: 805510608
+          name: initia-labs/rapid-relayer

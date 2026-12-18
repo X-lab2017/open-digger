@@ -1,0 +1,24 @@
+name: Tornado Cash
+description: Tornado Cash uses cryptography to limit the data disclosed by users. The repositories include tornadocash/tornado-core.
+description_zh: Tornado Cash 使用密码技术限制用户信息披露范围，相关仓库包括 tornadocash/tornado-core。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bn254-pairing
+      - groth16
+      - keccak-256
+      - merkle-tree
+      - mimc
+      - pedersen-hash
+    cbom_project: tornado-cash
+    evidence:
+      - onchain
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 196010807
+          name: tornadocash/tornado-core

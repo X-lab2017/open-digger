@@ -1,0 +1,31 @@
+name: EigenCloud
+description: EigenCloud provides restaking contracts and a data availability service.
+description_zh: EigenCloud 提供再质押合约和数据可用性服务。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bn254-pairing
+      - ecdsa-secp256k1
+      - keccak-256
+      - kzg
+      - merkle-tree
+      - pbkdf2
+      - scrypt
+      - sha-256
+    cbom_project: eigencloud
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 620004347
+          name: Layr-Labs/eigenlayer-contracts
+        - id: 770187441
+          name: Layr-Labs/eigensdk-rs
+        - id: 1419687180
+          name: Layr-Labs/curvesma.sh
+        - id: 717976486
+          name: Layr-Labs/eigenda

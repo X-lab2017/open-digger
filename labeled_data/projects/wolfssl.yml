@@ -1,0 +1,19 @@
+name: wolfSSL
+description: wolfSSL provides a compact TLS implementation for embedded devices.
+description_zh: wolfSSL 为嵌入式设备提供轻量的 TLS 实现。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes-gcm
+      - chacha20-poly1305
+      - ecdsa
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 28928522
+          name: wolfSSL/wolfssl

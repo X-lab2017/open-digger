@@ -1,0 +1,17 @@
+name: mlkem-native
+description: mlkem-native implements the FIPS 203 key encapsulation mechanism in portable C and assembly.
+description_zh: mlkem-native 用 C 和汇编实现 FIPS 203 规定的密钥封装机制。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ml-kem
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 773826502
+          name: pq-code-package/mlkem-native

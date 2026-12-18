@@ -1,0 +1,37 @@
+name: Unstoppable Wallet
+description: Unstoppable Wallet provides wallet software for managing digital assets and authorizing transactions. The repositories include horizontalsystems/unstoppable-wallet-android.
+description_zh: Unstoppable Wallet 提供用于管理数字资产和授权交易的钱包软件，相关仓库包括 horizontalsystems/unstoppable-wallet-android。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - bip32
+      - bip39
+      - ecdsa-secp256k1
+      - ecies
+      - ed25519
+      - hmac
+      - keccak-256
+      - keccak-f1600
+      - pbkdf2
+      - ripemd-160
+      - scrypt
+      - sha-256
+      - sha-512
+    cbom_project: unstoppable-wallet
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 142825178
+          name: horizontalsystems/unstoppable-wallet-android
+        - id: 142568914
+          name: horizontalsystems/unstoppable-wallet-ios
+        - id: 152531605
+          name: horizontalsystems/ethereum-kit-android
+        - id: 543516423
+          name: horizontalsystems/HsCryptoKit.Swift

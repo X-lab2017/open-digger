@@ -1,0 +1,54 @@
+name: Privacy networks
+name_zh: 隐私网络
+description: Blockchains supporting confidential or shielded transactions.
+description_zh: 支持机密交易或屏蔽交易的区块链。
+type: Tech-2
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - argon2
+      - bip32
+      - bip340
+      - bip39
+      - blake2b
+      - blake2s
+      - bls12-381-pairing
+      - bn254-pairing
+      - bulletproofs
+      - bulletproofs-plus
+      - chacha20-poly1305
+      - clsag
+      - ecdsa-secp256k1
+      - ecies
+      - ed25519
+      - groth16
+      - hmac
+      - keccak-256
+      - keccak-f1600
+      - kzg
+      - merkle-tree
+      - pbkdf2
+      - pedersen-commitment
+      - plonk
+      - poseidon
+      - poseidon2
+      - redjubjub
+      - rfc6979
+      - ripemd-160
+      - rsa
+      - scrypt
+      - sha-256
+      - sha-512
+      - sha3-256
+      - sinsemilla
+      - sumcheck
+data:
+  labels:
+    - ':foundations/anoma/namada'
+    - ':projects/aleo'
+    - ':projects/grin'
+    - ':projects/monero'
+    - ':projects/pirate_chain'
+    - ':projects/zcash'

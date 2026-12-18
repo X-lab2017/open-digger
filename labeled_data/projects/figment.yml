@@ -1,0 +1,19 @@
+name: Figment
+description: Figment provides infrastructure and tools for blockchain applications. The repositories include figment-networks/cosmos-omnibus.
+description_zh: Figment 为区块链应用提供基础设施和工具，相关仓库包括 figment-networks/cosmos-omnibus。
+type: Project
+meta:
+  cryptography:
+    algorithms: []
+    cbom_project: figment
+    evidence:
+      - unconfirmed
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 507108061
+          name: figment-networks/cosmos-omnibus
+        - id: 402818833
+          name: figment-networks/figment-eth2-depositor

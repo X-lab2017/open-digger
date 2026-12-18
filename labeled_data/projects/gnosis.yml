@@ -1,0 +1,40 @@
+name: Gnosis
+description: Gnosis supports transfers and settlement across connected networks. The repositories include gnosischain/nethermind.
+description_zh: Gnosis 支持互联网络之间的转账与结算，相关仓库包括 gnosischain/nethermind。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - blake2b
+      - bls12-381-pairing
+      - bn254-pairing
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ecies
+      - ed25519
+      - hkdf
+      - hmac
+      - keccak-256
+      - kzg
+      - pbkdf2
+      - rfc6979
+      - ripemd-160
+      - scrypt
+      - sha-256
+      - sha-512
+    cbom_project: gnosis
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 501570322
+          name: gnosischain/nethermind
+        - id: 432450179
+          name: gnosischain/go-ethereum
+        - id: 1210439180
+          name: gnosischain/bridge-validator-e2e-test

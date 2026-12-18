@@ -1,0 +1,17 @@
+name: bls12_381
+description: bls12_381 implements BLS12-381 curve groups and pairings in Rust.
+description_zh: bls12_381 用 Rust 实现 BLS12-381 曲线群和配对运算。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - bls12-381-pairing
+    evidence:
+      - project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 169515439
+          name: zkcrypto/bls12_381

@@ -1,0 +1,22 @@
+name: XRPL EVM
+description: XRPL EVM supports smart contracts in an Ethereum-compatible execution environment. The repositories include xrplevm/node.
+description_zh: XRPL EVM 支持在以太坊兼容环境中执行智能合约，相关仓库包括 xrplevm/node。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - ed25519
+      - keccak-256
+    cbom_project: xrpl-evm
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 665542075
+          name: xrplevm/node
+        - id: 1480549179
+          name: xrplevm/xrplevm-cosmovisor

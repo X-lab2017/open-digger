@@ -1,0 +1,36 @@
+name: Sequence
+description: Sequence uses programmable accounts to control how transactions are authorized. The repositories include 0xsequence/wallet-contracts.
+description_zh: Sequence 通过可编程账户控制交易授权方式，相关仓库包括 0xsequence/wallet-contracts。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - bip32
+      - bip39
+      - bls12-381-pairing
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - hmac
+      - keccak-256
+      - kzg
+      - merkle-tree
+      - pbkdf2
+      - rfc6979
+      - ripemd-160
+      - scrypt
+      - sha-256
+    cbom_project: sequence
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 250056620
+          name: 0xsequence/wallet-contracts
+        - id: 201669694
+          name: 0xsequence/ethkit
+        - id: 916381980
+          name: 0xsequence/identity-instrument

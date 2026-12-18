@@ -1,0 +1,41 @@
+name: Polygon
+description: Polygon supports transfers and settlement across connected networks. The repositories include 0xPolygon/bor.
+description_zh: Polygon 支持互联网络之间的转账与结算，相关仓库包括 0xPolygon/bor。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - aes-gcm
+      - blake2b
+      - bls12-381-pairing
+      - bn254-pairing
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ecies
+      - ed25519
+      - hkdf
+      - hmac
+      - keccak-256
+      - kzg
+      - merkle-tree
+      - pbkdf2
+      - rfc6979
+      - ripemd-160
+      - scrypt
+      - sha-256
+      - sha-512
+    cbom_project: polygon
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 218343552
+          name: 0xPolygon/bor
+        - id: 713509512
+          name: 0xPolygon/heimdall-v2
+        - id: 209604702
+          name: 0xPolygon/genesis-contracts

@@ -1,0 +1,111 @@
+name: Cryptography
+name_zh: 密码学
+description: Cryptographic algorithms, privacy protocols, secure communication and applications in distributed systems.
+description_zh: 涵盖密码算法、隐私协议、安全通信及密码技术在分布式系统中的应用。
+type: Tech-0
+meta:
+  cryptography:
+    algorithms:
+      - aby3
+      - aes
+      - aes-gcm
+      - aes-siv
+      - argon2
+      - baby-jubjub
+      - bfv
+      - bgv
+      - bip32
+      - bip340
+      - bip39
+      - blake2b
+      - blake2b-256
+      - blake2s
+      - blake3
+      - bls12-381-pairing
+      - bls12-381-signature
+      - bn254-pairing
+      - bulletproofs
+      - bulletproofs-plus
+      - chacha20
+      - chacha20-poly1305
+      - ckks
+      - clsag
+      - dilithium
+      - ecdsa
+      - ecdsa-p256
+      - ecdsa-secp256k1
+      - ecies
+      - ed25519
+      - eddsa-poseidon
+      - edwards25519
+      - eip712
+      - elgamal
+      - falcon
+      - fflonk
+      - fri
+      - frost
+      - groth16
+      - halo2
+      - hkdf
+      - hmac
+      - hmac-drbg
+      - keccak-256
+      - keccak-f1600
+      - kyber
+      - kzg
+      - md5
+      - merkle-tree
+      - mimc
+      - ml-dsa-44
+      - ml-dsa-65
+      - ml-dsa-87
+      - ml-kem
+      - paillier
+      - pasta
+      - pbkdf2
+      - pedersen-commitment
+      - pedersen-hash
+      - plonk
+      - poseidon
+      - poseidon2
+      - redjubjub
+      - rfc6979
+      - ripemd-160
+      - ristretto255
+      - rsa
+      - scrypt
+      - serpent
+      - sha-1
+      - sha-256
+      - sha-384
+      - sha-512
+      - sha3-256
+      - shamir
+      - sinsemilla
+      - slh-dsa
+      - sm2
+      - sm3
+      - sm4
+      - sm9
+      - spartan
+      - spdz
+      - sphincs-plus
+      - sr25519
+      - stark
+      - stark-pedersen
+      - sumcheck
+      - tfhe
+      - twofish
+      - x25519
+      - xsalsa20-poly1305
+    source: https://github.com/TheLabLens/crypto-cbom/tree/266afacb9c7ca8dd6152ffff38ab2935624da355
+    attribution: Adapted from Crypto-cbom © 2026 TheLabLens / Crypto-cbom contributors. CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+data:
+  labels:
+    - libraries
+    - privacy
+    - security
+    - networks
+    - scaling
+    - accounts
+    - applications

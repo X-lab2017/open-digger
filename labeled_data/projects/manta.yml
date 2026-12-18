@@ -1,0 +1,24 @@
+name: Manta
+description: Manta provides a separate execution layer for blockchain transactions. The repositories include Manta-Network/Manta.
+description_zh: Manta 为区块链交易提供独立的执行层，相关仓库包括 Manta-Network/Manta。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - groth16
+      - keccak-256
+      - merkle-tree
+      - poseidon
+      - sha3-256
+      - sr25519
+    cbom_project: manta
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 357324327
+          name: Manta-Network/Manta
