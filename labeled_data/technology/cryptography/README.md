@@ -1,6 +1,6 @@
 # Cryptography · 密码学
 
-[OpenLandscape](https://open-share.cn/insight/open-landscape?domain=cryptography) · [领域数据](https://oss.open-digger.cn/technology/cryptography/meta.json) · [算法词表](https://oss.open-digger.cn/technology/cryptography/algorithms.tsv) · [项目证据](https://oss.open-digger.cn/technology/cryptography/evidence.tsv) · [上游覆盖清单](https://oss.open-digger.cn/technology/cryptography/coverage.tsv)
+[OpenLandscape](https://open-share.cn/insight/open-landscape?domain=cryptography) · [领域数据](https://oss.open-digger.cn/technology/cryptography/meta.json) · [算法词表](algorithms.tsv) · [项目证据](evidence.tsv) · [上游覆盖清单](coverage.tsv)
 
 ## 范围与分类
 

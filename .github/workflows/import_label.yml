@@ -82,10 +82,7 @@ jobs:
         run: |
           case "${{ matrix.target }}" in
             leaderboard) node lib/scripts/leaderboardNext.js ;;
-            labels)
-              node --max-old-space-size=6144 lib/cron/index.js monthlyExport --labels-only
-              node lib/scripts/prepareCryptographyExport.js
-              ;;
+            labels) node --max-old-space-size=6144 lib/cron/index.js monthlyExport --labels-only ;;
             open-galaxy) node --max-old-space-size=6144 lib/scripts/openGalaxy/index.js ;;
             *) exit 1 ;;
           esac

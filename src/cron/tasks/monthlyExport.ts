@@ -15,7 +15,7 @@ import { getLogger } from '../../utils';
 import getConfig from '../../config';
 import { EOL } from 'os';
 import { LabelUtil } from '../../labelDataUtils';
-import { buildLabelChildren, LabelRow, MonthlyOpenrank } from '../labelChildren';
+import { buildLabelChildren, LabelRow, MonthlyOpenrank, parsePublicLabelMeta } from '../labelChildren';
 
 const task: Task = {
   cron: '0 0 5 * *',
@@ -339,13 +339,11 @@ const task: Task = {
       // without adding them to the costly monthly time-series queries.
       const rows = new Map<string, LabelRow>();
       const owners = new Map<string, string>();
-      // Other label metadata can contain internal aggregation controls.
-      const labelDataSql = `SELECT id, name, name_zh, description, description_zh, type, children,
-        JSONExtractRaw(data, 'cryptography') FROM labels`;
+      const labelDataSql = 'SELECT id, name, name_zh, description, description_zh, type, children, data FROM labels';
       let labelCount = 0;
       await queryStream(labelDataSql, row => {
-        const [id, name, name_zh, description, description_zh, type, children, crypto] = row;
-        const meta = crypto ? { cryptography: JSON.parse(crypto) } : undefined;
+        const [id, name, name_zh, description, description_zh, type, children, data] = row;
+        const meta = parsePublicLabelMeta(data);
         rows.set(id, { id, name, name_zh, description, description_zh, type, children, meta });
         if (!labels.includes(type)) return;
         labelCount++;

@@ -52,5 +52,18 @@ It contains repos/orgs/users that (created) from different divisions.
 - technology
 It contains repos in different technical field.
 
+## Label metadata
+
+Use `meta` for descriptive fields. Monthly exports include these fields in
+the label's `meta.json` and in nested `children` entries. Labels without
+public fields omit `meta`. New domains can add fields directly in YAML.
+
+Put calculation settings under `meta.internal`. At the top level of `meta`,
+the exporter skips `internal`, keys beginning with `_`, and the existing
+calculation inputs `deduplicate_org_repos`, `includes` and `developers`.
+Consumers define and interpret the nested structure of each public field.
+The database retains the full metadata. Label files are public, so never
+store secrets in them.
+
 ## How to add a labeled data?
 You can create an issue and choose different issue-templates to submit your data.
