@@ -1,0 +1,23 @@
+name: Spark
+description: Spark provides smart contracts for lending, liquidity allocation and asset vaults.
+description_zh: Spark 提供借贷、流动性分配和资产金库合约。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+    cbom_project: spark
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 708911090
+          name: sparkdotfi/sparklend-v1-core
+        - id: 835341949
+          name: sparkdotfi/spark-alm-controller
+        - id: 913309324
+          name: sparkdotfi/spark-vaults

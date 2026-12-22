@@ -4,7 +4,7 @@
 
 ## 范围与分类
 
-2026-12-18 的快照包含 304 个项目。以 [Crypto-cbom 的固定版本](https://github.com/TheLabLens/crypto-cbom/tree/266afacb9c7ca8dd6152ffff38ab2935624da355) 为基底，核对了 247 个项目的 647 条仓库记录，匹配到 245 个项目。另从 GitHub 公开检索及现有标签补入 59 个基础库、协议和应用。检索主题包括 cryptography、post-quantum-cryptography、homomorphic-encryption、zero-knowledge-proofs、secure-multi-party-computation、encryption 和 TLS。候选项按项目用途和官方仓库复核，不按星数直接入库。
+2026-12-22 的快照包含 337 个项目。以 [Crypto-cbom 的固定版本](https://github.com/TheLabLens/crypto-cbom/tree/fd2e65e5c20a33e453ba21e7a7016845c8feea63) 为基底，核对了 280 个项目的 707 条仓库记录，匹配到 278 个项目。另从 GitHub 公开检索及现有标签补入 59 个基础库、协议和应用。检索主题包括 cryptography、post-quantum-cryptography、homomorphic-encryption、zero-knowledge-proofs、secure-multi-party-computation、encryption 和 TLS。候选项按项目用途和官方仓库复核，不按星数直接入库。
 
 | Tech-1 | Tech-2 数 | 项目数 | 关注点 |
 | --- | ---: | ---: | --- |
@@ -12,13 +12,13 @@
 | 隐私计算与零知识证明 | 5 | 41 | 同态加密、多方计算、证明系统、可验证执行和隐私应用 |
 | 通信与数据保护 | 4 | 17 | TLS、加密存储、消息、证书与签名 |
 | 分布式账本 | 5 | 86 | 支付、隐私链和基础网络 |
-| 扩容与跨链互操作 | 5 | 68 | 交易验证、通道、消息和资产桥 |
-| 钱包与密钥托管 | 3 | 23 | 钱包、智能账户和密钥托管 |
-| 金融协议与开发工具 | 4 | 45 | 交易客户端、合约、验证者和开发设施 |
+| 扩容与跨链互操作 | 5 | 71 | 交易验证、通道、消息和资产桥 |
+| 钱包与密钥托管 | 3 | 24 | 钱包、智能账户和密钥托管 |
+| 金融协议与开发工具 | 4 | 74 | 交易客户端、合约、验证者和开发设施 |
 
 每个项目按主要用途归入一个分组。技术标签只引用规范项目标签。OpenRank 按所列仓库或组织统计，代表开源活动影响力，不反映算法强度、实际使用量或安全性。
 
-[coverage.tsv](coverage.tsv) 保留全部上游项目 ID。仓库迁移按 GitHub ID 解析。Nitro、Optimism 和 Linea 共用代码各只计入一个项目。Deri Chain、Superseed 和 Xai 采用各自的应用或节点工具。Linea Prover 以 gnark 和 gnark-crypto 为代表。无法访问原仓库时，anetaBTC、Lit Protocol、Loopring、Meson 和 zkMove 使用仍可核实的同项目代码，包含历史客户端。ShadeCash 与 Sherpa Cash 暂无可核验的独立官方仓库，仅保留在清单。
+[coverage.tsv](coverage.tsv) 保留全部上游项目 ID。仓库迁移按 GitHub ID 解析。Jupiter 的 jupiter-swap-api-client 已更名为 jupiter-swap-api-client-deprecated，清单使用新名称。Nitro、Optimism 和 Linea 共用代码各只计入一个项目。Deri Chain、Superseed 和 Xai 采用各自的应用或节点工具。Linea Prover 以 gnark 和 gnark-crypto 为代表。无法访问原仓库时，anetaBTC、Lit Protocol、Loopring、Meson 和 zkMove 使用仍可核实的同项目代码，包含历史客户端。ShadeCash 与 Sherpa Cash 暂无可核验的独立官方仓库，仅保留在清单。
 
 ## 如何读算法元数据
 
@@ -29,6 +29,6 @@
 
 ## Attribution and reuse
 
-Crypto-cbom © 2026 TheLabLens / Crypto-cbom contributors. Project selection, identifiers and evidence mappings adapted from [the source snapshot](https://github.com/TheLabLens/crypto-cbom/tree/266afacb9c7ca8dd6152ffff38ab2935624da355/data). See [upstream notices and third-party credits](https://github.com/TheLabLens/crypto-cbom/blob/266afacb9c7ca8dd6152ffff38ab2935624da355/NOTICE).
+Crypto-cbom © 2026 TheLabLens / Crypto-cbom contributors. Project selection, identifiers and evidence mappings adapted from [the source snapshot](https://github.com/TheLabLens/crypto-cbom/tree/fd2e65e5c20a33e453ba21e7a7016845c8feea63/data). See [upstream notices and third-party credits](https://github.com/TheLabLens/crypto-cbom/blob/fd2e65e5c20a33e453ba21e7a7016845c8feea63/NOTICE).
 
 The adapted catalog and cryptography mappings are shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include reclassification, GitHub identity resolution, evidence filtering, additional projects and normalization. Existing OpenDigger metrics, third-party code and marks retain their respective terms. Inclusion implies no endorsement.

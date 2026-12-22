@@ -1,0 +1,19 @@
+name: Threshold Network
+description: Threshold Network provides Solidity contracts for managing staking and authorization across network applications, including the tBTC bridge.
+description_zh: Threshold Network 使用 Solidity 合约管理质押和应用授权，为 tBTC 跨链桥等应用提供支持。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+    cbom_project: threshold
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 387835927
+          name: threshold-network/solidity-contracts

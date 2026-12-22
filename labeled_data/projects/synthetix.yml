@@ -1,0 +1,20 @@
+name: Synthetix
+description: Synthetix V3 provides contracts for managing collateral and liquidity in derivatives markets.
+description_zh: Synthetix V3 提供用于管理衍生品市场抵押品和流动性的智能合约。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+      - sha-256
+    cbom_project: synthetix
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 339718509
+          name: Synthetixio/synthetix-v3

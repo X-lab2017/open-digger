@@ -1,0 +1,20 @@
+name: Kamino
+description: Kamino implements lending markets and liquidity incentive programs on Solana.
+description_zh: Kamino 在 Solana 上提供借贷市场和流动性激励程序。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - sha-256
+    cbom_project: kamino
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 720034876
+          name: Kamino-Finance/klend
+        - id: 720023574
+          name: Kamino-Finance/kfarms

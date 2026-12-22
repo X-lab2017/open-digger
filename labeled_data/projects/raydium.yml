@@ -1,0 +1,21 @@
+name: Raydium
+description: Raydium provides constant product and concentrated liquidity automated market makers on Solana.
+description_zh: Raydium 在 Solana 上提供恒定乘积和集中流动性两类自动做市程序。
+type: Project
+meta:
+  cryptography:
+    algorithms: []
+    cbom_project: raydium
+    evidence:
+      - unconfirmed
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 735578172
+          name: raydium-io/raydium-amm
+        - id: 493956473
+          name: raydium-io/raydium-clmm
+        - id: 736901376
+          name: raydium-io/raydium-cp-swap

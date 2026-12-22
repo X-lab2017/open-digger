@@ -1,0 +1,21 @@
+name: Tether
+description: Tether publishes wallet development interfaces and an EVM module for its Wallet Development Kit (WDK).
+description_zh: Tether 发布钱包开发工具包（WDK）的基础接口和 EVM 模块。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+    cbom_project: tether
+    evidence:
+      - onchain
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 966355192
+          name: tetherto/wdk-wallet-evm
+        - id: 966353353
+          name: tetherto/wdk-wallet

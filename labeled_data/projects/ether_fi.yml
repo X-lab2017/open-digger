@@ -1,0 +1,20 @@
+name: ether.fi
+description: ether.fi provides smart contracts for liquid staking and restaking on Ethereum.
+description_zh: ether.fi 提供以太坊流动性质押和再质押智能合约。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+      - sha-256
+    cbom_project: ether-fi
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 701079872
+          name: etherfi-protocol/smart-contracts

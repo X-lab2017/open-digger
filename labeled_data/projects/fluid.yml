@@ -1,0 +1,19 @@
+name: Fluid
+description: Fluid provides smart contracts for lending, borrowing and exchanging assets through a shared liquidity layer.
+description_zh: Fluid 通过共享流动性层为借贷和资产兑换提供智能合约。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - keccak-256
+      - merkle-tree
+    cbom_project: fluid
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 745978010
+          name: Instadapp/fluid-contracts-public

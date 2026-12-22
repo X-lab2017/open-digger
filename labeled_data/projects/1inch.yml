@@ -1,6 +1,6 @@
 name: 1inch
-description: 1inch provides wallet software for managing digital assets and authorizing transactions. The repositories include 1inch/wallet-core.
-description_zh: 1inch 提供用于管理数字资产和授权交易的钱包软件，相关仓库包括 1inch/wallet-core。
+description: 1inch develops wallet software and smart contracts for limit orders and Fusion swaps.
+description_zh: 1inch 开发钱包软件、限价订单协议和 Fusion 交易合约。
 type: Project
 meta:
   cryptography:
@@ -35,3 +35,7 @@ data:
       repos:
         - id: 913326966
           name: 1inch/wallet-core
+        - id: 226565322
+          name: 1inch/limit-order-protocol
+        - id: 528039294
+          name: 1inch/fusion-protocol

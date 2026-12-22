@@ -1,0 +1,21 @@
+name: Liquity
+description: Liquity provides collateralized borrowing contracts and client software for its two protocol versions.
+description_zh: Liquity 提供两代抵押借贷协议的合约和客户端软件。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+    cbom_project: liquity
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 225315321
+          name: liquity/dev
+        - id: 380183750
+          name: liquity/bold

@@ -1,0 +1,19 @@
+name: Ripple
+description: Ripple publishes the Ethereum smart contract implementation of the RLUSD stablecoin.
+description_zh: Ripple 发布 RLUSD 稳定币在以太坊上的智能合约实现。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+    cbom_project: ripple
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 821546626
+          name: ripple/RLUSD-Implementation

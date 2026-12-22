@@ -1,6 +1,6 @@
 name: Aave V3
-description: Aave V3 uses smart contracts to manage collateral, deposits and loans.
-description_zh: Aave V3 通过智能合约管理抵押品、存款和借贷。
+description: Aave V3 provides lending contracts, price feeds and a client SDK.
+description_zh: Aave V3 提供借贷合约、价格预言机和客户端开发工具包。
 type: Project
 meta:
   cryptography:
@@ -19,3 +19,7 @@ data:
           name: aave/aave-v3-core
         - id: 1008887773
           name: aave/aave-sdk
+        - id: 783624304
+          name: aave-dao/aave-v3-origin
+        - id: 743963960
+          name: aave-dao/aave-price-feeds

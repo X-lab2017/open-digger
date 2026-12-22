@@ -1,0 +1,25 @@
+name: Curve Finance
+description: Curve Finance provides automated market makers, stablecoin contracts and governance tools.
+description_zh: Curve Finance 提供自动做市、稳定币和社区治理合约。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+    cbom_project: curve
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 258396479
+          name: curvefi/curve-dao-contracts
+        - id: 495346255
+          name: curvefi/curve-stablecoin
+        - id: 658668017
+          name: curvefi/stableswap-ng
+        - id: 576219688
+          name: curvefi/tricrypto-ng

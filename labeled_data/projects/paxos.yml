@@ -1,0 +1,19 @@
+name: Paxos
+description: Paxos publishes smart contracts for issuing and managing stablecoins.
+description_zh: Paxos 发布用于发行和管理稳定币的智能合约。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+    cbom_project: paxos
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 869626399
+          name: paxosglobal/paxos-token-contracts

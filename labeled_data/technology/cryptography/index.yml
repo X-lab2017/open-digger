@@ -98,7 +98,7 @@ meta:
       - twofish
       - x25519
       - xsalsa20-poly1305
-    source: https://github.com/TheLabLens/crypto-cbom/tree/266afacb9c7ca8dd6152ffff38ab2935624da355
+    source: https://github.com/TheLabLens/crypto-cbom/tree/fd2e65e5c20a33e453ba21e7a7016845c8feea63
     attribution: Adapted from Crypto-cbom © 2026 TheLabLens / Crypto-cbom contributors. CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
 data:
   labels:

@@ -1,0 +1,22 @@
+name: Wormhole
+description: Wormhole provides a native token transfer framework and a TypeScript SDK for cross-chain applications.
+description_zh: Wormhole 提供原生代币跨链转移框架和跨链应用开发用的 TypeScript 工具包。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - ed25519
+      - keccak-256
+    cbom_project: wormhole
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 742509005
+          name: wormhole-foundation/native-token-transfers
+        - id: 671646032
+          name: wormhole-foundation/wormhole-sdk-ts

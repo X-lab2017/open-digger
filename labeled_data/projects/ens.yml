@@ -1,0 +1,21 @@
+name: Ethereum Name Service
+name_zh: 以太坊域名服务
+description: Ethereum Name Service (ENS) maps names to blockchain addresses and other records through smart contracts.
+description_zh: 以太坊域名服务（ENS）使用智能合约将域名映射到区块链地址及其他记录。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+      - sha-256
+    cbom_project: ens
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 367026848
+          name: ensdomains/ens-contracts

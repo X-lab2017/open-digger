@@ -1,0 +1,25 @@
+name: Anchorage Digital
+description: Anchorage Digital publishes libraries for verifying AWS Nitro attestations and implementing digital signatures.
+description_zh: Anchorage Digital 发布用于验证 AWS Nitro 证明和实现数字签名的开源库。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+      - sha-256
+      - sha-512
+      - sha3-256
+    cbom_project: anchorage-digital
+    evidence:
+      - onchain
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1052521683
+          name: anchorageoss/awsnitroverifier
+        - id: 1249660301
+          name: anchorageoss/sqisign-rs

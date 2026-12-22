@@ -1,0 +1,20 @@
+name: Treehouse
+description: Treehouse publishes the tETH smart contracts for its fixed income protocol.
+description_zh: Treehouse 发布用于其固定收益协议的 tETH 智能合约。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+    cbom_project: treehouse
+    evidence:
+      - onchain
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 862232566
+          name: treehouse-gaia/tETH
