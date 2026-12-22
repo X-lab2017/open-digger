@@ -1,0 +1,23 @@
+name: Sky (MakerDAO)
+description: Sky, formerly MakerDAO, publishes the Dai stablecoin system, the sDAI savings wrapper and USDS contracts.
+description_zh: Sky（原 MakerDAO）发布 Dai 稳定币系统、sDAI 储蓄代币和 USDS 合约。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+    cbom_project: sky
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 564823149
+          name: sky-ecosystem/sdai
+        - id: 135169042
+          name: sky-ecosystem/dss
+        - id: 635803405
+          name: sky-ecosystem/usds

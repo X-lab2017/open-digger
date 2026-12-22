@@ -1,0 +1,27 @@
+name: Chainlink Data Feeds
+description: Chainlink Data Feeds publishes oracle data using offchain reporting and EVM contracts.
+description_zh: Chainlink Data Feeds 通过链下报告和 EVM 合约发布预言机数据。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - aes
+      - ecdsa-secp256k1
+      - ed25519
+      - hmac
+      - keccak-256
+      - merkle-tree
+      - sha-256
+      - x25519
+    cbom_project: chainlink-data-feeds
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 795357951
+          name: smartcontractkit/chainlink-evm
+        - id: 301502728
+          name: smartcontractkit/libocr

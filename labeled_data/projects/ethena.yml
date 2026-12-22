@@ -1,0 +1,19 @@
+name: Ethena
+description: Ethena publishes contracts for the USDe token, minting and access control.
+description_zh: Ethena 发布 USDe 代币、铸造和访问控制合约。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+    cbom_project: ethena
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 781080267
+          name: ethena-labs/bbp-public-assets

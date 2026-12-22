@@ -1,0 +1,21 @@
+name: Lombard
+description: Lombard publishes EVM smart contracts for LBTC and related asset transfers.
+description_zh: Lombard 发布管理 LBTC 及相关资产转移的 EVM 智能合约。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+      - merkle-tree
+      - sha-256
+    cbom_project: lombard
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 803728085
+          name: lombard-finance/evm-smart-contracts

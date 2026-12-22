@@ -1,0 +1,20 @@
+name: Frax Finance
+description: Frax Finance publishes Solidity contracts for stablecoin issuance and liquidity management.
+description_zh: Frax Finance 发布用于稳定币发行和流动性管理的 Solidity 合约。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+      - merkle-tree
+    cbom_project: frax
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 272635187
+          name: FraxFinance/frax-solidity

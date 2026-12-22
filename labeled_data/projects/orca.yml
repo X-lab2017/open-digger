@@ -1,0 +1,18 @@
+name: Orca
+description: Orca implements concentrated liquidity pools and token swaps on Solana through its Whirlpools program.
+description_zh: Orca 通过 Whirlpools 程序在 Solana 上实现集中流动性池和代币兑换。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - sha-256
+    cbom_project: orca
+    evidence:
+      - onchain
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 484260531
+          name: orca-so/whirlpools

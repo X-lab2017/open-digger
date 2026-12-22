@@ -1,0 +1,20 @@
+name: Circle
+description: Circle publishes EVM contracts for stablecoins and its Cross-Chain Transfer Protocol (CCTP).
+description_zh: Circle 发布稳定币及跨链传输协议（CCTP）的 EVM 合约。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - keccak-256
+    cbom_project: circle
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 120320310
+          name: circlefin/stablecoin-evm
+        - id: 578663037
+          name: circlefin/evm-cctp-contracts

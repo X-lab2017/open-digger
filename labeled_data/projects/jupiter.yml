@@ -1,0 +1,24 @@
+name: Jupiter
+description: Jupiter provides interfaces for Solana token swaps and programs for minting and redeeming JupUSD.
+description_zh: Jupiter 提供 Solana 代币兑换接口和 JupUSD 的铸造与赎回程序。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+      - sha-256
+    cbom_project: jupiter
+    evidence:
+      - onchain
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1125040199
+          name: jup-ag/jupusd-program
+        - id: 682804035
+          name: jup-ag/jupiter-swap-api-client-deprecated
+        - id: 785212689
+          name: jup-ag/jupiter-amm-interface

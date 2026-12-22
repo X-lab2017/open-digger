@@ -1,13 +1,13 @@
 purl	ecosystem	repository	cbom_projects	repository_records	direct	transitive	unresolved	submodule	vendored	capabilities
-pkg:cargo/aes	cargo	https://github.com/RustCrypto/block-ciphers	74	102	42	148	0	0	0	aes
+pkg:cargo/aes	cargo	https://github.com/RustCrypto/block-ciphers	81	116	44	168	0	0	0	aes
 pkg:cargo/aes-ctr	cargo	https://github.com/RustCrypto/block-ciphers/tree/master/aes	1	1	3	0	0	0	0	aes,ctr
 pkg:cargo/aes-gcm	cargo	https://github.com/RustCrypto/AEADs	45	56	32	57	0	0	0	aes-gcm
-pkg:cargo/aes-gcm-siv	cargo	https://github.com/RustCrypto/AEADs	15	18	2	38	0	0	0	aes-gcm-siv
+pkg:cargo/aes-gcm-siv	cargo	https://github.com/RustCrypto/AEADs	21	31	2	57	0	0	0	aes-gcm-siv
 pkg:cargo/aes-kw	cargo	https://github.com/RustCrypto/key-wraps	1	1	0	1	0	0	0	aes
 pkg:cargo/aes-siv	cargo	https://github.com/RustCrypto/AEADs	0	0	0	0	0	0	0	aes-siv
 pkg:cargo/aes-soft	cargo	https://github.com/RustCrypto/block-ciphers/tree/master/aes	3	3	3	2	0	0	0	aes
 pkg:cargo/aesni	cargo	https://github.com/RustCrypto/block-ciphers/tree/master/aes	3	3	0	3	0	0	0	aes
-pkg:cargo/agave-bls12-381	cargo	https://github.com/anza-xyz/agave	1	1	0	1	0	0	0	bls12-381-pairing,bls12-381-signature
+pkg:cargo/agave-bls12-381	cargo	https://github.com/anza-xyz/agave	2	2	0	2	0	0	0	bls12-381-pairing,bls12-381-signature
 pkg:cargo/alloy-primitives	cargo	https://github.com/alloy-rs/core	49	70	927	50	0	0	0	keccak-256
 pkg:cargo/alloy-signer-local	cargo		41	54	121	50	0	0	0	bip39,ecdsa-secp256k1
 pkg:cargo/arecibo	cargo	https://github.com/lurk-lab/arecibo	0	0	0	0	0	0	0	nova-folding
@@ -16,7 +16,7 @@ pkg:cargo/ark-bls12-377	cargo	https://github.com/arkworks-rs/algebra	6	9	13	8	0	
 pkg:cargo/ark-bls12-377-ext	cargo		3	3	2	3	0	0	0	bls12-377-pairing
 pkg:cargo/ark-bls12-381	cargo	https://github.com/arkworks-rs/algebra	51	69	60	93	0	0	0	bls12-381-pairing
 pkg:cargo/ark-bls12-381-ext	cargo		3	3	2	3	0	0	0	bls12-381-pairing
-pkg:cargo/ark-bn254	cargo	https://github.com/arkworks-rs/algebra	59	85	144	127	0	0	0	bn254-pairing
+pkg:cargo/ark-bn254	cargo	https://github.com/arkworks-rs/algebra	64	95	144	142	0	0	0	bn254-pairing
 pkg:cargo/ark-bw6-761	cargo	https://github.com/arkworks-rs/algebra	5	5	8	3	0	0	0	bw6-761-pairing
 pkg:cargo/ark-bw6-761-ext	cargo	https://github.com/paritytech/arkworks-extensions	3	3	2	3	0	0	0	bw6-761-pairing
 pkg:cargo/ark-crypto-primitives	cargo		17	22	17	63	0	0	0	poseidon
@@ -48,11 +48,11 @@ pkg:cargo/blake2b-rs	cargo		2	3	10	0	0	0	0	blake2b
 pkg:cargo/blake2b_halo2	cargo		1	1	0	1	0	0	0	blake2b
 pkg:cargo/blake2b_simd	cargo		32	54	55	61	0	0	0	blake2b,blake2b-256
 pkg:cargo/blake2s_simd	cargo		23	36	22	42	0	0	0	blake2s
-pkg:cargo/blake3	cargo		55	71	46	98	0	0	0	blake3
+pkg:cargo/blake3	cargo		61	84	48	117	0	0	0	blake3
 pkg:cargo/blowfish	cargo	https://github.com/RustCrypto/block-ciphers	2	2	0	2	0	0	0	blowfish
 pkg:cargo/bls12_381	cargo		17	23	20	21	0	0	0	bls12-381-pairing
-pkg:cargo/blst	cargo	https://github.com/supranational/blst	60	93	53	139	0	0	0	bls12-381-signature
-pkg:cargo/blstrs	cargo		14	20	31	18	0	0	0	bls12-381-pairing
+pkg:cargo/blst	cargo	https://github.com/supranational/blst	63	97	53	143	0	0	0	bls12-381-signature
+pkg:cargo/blstrs	cargo		17	24	31	22	0	0	0	bls12-381-pairing
 pkg:cargo/bulletproofs	cargo	https://github.com/zkcrypto/bulletproofs	4	6	9	4	0	0	0	bulletproofs,ipa
 pkg:cargo/c-kzg	cargo		45	65	71	81	0	0	0	kzg
 pkg:cargo/c2-chacha	cargo	https://github.com/cryptocorrosion/cryptocorrosion	7	9	0	21	0	0	0	chacha20
@@ -63,7 +63,7 @@ pkg:cargo/celestia-tendermint	cargo	https://github.com/eigerco/celestia-tendermi
 pkg:cargo/celestia-types	cargo	https://github.com/celestiaorg/lumina	3	3	8	0	0	0	0	merkle-tree
 pkg:cargo/cfb-mode	cargo	https://github.com/RustCrypto/block-modes	3	4	2	3	0	0	0	cfb
 pkg:cargo/chacha	cargo	https://github.com/PeterReid/chacha	3	4	0	4	0	0	0	chacha20
-pkg:cargo/chacha20	cargo	https://github.com/RustCrypto/stream-ciphers	61	95	10	159	0	0	0	chacha20
+pkg:cargo/chacha20	cargo	https://github.com/RustCrypto/stream-ciphers	64	100	10	164	0	0	0	chacha20
 pkg:cargo/chacha20-poly1305	cargo	https://github.com/rust-bitcoin/rust-bitcoin/	1	1	0	1	0	0	0	chacha20,chacha20-poly1305,poly1305
 pkg:cargo/chacha20poly1305	cargo	https://github.com/RustCrypto/AEADs	33	47	15	52	0	0	0	chacha20-poly1305
 pkg:cargo/ckb-merkle-mountain-range	cargo	https://github.com/nervosnetwork/merkle-mountain-range	3	3	5	2	0	0	0	merkle-mountain-range
@@ -71,7 +71,7 @@ pkg:cargo/cmac	cargo	https://github.com/RustCrypto/MACs	1	1	0	1	0	0	0	cmac
 pkg:cargo/coins-bip32	cargo	https://github.com/summa-tx/coins	30	37	4	51	0	0	0	bip32
 pkg:cargo/coins-bip39	cargo	https://github.com/summa-tx/coins	30	37	2	52	0	0	0	bip39
 pkg:cargo/commonware-cryptography	cargo		2	4	20	2	0	0	0	ed25519
-pkg:cargo/const-crypto	cargo	https://github.com/cavemanloverboy/const-crypto	6	7	6	5	0	0	0	edwards25519,keccak-256,sha-256
+pkg:cargo/const-crypto	cargo	https://github.com/cavemanloverboy/const-crypto	9	12	6	10	0	0	0	edwards25519,keccak-256,sha-256
 pkg:cargo/const-sha1	cargo		1	1	0	1	0	0	0	sha-1
 pkg:cargo/const-siphasher	cargo	https://github.com/Daniel-Aaron-Bloom/const-siphash-rs	3	3	0	3	0	0	0	siphash
 pkg:cargo/cosmwasm-crypto	cargo		15	19	9	35	0	0	0	ecdsa-secp256k1,ed25519
@@ -79,19 +79,19 @@ pkg:cargo/crypto-hashes	cargo	https://github.com/RustCrypto/meta	1	2	8	2	0	0	0	m
 pkg:cargo/crypto_box	cargo	https://github.com/RustCrypto/nacl-compat	5	6	7	3	0	0	0	x25519
 pkg:cargo/crypto_secretbox	cargo	https://github.com/RustCrypto/nacl-compat	8	12	0	15	0	0	0	xsalsa20-poly1305
 pkg:cargo/cryptoxide	cargo		4	4	16	14	0	0	0	sha-256
-pkg:cargo/ctr	cargo	https://github.com/RustCrypto/block-modes	66	88	24	133	0	0	0	ctr
-pkg:cargo/curve25519-dalek	cargo	https://github.com/dalek-cryptography/curve25519-dalek/tree/main/curve25519-dalek	81	123	47	278	0	0	0	edwards25519
+pkg:cargo/ctr	cargo	https://github.com/RustCrypto/block-modes	72	101	24	152	0	0	0	ctr
+pkg:cargo/curve25519-dalek	cargo	https://github.com/dalek-cryptography/curve25519-dalek/tree/main/curve25519-dalek	87	136	47	304	0	0	0	edwards25519
 pkg:cargo/curve25519-dalek-fiat	cargo	https://github.com/novifinancial/curve25519-dalek	2	2	4	0	0	0	0	edwards25519,ristretto255
 pkg:cargo/curve25519-dalek-ng	cargo	https://github.com/zkcrypto/curve25519-dalek-ng	20	27	6	35	0	0	0	edwards25519
-pkg:cargo/des	cargo	https://github.com/RustCrypto/block-ciphers	2	2	0	2	0	0	0	des
+pkg:cargo/des	cargo	https://github.com/RustCrypto/block-ciphers	3	3	0	4	0	0	0	des
 pkg:cargo/dsa	cargo	https://github.com/RustCrypto/signatures	1	1	0	1	0	0	0	dsa
 pkg:cargo/ecb	cargo	https://github.com/RustCrypto/block-modes	1	1	0	1	0	0	0	ecb
-pkg:cargo/ecdsa	cargo	https://github.com/RustCrypto/signatures	84	134	30	326	0	0	0	ecdsa
+pkg:cargo/ecdsa	cargo	https://github.com/RustCrypto/signatures	88	141	30	336	0	0	0	ecdsa
 pkg:cargo/ed25519-bip32	cargo		2	2	2	1	0	0	0	ed25519
 pkg:cargo/ed25519-compact	cargo	https://github.com/jedisct1/rust-ed25519-compact	0	0	0	0	0	0	0	ed25519
 pkg:cargo/ed25519-consensus	cargo		17	23	17	23	0	0	0	ed25519
-pkg:cargo/ed25519-dalek	cargo	https://github.com/dalek-cryptography/curve25519-dalek/tree/main/ed25519-dalek	66	97	136	144	0	0	0	ed25519
-pkg:cargo/ed25519-dalek-bip32	cargo	https://github.com/jpopesculian/ed25519-dalek-bip32	12	14	4	27	0	0	0	ed25519
+pkg:cargo/ed25519-dalek	cargo	https://github.com/dalek-cryptography/curve25519-dalek/tree/main/ed25519-dalek	72	109	138	163	0	0	0	ed25519
+pkg:cargo/ed25519-dalek-bip32	cargo	https://github.com/jpopesculian/ed25519-dalek-bip32	17	24	4	39	0	0	0	ed25519
 pkg:cargo/ed25519-dalek-fiat	cargo	https://github.com/novifinancial/ed25519-dalek-fiat	2	2	4	0	0	0	0	ed25519
 pkg:cargo/ed25519-zebra	cargo		23	30	22	52	0	0	0	ed25519
 pkg:cargo/eigen-crypto-bls	cargo	https://github.com/Layr-Labs/eigensdk-rs	2	2	0	2	0	0	0	bls-bn254-signature
@@ -131,9 +131,9 @@ pkg:cargo/halo2_gadgets	cargo	https://github.com/zcash/halo2	4	7	3	9	0	0	0	posei
 pkg:cargo/halo2_poseidon	cargo		3	6	2	5	0	0	0	poseidon
 pkg:cargo/halo2_proofs	cargo	https://github.com/zcash/halo2	10	13	2	17	0	0	0	ipa,plonk
 pkg:cargo/halo2curves-axiom	cargo	https://github.com/axiom-crypto/halo2curves	2	2	2	1	0	0	0	bls12-381-pairing,bn254-pairing,pasta
-pkg:cargo/hkdf	cargo	https://github.com/RustCrypto/KDFs/	59	79	30	108	0	0	0	hkdf
-pkg:cargo/hmac	cargo	https://github.com/RustCrypto/MACs	100	163	69	461	0	0	0	hmac
-pkg:cargo/hmac-drbg	cargo		24	34	0	79	0	0	0	hmac-drbg
+pkg:cargo/hkdf	cargo	https://github.com/RustCrypto/KDFs/	61	81	30	110	0	0	0	hkdf
+pkg:cargo/hmac	cargo	https://github.com/RustCrypto/MACs	107	177	69	494	0	0	0	hmac
+pkg:cargo/hmac-drbg	cargo		29	43	0	91	0	0	0	hmac-drbg
 pkg:cargo/hmac-sha256	cargo	https://github.com/jedisct1/rust-hmac-sha256	2	2	5	0	0	0	0	hmac,sha-256
 pkg:cargo/hmac-sha512	cargo	https://github.com/jedisct1/rust-hmac-sha512	4	5	3	9	0	0	0	hmac,sha-512
 pkg:cargo/hpke	cargo	https://github.com/rozbb/rust-hpke	3	4	6	1	0	0	0	hpke
@@ -150,10 +150,10 @@ pkg:cargo/incrementalmerkletree	cargo	https://github.com/zcash/incrementalmerkle
 pkg:cargo/informalsystems-malachitebft-signing-ed25519	cargo		1	1	2	0	0	0	0	ed25519
 pkg:cargo/iota-sdk-crypto	cargo		1	1	27	0	0	0	0	ed25519
 pkg:cargo/jubjub	cargo		13	19	20	17	0	0	0	jubjub
-pkg:cargo/k256	cargo	https://github.com/RustCrypto/elliptic-curves	80	129	202	214	0	0	0	ecdsa-secp256k1
-pkg:cargo/keccak	cargo	https://github.com/RustCrypto/sponges	90	144	19	434	0	0	0	keccak-f1600
+pkg:cargo/k256	cargo	https://github.com/RustCrypto/elliptic-curves	84	136	202	224	0	0	0	ecdsa-secp256k1
+pkg:cargo/keccak	cargo	https://github.com/RustCrypto/sponges	97	158	19	459	0	0	0	keccak-f1600
 pkg:cargo/keccak-asm	cargo	https://github.com/danipopes/keccak-asm	47	67	0	127	0	0	0	keccak-f1600
-pkg:cargo/keccak-const	cargo		12	14	17	28	0	0	0	keccak-256
+pkg:cargo/keccak-const	cargo		15	19	17	33	0	0	0	keccak-256
 pkg:cargo/keccak-hash	cargo		9	15	14	12	0	0	0	keccak-256
 pkg:cargo/keccak-hasher	cargo		1	1	0	1	0	0	0	keccak-256
 pkg:cargo/kes-summed-ed25519	cargo	https://github.com/input-output-hk/kes	1	1	3	0	0	0	0	ed25519
@@ -169,12 +169,12 @@ pkg:cargo/libcrux-ml-kem	cargo	https://github.com/cryspen/libcrux	0	0	0	0	0	0	0	
 pkg:cargo/libcrux-sha2	cargo	https://github.com/cryspen/libcrux	0	0	0	0	0	0	0	sha-256,sha-384,sha-512
 pkg:cargo/libcrux-sha3	cargo	https://github.com/cryspen/libcrux	2	2	0	2	0	0	0	sha3-256,shake128,shake256
 pkg:cargo/libp2p-identity	cargo	https://github.com/libp2p/rust-libp2p	34	39	25	40	0	0	0	ed25519
-pkg:cargo/libsecp256k1	cargo		29	39	103	56	0	0	0	ecdsa-secp256k1
-pkg:cargo/libsecp256k1-core	cargo		29	38	0	95	0	0	0	ecdsa-secp256k1
-pkg:cargo/light-poseidon	cargo		11	17	23	25	0	0	0	poseidon
+pkg:cargo/libsecp256k1	cargo		35	50	105	71	0	0	0	ecdsa-secp256k1
+pkg:cargo/libsecp256k1-core	cargo		35	49	0	111	0	0	0	ecdsa-secp256k1
+pkg:cargo/light-poseidon	cargo		16	26	23	39	0	0	0	poseidon
 pkg:cargo/md-5	cargo	https://github.com/RustCrypto/hashes	41	50	2	78	0	0	0	md5
 pkg:cargo/md5	cargo	https://github.com/stainless-steel/md5	6	7	4	5	0	0	0	md5
-pkg:cargo/merlin	cargo	https://github.com/zkcrypto/merlin	36	51	17	115	0	0	0	strobe128
+pkg:cargo/merlin	cargo	https://github.com/zkcrypto/merlin	42	64	17	134	0	0	0	strobe128
 pkg:cargo/midnight-curves	cargo	https://github.com/midnightntwrk/midnight-zk/	1	1	2	0	0	0	0	bls12-381-pairing,jubjub
 pkg:cargo/milhouse	cargo	https://github.com/sigp/milhouse	1	1	5	0	0	0	0	merkle-tree
 pkg:cargo/minisign-verify	cargo	https://github.com/jedisct1/rust-minisign-verify	1	1	2	0	0	0	0	ed25519
@@ -187,9 +187,9 @@ pkg:cargo/nam-jubjub	cargo		1	3	8	2	0	0	0	jubjub
 pkg:cargo/nam-redjubjub	cargo		1	3	2	3	0	0	0	redjubjub
 pkg:cargo/near-crypto	cargo	https://github.com/near/nearcore	5	10	9	19	0	0	0	ecdsa-secp256k1,ed25519,ml-dsa-65
 pkg:cargo/nova-snark	cargo	https://github.com/Microsoft/Nova	2	2	5	0	0	0	0	nova-folding
-pkg:cargo/openssl	cargo	https://github.com/rust-openssl/rust-openssl	56	81	22	107	0	0	0	aes,sha-256
-pkg:cargo/openssl-src	cargo		21	26	0	29	0	0	0	aes
-pkg:cargo/openssl-sys	cargo	https://github.com/rust-openssl/rust-openssl	56	81	2	117	0	0	0	aes
+pkg:cargo/openssl	cargo	https://github.com/rust-openssl/rust-openssl	60	88	22	114	0	0	0	aes,sha-256
+pkg:cargo/openssl-src	cargo		25	32	0	35	0	0	0	aes
+pkg:cargo/openssl-sys	cargo	https://github.com/rust-openssl/rust-openssl	60	88	2	124	0	0	0	aes
 pkg:cargo/orchard	cargo	https://github.com/zcash/orchard	4	6	23	0	0	0	0	blake2b,poseidon
 pkg:cargo/orion	cargo	https://github.com/orion-rs/orion	1	2	3	1	0	0	0	sha-512
 pkg:cargo/p256	cargo	https://github.com/RustCrypto/elliptic-curves	60	91	120	119	0	0	0	ecdsa-p256
@@ -215,23 +215,23 @@ pkg:cargo/pallas-crypto	cargo		2	2	2	1	0	0	0	blake2b
 pkg:cargo/parity-bip39	cargo		3	3	0	4	0	0	0	bip39
 pkg:cargo/parity-secp256k1	cargo	https://github.com/paritytech/rust-secp256k1/	3	4	0	16	0	0	0	ecdsa-secp256k1
 pkg:cargo/pasta_curves	cargo		20	30	19	41	0	0	0	pasta
-pkg:cargo/pbkdf2	cargo	https://github.com/RustCrypto/password-hashes	69	91	29	198	0	0	0	pbkdf2
+pkg:cargo/pbkdf2	cargo	https://github.com/RustCrypto/password-hashes	75	104	29	226	0	0	0	pbkdf2
 pkg:cargo/pkcs5	cargo	https://github.com/RustCrypto/formats	2	2	0	2	0	0	0	pbkdf2
 pkg:cargo/poly1305	cargo	https://github.com/RustCrypto/universal-hashes	39	55	4	67	0	0	0	poly1305
-pkg:cargo/polyval	cargo	https://github.com/RustCrypto/universal-hashes	56	70	0	105	0	0	0	polyval
+pkg:cargo/polyval	cargo	https://github.com/RustCrypto/universal-hashes	62	83	0	124	0	0	0	polyval
 pkg:cargo/poseidon-primitives	cargo	https://github.com/axiom-crypto/poseidon-circuit	1	1	0	1	0	0	0	poseidon
 pkg:cargo/pqc_kyber	cargo	https://github.com/Argyle-Software/kyber	0	0	0	0	0	0	0	kyber
 pkg:cargo/pqcrypto-dilithium	cargo	https://github.com/rustpq/pqcrypto/	0	0	0	0	0	0	0	dilithium
 pkg:cargo/pqcrypto-falcon	cargo		0	0	0	0	0	0	0	falcon
 pkg:cargo/pqcrypto-kyber	cargo		0	0	0	0	0	0	0	kyber
 pkg:cargo/pqcrypto-sphincsplus	cargo		0	0	0	0	0	0	0	sphincs-plus
-pkg:cargo/rand_chacha	cargo		103	173	219	707	0	0	0	chacha20
+pkg:cargo/rand_chacha	cargo		110	187	221	755	0	0	0	chacha20
 pkg:cargo/rc2	cargo	https://github.com/RustCrypto/block-ciphers	1	1	0	1	0	0	0	rc2
 pkg:cargo/reddsa	cargo	https://github.com/ZcashFoundation/reddsa	6	10	4	11	0	0	0	redjubjub
 pkg:cargo/redjubjub	cargo		3	6	9	3	0	0	0	redjubjub
 pkg:cargo/rescue_poseidon	cargo	https://github.com/matter-labs/zksync-crypto/	2	2	0	3	0	0	0	poseidon,poseidon2
-pkg:cargo/rfc6979	cargo	https://github.com/RustCrypto/signatures	81	131	9	307	0	0	0	rfc6979
-pkg:cargo/ring	cargo	https://github.com/briansmith/ring	78	122	32	245	0	0	0	aes-gcm,chacha20-poly1305,sha-256
+pkg:cargo/rfc6979	cargo	https://github.com/RustCrypto/signatures	85	138	9	317	0	0	0	rfc6979
+pkg:cargo/ring	cargo	https://github.com/briansmith/ring	84	133	32	261	0	0	0	aes-gcm,chacha20-poly1305,sha-256
 pkg:cargo/ripemd	cargo	https://github.com/RustCrypto/hashes	60	86	74	146	0	0	0	ripemd-160
 pkg:cargo/ripemd160	cargo		4	6	1	6	0	0	0	ripemd-160
 pkg:cargo/risc0-circuit-keccak	cargo		4	5	0	9	0	0	0	keccak-f1600
@@ -247,35 +247,35 @@ pkg:cargo/rust-argon2	cargo	https://github.com/sru-systems/rust-argon2	2	2	0	2	0
 pkg:cargo/rust-bls-bn254	cargo		3	3	3	2	0	0	0	bls-bn254-signature
 pkg:cargo/rust-kzg-bn254-prover	cargo	https://github.com/Layr-Labs/rust-kzg-bn254	2	2	0	2	0	0	0	kzg
 pkg:cargo/rust_eth_kzg	cargo		1	1	2	0	0	0	0	kzg
-pkg:cargo/rustls-webpki	cargo	https://github.com/rustls/webpki	76	119	12	249	0	0	0	rsa
+pkg:cargo/rustls-webpki	cargo	https://github.com/rustls/webpki	82	130	12	270	0	0	0	rsa
 pkg:cargo/salsa20	cargo	https://github.com/RustCrypto/stream-ciphers	38	46	0	67	0	0	0	salsa20
 pkg:cargo/sapling-crypto	cargo		3	5	16	0	0	0	0	jubjub
 pkg:cargo/sapling-crypto_ce	cargo	https://github.com/matter-labs/sapling-crypto	1	1	3	0	0	0	0	jubjub,pedersen-hash,redjubjub
 pkg:cargo/schnorrkel	cargo	https://github.com/w3f/schnorrkel	9	13	15	19	0	0	0	sr25519
 pkg:cargo/scrypt	cargo	https://github.com/RustCrypto/password-hashes	31	38	22	50	0	0	0	scrypt
-pkg:cargo/sct	cargo	https://github.com/rustls/sct.rs	35	47	0	75	0	0	0	ecdsa-p256,ecdsa-p384,rsa
+pkg:cargo/sct	cargo	https://github.com/rustls/sct.rs	40	53	0	84	0	0	0	ecdsa-p256,ecdsa-p384,rsa
 pkg:cargo/seal_fhe	cargo		0	0	0	0	0	0	0	bfv
 pkg:cargo/secp256k1	cargo		67	104	171	227	0	0	0	ecdsa-secp256k1
 pkg:cargo/secp256k1-sys	cargo		67	103	2	278	0	0	0	ecdsa-secp256k1
 pkg:cargo/secp256kfun	cargo	https://github.com/LLFourn/secp256kfun	0	0	0	0	0	0	0	ecdsa-secp256k1
-pkg:cargo/security-framework	cargo	https://github.com/kornelski/rust-security-framework	77	114	4	219	0	0	0	sha-256
+pkg:cargo/security-framework	cargo	https://github.com/kornelski/rust-security-framework	83	124	4	233	0	0	0	sha-256
 pkg:cargo/sha-1	cargo	https://github.com/RustCrypto/hashes	18	20	0	32	0	0	0	sha-1
-pkg:cargo/sha1	cargo	https://github.com/RustCrypto/hashes	79	108	21	161	0	0	0	sha-1
+pkg:cargo/sha1	cargo	https://github.com/RustCrypto/hashes	86	119	21	176	0	0	0	sha-1
 pkg:cargo/sha1-checked	cargo	https://github.com/RustCrypto/hashes	2	2	0	2	0	0	0	sha-1
 pkg:cargo/sha1_smol	cargo		19	19	0	21	0	0	0	sha-1
-pkg:cargo/sha2	cargo		110	183	741	469	0	0	0	sha-256,sha-384,sha-512
+pkg:cargo/sha2	cargo		117	197	746	508	0	0	0	sha-256,sha-384,sha-512
 pkg:cargo/sha2-asm	cargo	https://github.com/RustCrypto/asm-hashes	6	7	2	11	0	0	0	sha-256
-pkg:cargo/sha2-const-stable	cargo	https://github.com/saleemrashid/sha2-const	9	14	9	14	0	0	0	sha-256
+pkg:cargo/sha2-const-stable	cargo	https://github.com/saleemrashid/sha2-const	14	23	9	23	0	0	0	sha-256
 pkg:cargo/sha256	cargo	https://github.com/baoyachi/sha256-rs	6	6	13	1	0	0	0	sha-256
 pkg:cargo/sha2_ce	cargo	https://github.com/RustCrypto/hashes	2	3	0	6	0	0	0	sha-256,sha-384,sha-512
 pkg:cargo/sha2ni	cargo	https://github.com/filecoin-project/rust-sha2ni	1	1	0	1	0	0	0	sha-256,sha-512
-pkg:cargo/sha3	cargo	https://github.com/RustCrypto/hashes	88	142	374	318	0	0	0	keccak-256,sha3-256
+pkg:cargo/sha3	cargo	https://github.com/RustCrypto/hashes	95	156	384	342	0	0	0	keccak-256,sha3-256
 pkg:cargo/sha3-asm	cargo	https://github.com/danipopes/keccak-asm	47	67	0	127	0	0	0	keccak-f1600
 pkg:cargo/sha3-circuit	cargo		1	1	0	1	0	0	0	keccak-256,sha3-256
 pkg:cargo/sha3_ce	cargo		2	4	0	9	0	0	0	keccak-f1600
 pkg:cargo/shake	cargo	https://github.com/RustCrypto/XOFs	6	8	0	11	0	0	0	shake128
 pkg:cargo/sinsemilla	cargo	https://github.com/zcash/sinsemilla	4	9	6	7	0	0	0	sinsemilla
-pkg:cargo/siphasher	cargo	https://github.com/jedisct1/rust-siphash	70	97	23	179	0	0	0	siphash
+pkg:cargo/siphasher	cargo	https://github.com/jedisct1/rust-siphash	76	107	23	200	0	0	0	siphash
 pkg:cargo/slip10_ed25519	cargo	https://gitlab.com/westonian/slip10-ed25519-rust-crate	3	5	11	3	0	0	0	slip10
 pkg:cargo/slop-baby-bear	cargo	https://github.com/succinctlabs/sp1	10	10	0	10	0	0	0	poseidon2
 pkg:cargo/slop-basefold	cargo	https://github.com/succinctlabs/sp1	10	10	0	10	0	0	0	basefold
@@ -294,27 +294,27 @@ pkg:cargo/slop-whir	cargo	https://github.com/succinctlabs/sp1	10	10	0	10	0	0	0	s
 pkg:cargo/snarkvm-curves	cargo	https://github.com/ProvableHQ/snarkVM	1	1	1	0	0	0	0	bls12-377-pairing
 pkg:cargo/snow	cargo	https://github.com/mcginty/snow	20	23	2	25	0	0	0	chacha20-poly1305
 pkg:cargo/sodiumbox	cargo	https://github.com/Dstack-TEE/dstack	1	1	2	0	0	0	0	x25519,xsalsa20-poly1305
-pkg:cargo/solana-blake3-hasher	cargo		7	11	5	14	0	0	0	blake3
-pkg:cargo/solana-bls12-381-syscall	cargo	https://github.com/anza-xyz/cryptography	2	3	6	1	0	0	0	bls12-381-pairing
-pkg:cargo/solana-bn254	cargo		7	11	13	11	0	0	0	bn254-pairing
-pkg:cargo/solana-curve25519	cargo	https://github.com/anza-xyz/solana-sdk	9	13	5	14	0	0	0	edwards25519,ristretto255
-pkg:cargo/solana-ed25519	cargo		2	3	11	4	0	0	0	ed25519
-pkg:cargo/solana-ed25519-program	cargo	https://github.com/anza-xyz/solana-sdk	6	8	7	8	0	0	0	ed25519
-pkg:cargo/solana-epoch-rewards-hasher	cargo	https://github.com/anza-xyz/solana-sdk	6	7	5	8	0	0	0	siphash
-pkg:cargo/solana-keccak-hasher	cargo		9	13	12	14	0	0	0	keccak-256
-pkg:cargo/solana-lattice-hash	cargo	https://github.com/anza-xyz/agave	4	5	0	5	0	0	0	blake3
+pkg:cargo/solana-blake3-hasher	cargo		12	21	5	29	0	0	0	blake3
+pkg:cargo/solana-bls12-381-syscall	cargo	https://github.com/anza-xyz/cryptography	4	5	6	3	0	0	0	bls12-381-pairing
+pkg:cargo/solana-bn254	cargo		11	18	13	18	0	0	0	bn254-pairing
+pkg:cargo/solana-curve25519	cargo	https://github.com/anza-xyz/solana-sdk	14	24	5	31	0	0	0	edwards25519,ristretto255
+pkg:cargo/solana-ed25519	cargo		3	4	11	5	0	0	0	ed25519
+pkg:cargo/solana-ed25519-program	cargo	https://github.com/anza-xyz/solana-sdk	10	14	7	14	0	0	0	ed25519
+pkg:cargo/solana-epoch-rewards-hasher	cargo	https://github.com/anza-xyz/solana-sdk	10	14	5	15	0	0	0	siphash
+pkg:cargo/solana-keccak-hasher	cargo		14	23	12	29	0	0	0	keccak-256
+pkg:cargo/solana-lattice-hash	cargo	https://github.com/anza-xyz/agave	6	9	0	9	0	0	0	blake3
 pkg:cargo/solana-nostd-keccak	cargo	https://github.com/blueshift-gg/solana-nostd-keccak	1	2	2	2	0	0	0	keccak-256
-pkg:cargo/solana-poseidon	cargo		6	10	6	9	0	0	0	poseidon
-pkg:cargo/solana-presigner	cargo	https://github.com/anza-xyz/solana-sdk	6	7	6	8	0	0	0	ed25519
-pkg:cargo/solana-secp256k1-program	cargo	https://github.com/anza-xyz/solana-sdk	6	8	8	8	0	0	0	ecdsa-secp256k1,keccak-256
-pkg:cargo/solana-secp256k1-recover	cargo		9	13	8	16	0	0	0	ecdsa-secp256k1
+pkg:cargo/solana-poseidon	cargo		10	17	6	16	0	0	0	poseidon
+pkg:cargo/solana-presigner	cargo	https://github.com/anza-xyz/solana-sdk	10	14	6	15	0	0	0	ed25519
+pkg:cargo/solana-secp256k1-program	cargo	https://github.com/anza-xyz/solana-sdk	10	14	8	14	0	0	0	ecdsa-secp256k1,keccak-256
+pkg:cargo/solana-secp256k1-recover	cargo		14	23	8	31	0	0	0	ecdsa-secp256k1
 pkg:cargo/solana-secp256r1	cargo		1	1	4	0	0	0	0	ecdsa-p256
-pkg:cargo/solana-secp256r1-program	cargo	https://github.com/anza-xyz/solana-sdk	6	8	6	9	0	0	0	ecdsa-p256
-pkg:cargo/solana-sha256-hasher	cargo		10	14	28	20	0	0	0	sha-256
-pkg:cargo/solana-sha512-hasher	cargo		2	2	4	1	0	0	0	sha-512
-pkg:cargo/solana-signature	cargo	https://github.com/anza-xyz/solana-sdk	9	13	58	16	0	0	0	ed25519
-pkg:cargo/solana-zk-sdk	cargo	https://github.com/solana-program/zk-elgamal-proof	8	10	5	13	0	0	0	bulletproofs,elgamal,ipa
-pkg:cargo/solana-zk-token-sdk	cargo	https://github.com/anza-xyz/agave	10	11	0	25	0	0	0	bulletproofs,elgamal,ipa
+pkg:cargo/solana-secp256r1-program	cargo	https://github.com/anza-xyz/solana-sdk	10	14	6	15	0	0	0	ecdsa-p256
+pkg:cargo/solana-sha256-hasher	cargo		15	24	32	36	0	0	0	sha-256
+pkg:cargo/solana-sha512-hasher	cargo		4	4	4	3	0	0	0	sha-512
+pkg:cargo/solana-signature	cargo	https://github.com/anza-xyz/solana-sdk	14	23	63	28	0	0	0	ed25519
+pkg:cargo/solana-zk-sdk	cargo	https://github.com/solana-program/zk-elgamal-proof	13	20	5	30	0	0	0	bulletproofs,elgamal,ipa
+pkg:cargo/solana-zk-token-sdk	cargo	https://github.com/anza-xyz/agave	15	19	0	34	0	0	0	bulletproofs,elgamal,ipa
 pkg:cargo/sp-application-crypto	cargo	https://github.com/paritytech/polkadot-sdk.git	5	8	0	10	0	0	0	ecdsa,ed25519,sr25519
 pkg:cargo/sp-consensus-vrf	cargo	https://github.com/paritytech/substrate/	1	1	0	1	0	0	0	sr25519
 pkg:cargo/sp-crypto-hashing	cargo		6	9	0	12	0	0	0	sha-256
@@ -324,8 +324,8 @@ pkg:cargo/sp1-recursion-gnark-ffi	cargo	https://github.com/succinctlabs/sp1	12	1
 pkg:cargo/sp1-stark	cargo	https://github.com/succinctlabs/sp1	4	5	0	10	0	0	0	poseidon2,stark
 pkg:cargo/sp1-verifier	cargo	https://github.com/succinctlabs/sp1	11	11	4	9	0	0	0	blake3,groth16,kzg,plonk
 pkg:cargo/sp1_bls12_381	cargo		8	8	6	7	0	0	0	bls12-381-pairing
-pkg:cargo/spl-token-confidential-transfer-ciphertext-arithmetic	cargo	https://github.com/solana-program/token-2022	5	5	0	7	0	0	0	elgamal,ristretto255
-pkg:cargo/spl-token-confidential-transfer-proof-generation	cargo	https://github.com/solana-program/token-2022	7	8	0	13	0	0	0	elgamal
+pkg:cargo/spl-token-confidential-transfer-ciphertext-arithmetic	cargo	https://github.com/solana-program/token-2022	10	10	0	14	0	0	0	elgamal,ristretto255
+pkg:cargo/spl-token-confidential-transfer-proof-generation	cargo	https://github.com/solana-program/token-2022	12	16	0	29	0	0	0	elgamal
 pkg:cargo/ssh-cipher	cargo	https://github.com/RustCrypto/SSH	2	2	0	2	0	0	0	aes
 pkg:cargo/ssh-key	cargo	https://github.com/RustCrypto/SSH	2	2	3	1	0	0	0	dsa,ecdsa,ed25519,rsa
 pkg:cargo/ssi-crypto	cargo	https://github.com/spruceid/ssi/	2	3	0	3	0	0	0	ed25519
@@ -338,7 +338,7 @@ pkg:cargo/taceo-ark-babyjubjub	cargo	https://github.com/TaceoLabs/eddsa-babyjubj
 pkg:cargo/taceo-poseidon2	cargo	https://github.com/TaceoLabs/eddsa-babyjubjub	1	2	4	2	0	0	0	poseidon2
 pkg:cargo/tempo-primitives	cargo	https://github.com/tempoxyz/tempo	2	2	0	2	0	0	0	ecdsa-p256,sha-256
 pkg:cargo/tfhe	cargo	https://github.com/zama-ai/tfhe-rs	0	0	0	0	0	0	0	tfhe
-pkg:cargo/tiny-bip39	cargo		21	27	35	29	0	0	0	bip39
+pkg:cargo/tiny-bip39	cargo		26	35	35	38	0	0	0	bip39
 pkg:cargo/tiny-keccak	cargo		64	94	122	152	0	0	0	keccak-256,sha3-256
 pkg:cargo/tor-hscrypto	cargo	https://gitlab.torproject.org/tpo/core/arti.git/	2	3	0	3	0	0	0	aes,ctr,sha3-256
 pkg:cargo/tor-llcrypto	cargo	https://gitlab.torproject.org/tpo/core/arti.git/	2	3	2	2	0	0	0	sha-1,sha-256,sha-512,sha3-256,shake128,shake256
@@ -393,8 +393,8 @@ pkg:github/microsoft/seal	cpp	https://github.com/microsoft/seal	0	0	0	0	0	0	0	bf
 pkg:github/mystenlabs/fastcrypto	cargo	https://github.com/mystenlabs/fastcrypto	2	3	57	0	0	0	0	bls12-381-signature,ecdsa-secp256k1,ed25519
 pkg:github/openfheorg/openfhe-development	cpp	https://github.com/openfheorg/openfhe-development	0	0	0	0	0	0	0	bfv,ckks
 pkg:github/openssl/openssl	cpp	https://github.com/openssl/openssl	4	4	4	0	0	1	0	aes,rsa
-pkg:github/openzeppelin/openzeppelin-contracts	solidity	https://github.com/OpenZeppelin/openzeppelin-contracts	47	55	2	0	0	97	0	ecdsa-secp256k1,merkle-tree
-pkg:github/openzeppelin/openzeppelin-contracts-upgradeable	solidity	https://github.com/OpenZeppelin/openzeppelin-contracts-upgradeable	21	26	1	0	0	48	0	ecdsa-secp256k1,merkle-tree
+pkg:github/openzeppelin/openzeppelin-contracts	solidity	https://github.com/OpenZeppelin/openzeppelin-contracts	53	61	2	0	0	107	0	ecdsa-secp256k1,merkle-tree
+pkg:github/openzeppelin/openzeppelin-contracts-upgradeable	solidity	https://github.com/OpenZeppelin/openzeppelin-contracts-upgradeable	26	31	1	0	0	57	0	ecdsa-secp256k1,merkle-tree
 pkg:github/piratenetwork/sapling-crypto	cargo	https://github.com/piratenetwork/sapling-crypto	1	1	4	0	0	0	0	jubjub,pedersen-hash,redjubjub
 pkg:github/powdr-labs/elliptic-curves-k256	cargo	https://github.com/powdr-labs/elliptic-curves-k256	1	1	2	0	0	0	0	ecdsa-secp256k1
 pkg:github/rdubois-crypto/freshcryptolib	solidity	https://github.com/rdubois-crypto/freshcryptolib	1	1	0	0	0	2	0	ecdsa-p256
@@ -415,11 +415,11 @@ pkg:github/succinctlabs/kzg-rs	cargo	https://github.com/succinctlabs/kzg-rs	2	2	
 pkg:github/succinctlabs/sp1-contracts	solidity	https://github.com/succinctlabs/sp1-contracts	3	3	1	0	0	3	0	groth16,plonk
 pkg:github/supranational/blst	cpp	https://github.com/supranational/blst	3	3	0	0	0	3	0	bls12-381-pairing,bls12-381-signature
 pkg:github/taikoxyz/kzg-rs	cargo	https://github.com/taikoxyz/kzg-rs	1	1	1	0	0	0	0	kzg
-pkg:github/transmissions11/solmate	solidity	https://github.com/transmissions11/solmate	12	13	1	0	0	21	0	merkle-tree
+pkg:github/transmissions11/solmate	solidity	https://github.com/transmissions11/solmate	13	14	1	0	0	22	0	merkle-tree
 pkg:github/valida-xyz/plonky3	cargo	https://github.com/valida-xyz/plonky3	1	1	15	0	0	0	0	fri,stark
-pkg:github/vectorized/solady	solidity	https://github.com/Vectorized/solady	12	13	0	0	0	30	0	ecdsa-secp256k1,merkle-tree
+pkg:github/vectorized/solady	solidity	https://github.com/Vectorized/solady	15	16	0	0	0	34	0	ecdsa-secp256k1,merkle-tree
 pkg:golang/filippo.io/age	golang		1	1	1	0	1	0	0	x25519
-pkg:golang/filippo.io/edwards25519	golang		65	77	8	125	162	0	0	edwards25519
+pkg:golang/filippo.io/edwards25519	golang		66	78	8	125	164	0	0	edwards25519
 pkg:golang/github.com/99designs/keyring	golang		27	32	3	53	59	0	0	aes-gcm
 pkg:golang/github.com/ChainSafe/go-schnorrkel	golang		23	23	1	30	39	0	0	sr25519
 pkg:golang/github.com/ProtonMail/go-crypto	golang		7	10	1	12	14	0	0	aes
@@ -435,24 +435,24 @@ pkg:golang/github.com/bwesterb/go-ristretto	golang		11	11	0	0	12	0	0	ristretto25
 pkg:golang/github.com/cloudflare/circl	golang		19	24	0	45	53	0	0	ml-kem
 pkg:golang/github.com/coinbase/kryptology	golang		9	9	0	0	9	0	0	bls12-381-signature,gg20
 pkg:golang/github.com/consensys/gnark	golang		8	10	11	5	16	0	0	groth16
-pkg:golang/github.com/consensys/gnark-crypto	golang		87	108	33	125	193	0	0	bls12-381-pairing,bn254-pairing
+pkg:golang/github.com/consensys/gnark-crypto	golang		88	110	33	129	197	0	0	bls12-381-pairing,bn254-pairing
 pkg:golang/github.com/cosmos/go-bip39	golang		55	65	30	84	143	0	0	bip39
 pkg:golang/github.com/cosmos/keyring	golang		34	38	6	47	53	0	0	aes-gcm
-pkg:golang/github.com/crate-crypto/go-eth-kzg	golang		52	62	9	85	89	0	0	kzg
+pkg:golang/github.com/crate-crypto/go-eth-kzg	golang		53	64	9	89	93	0	0	kzg
 pkg:golang/github.com/crate-crypto/go-ipa	golang		41	48	2	67	72	0	0	ipa
 pkg:golang/github.com/crate-crypto/go-kzg-4844	golang		31	34	7	35	52	0	0	kzg
 pkg:golang/github.com/cruxic/go-hmac-drbg	golang		1	1	0	1	1	0	0	hmac-drbg
 pkg:golang/github.com/davidlazar/go-crypto	golang		28	34	1	56	62	0	0	hmac-drbg,poly1305,salsa20
 pkg:golang/github.com/dchest/blake2b	golang		2	3	5	1	3	0	0	blake2b
-pkg:golang/github.com/dchest/siphash	golang		36	41	8	19	49	0	0	siphash
+pkg:golang/github.com/dchest/siphash	golang		37	43	8	22	53	0	0	siphash
 pkg:golang/github.com/decred/dcrd/chaincfg/chainhash	golang		9	9	0	0	15	0	0	blake-256
-pkg:golang/github.com/decred/dcrd/crypto/blake256	golang		98	129	0	43	325	0	0	blake-256
+pkg:golang/github.com/decred/dcrd/crypto/blake256	golang		99	131	0	43	330	0	0	blake-256
 pkg:golang/github.com/decred/dcrd/crypto/rand	golang	https://github.com/decred/dcrd	1	1	0	1	1	0	0	csprng-sampling
 pkg:golang/github.com/decred/dcrd/crypto/ripemd160	golang		5	5	1	10	11	0	0	ripemd-160
 pkg:golang/github.com/decred/dcrd/dcrec/edwards/v2	golang		6	6	1	4	14	0	0	ed25519
 pkg:golang/github.com/decred/dcrd/dcrec/secp256k1/v2	golang		7	7	0	7	7	0	0	ecdsa-secp256k1
 pkg:golang/github.com/decred/dcrd/dcrec/secp256k1/v3	golang		1	1	0	7	7	0	0	ecdsa-secp256k1
-pkg:golang/github.com/decred/dcrd/dcrec/secp256k1/v4	golang		98	133	40	237	334	0	0	ecdsa-secp256k1
+pkg:golang/github.com/decred/dcrd/dcrec/secp256k1/v4	golang		99	135	40	242	339	0	0	ecdsa-secp256k1
 pkg:golang/github.com/drand/kyber	golang		2	3	3	1	4	0	0	ecies
 pkg:golang/github.com/drand/kyber-bls12381	golang		2	3	1	3	4	0	0	bls12-381-pairing
 pkg:golang/github.com/dvsekhvalnov/jose2go	golang		49	59	5	104	114	0	0	aes-gcm,hmac,rsa
@@ -461,13 +461,13 @@ pkg:golang/github.com/echovl/ed25519	golang		1	1	0	1	1	0	0	ed25519
 pkg:golang/github.com/ethereum-optimism/go-ethereum-hdwallet	golang		10	11	6	8	14	0	0	bip32,bip39,keccak-256
 pkg:golang/github.com/ethereum/c-kzg-4844	golang		23	24	0	36	40	0	0	kzg
 pkg:golang/github.com/ethereum/c-kzg-4844/bindings/go	golang	https://github.com/ethereum/c-kzg-4844	1	1	0	1	1	0	0	kzg
-pkg:golang/github.com/ethereum/c-kzg-4844/v2	golang		52	62	8	86	89	0	0	kzg
+pkg:golang/github.com/ethereum/c-kzg-4844/v2	golang		53	64	8	90	93	0	0	kzg
 pkg:golang/github.com/ethereum/go-verkle	golang		31	36	3	51	50	0	0	verkle-ipa
-pkg:golang/github.com/ferranbt/fastssz	golang		54	63	10	46	85	0	0	merkle-tree,sha-256
+pkg:golang/github.com/ferranbt/fastssz	golang		55	65	10	49	89	0	0	merkle-tree,sha-256
 pkg:golang/github.com/filecoin-project/go-crypto	golang		2	4	2	2	10	0	0	ecdsa-secp256k1
 pkg:golang/github.com/filecoin-project/go-keccak	golang		1	2	1	2	3	0	0	keccak-256
 pkg:golang/github.com/gballet/go-verkle	golang		14	14	0	14	22	0	0	verkle-ipa
-pkg:golang/github.com/golang-jwt/jwt/v4	golang		78	94	12	48	171	0	0	hmac
+pkg:golang/github.com/golang-jwt/jwt/v4	golang		79	96	12	51	175	0	0	hmac
 pkg:golang/github.com/golang-jwt/jwt/v5	golang		12	13	8	11	22	0	0	hmac
 pkg:golang/github.com/gtank/merlin	golang		26	26	1	30	57	0	0	strobe128
 pkg:golang/github.com/gtank/ristretto255	golang		23	23	0	25	32	0	0	ristretto255
@@ -491,7 +491,7 @@ pkg:golang/github.com/miguelmota/go-ethereum-hdwallet	golang		4	4	2	1	4	0	0	bip3
 pkg:golang/github.com/minio/blake2b-simd	golang		31	37	1	8	66	0	0	blake2b
 pkg:golang/github.com/minio/highwayhash	golang		55	67	3	97	123	0	0	highwayhash
 pkg:golang/github.com/minio/md5-simd	golang		7	7	0	6	7	0	0	md5
-pkg:golang/github.com/minio/sha256-simd	golang		68	85	1	109	232	0	0	sha-256
+pkg:golang/github.com/minio/sha256-simd	golang		69	87	1	112	236	0	0	sha-256
 pkg:golang/github.com/multiformats/go-multihash	golang		40	47	10	63	200	0	0	sha-256
 pkg:golang/github.com/multiversx/mx-chain-crypto-go	golang		1	2	2	0	2	0	0	ecdsa-secp256k1
 pkg:golang/github.com/oasisprotocol/curve25519-voi	golang		43	53	3	97	100	0	0	ed25519
@@ -503,10 +503,10 @@ pkg:golang/github.com/pk910/hashtree-bindings	golang		3	3	0	4	4	0	0	sha-256
 pkg:golang/github.com/protolambda/bls12-381-util	golang		9	9	5	1	9	0	0	bls12-381-signature
 pkg:golang/github.com/protolambda/go-kzg	golang		1	1	0	0	1	0	0	kzg
 pkg:golang/github.com/prysmaticlabs/fastssz	golang		7	7	0	6	8	0	0	merkle-tree,sha-256
-pkg:golang/github.com/prysmaticlabs/gohashtree	golang		37	45	1	5	59	0	0	sha-256
+pkg:golang/github.com/prysmaticlabs/gohashtree	golang		38	47	1	5	62	0	0	sha-256
 pkg:golang/github.com/risc0/gnark	golang	https://github.com/risc0/gnark	1	1	1	0	1	0	0	bn254-pairing,groth16,plonk
 pkg:golang/github.com/spacemonkeygo/openssl	golang		3	4	0	1	6	0	0	hmac,sha-1,sha-256
-pkg:golang/github.com/supranational/blst	golang		70	87	9	143	156	0	0	bls12-381-pairing,bls12-381-signature
+pkg:golang/github.com/supranational/blst	golang		71	89	9	147	160	0	0	bls12-381-pairing,bls12-381-signature
 pkg:golang/github.com/tendermint/crypto	golang		3	3	3	2	5	0	0	chacha20-poly1305,scrypt
 pkg:golang/github.com/tjfoc/gmsm	golang		5	5	0	1	6	0	0	sm3,sm4
 pkg:golang/github.com/triplewz/poseidon	golang		1	1	1	0	1	0	0	poseidon
@@ -524,7 +524,7 @@ pkg:golang/github.com/zeebo/blake3	golang		6	9	3	13	17	0	0	blake3
 pkg:golang/gitlab.com/yawning/secp256k1-voi	golang		1	3	0	3	4	0	0	ecdsa-secp256k1
 pkg:golang/go.dedis.ch/kyber/v3	golang		2	2	2	0	3	0	0	ecies
 pkg:golang/go.dedis.ch/kyber/v4	golang		1	2	0	2	3	0	0	ecies
-pkg:golang/golang.org/x/crypto	golang		111	158	109	256	3890	0	0	blake2b,chacha20,hkdf,keccak-256,x25519
+pkg:golang/golang.org/x/crypto	golang		112	160	111	258	3917	0	0	blake2b,chacha20,hkdf,keccak-256,x25519
 pkg:golang/golang.org/x/crypto/openpgp	golang		4	5	1	19	20	0	0	dsa,ecdsa,rsa
 pkg:golang/gopkg.in/square/go-jose.v2	golang		7	7	0	0	14	0	0	aes-gcm,ed25519,hmac,rsa
 pkg:golang/lukechampine.com/blake3	golang		42	50	0	73	89	0	0	blake3
@@ -536,8 +536,8 @@ pkg:maven/org.hyperledger.besu/secp256k1	maven	https://github.com/besu-eth/besu-
 pkg:maven/org.web3j/crypto	maven	https://github.com/LFDT-web3j/web3j	4	4	6	0	0	0	0	bip32,ecdsa-secp256k1
 pkg:npm/%40ambire/react-native-crypto	npm	https://github.com/AmbireTech/react-native-crypto	1	1	1	0	1	0	0	keccak-256
 pkg:npm/%40aws-crypto/sha1-browser	npm		7	7	0	2	7	0	0	sha-1
-pkg:npm/%40aws-crypto/sha256-browser	npm		20	20	0	8	16	0	0	sha-256
-pkg:npm/%40aws-crypto/sha256-js	npm		34	35	2	17	36	0	0	sha-256
+pkg:npm/%40aws-crypto/sha256-browser	npm		22	22	0	9	17	0	0	sha-256
+pkg:npm/%40aws-crypto/sha256-js	npm		39	40	2	22	38	0	0	sha-256
 pkg:npm/%40aws-crypto/sha256-universal	npm		0	0	0	0	0	0	0	sha-256
 pkg:npm/%40aws-sdk/md5-js	npm		1	1	0	0	1	0	0	md5
 pkg:npm/%40bitcoin-js/tiny-secp256k1-asmjs	npm		3	3	8	0	3	0	0	bip340,ecdsa-secp256k1
@@ -546,7 +546,7 @@ pkg:npm/%40borislav.itskov/schnorrkel.js	npm	https://github.com/borislav-itskov/
 pkg:npm/%40celo/bls12377js	npm		1	1	1	0	1	0	0	bls12-377-pairing
 pkg:npm/%40celo/cryptographic-utils	npm	https://github.com/celo-org/developer-tooling	1	1	1	0	1	0	0	bip39,bls12-377-pairing
 pkg:npm/%40chainsafe/as-chacha20poly1305	npm		2	2	0	1	1	0	0	chacha20-poly1305
-pkg:npm/%40chainsafe/as-sha256	npm		21	21	0	10	14	0	0	sha-256
+pkg:npm/%40chainsafe/as-sha256	npm		28	28	0	13	18	0	0	sha-256
 pkg:npm/%40chainsafe/blst	npm		3	3	1	0	3	0	0	bls12-381-signature
 pkg:npm/%40chainsafe/blst-darwin-arm64	npm		3	3	0	0	3	0	0	bls12-381-signature
 pkg:npm/%40chainsafe/blst-darwin-x64	npm		3	3	0	0	3	0	0	bls12-381-signature
@@ -559,11 +559,11 @@ pkg:npm/%40chainsafe/hashtree	npm		3	3	0	0	3	0	0	sha-256
 pkg:npm/%40chainsafe/hashtree-darwin-arm64	npm		3	3	0	0	3	0	0	sha-256
 pkg:npm/%40chainsafe/hashtree-linux-arm64-gnu	npm		3	3	0	0	3	0	0	sha-256
 pkg:npm/%40chainsafe/hashtree-linux-x64-gnu	npm		3	3	0	0	3	0	0	sha-256
-pkg:npm/%40chainsafe/persistent-merkle-tree	npm		19	19	4	17	20	0	0	merkle-tree,sha-256
-pkg:npm/%40coinbase/wallet-sdk	npm		39	42	4	11	67	0	0	aes-gcm,ecdh-p256
-pkg:npm/%40cosmjs/amino	npm		27	31	68	36	60	0	0	bip39,ecdsa-secp256k1,slip10
-pkg:npm/%40cosmjs/crypto	npm		26	30	34	41	61	0	0	argon2,bip39,ed25519,hmac,sha-256,slip10
-pkg:npm/%40cosmjs/proto-signing	npm		26	30	78	32	59	0	0	bip39,ecdsa-secp256k1,slip10
+pkg:npm/%40chainsafe/persistent-merkle-tree	npm		26	26	4	23	28	0	0	merkle-tree,sha-256
+pkg:npm/%40coinbase/wallet-sdk	npm		40	44	4	11	70	0	0	aes-gcm,ecdh-p256
+pkg:npm/%40cosmjs/amino	npm		28	32	68	37	60	0	0	bip39,ecdsa-secp256k1,slip10
+pkg:npm/%40cosmjs/crypto	npm		27	31	34	42	61	0	0	argon2,bip39,ed25519,hmac,sha-256,slip10
+pkg:npm/%40cosmjs/proto-signing	npm		27	31	80	32	59	0	0	bip39,ecdsa-secp256k1,slip10
 pkg:npm/%40crate-crypto/node-eth-kzg	npm	https://github.com/crate-crypto/rust-eth-kzg	1	1	0	0	1	0	0	kzg
 pkg:npm/%40crate-crypto/node-eth-kzg-darwin-arm64	npm		1	1	0	0	1	0	0	kzg
 pkg:npm/%40crate-crypto/node-eth-kzg-darwin-x64	npm		1	1	0	0	1	0	0	kzg
@@ -573,18 +573,18 @@ pkg:npm/%40crate-crypto/node-eth-kzg-win32-arm64-msvc	npm		1	1	0	0	1	0	0	kzg
 pkg:npm/%40crate-crypto/node-eth-kzg-win32-x64-msvc	npm		1	1	0	0	1	0	0	kzg
 pkg:npm/%40dfinity/identity-secp256k1	npm		2	2	0	1	1	0	0	bip32,bip39,ecdsa-secp256k1
 pkg:npm/%40didtools/key-webcrypto	npm	https://github.com/ceramicnetwork/js-did	1	1	2	0	2	0	0	ecdsa-p256
-pkg:npm/%40ecies/ciphers	npm		24	27	0	5	26	0	0	aes,aes-gcm,chacha20-poly1305
+pkg:npm/%40ecies/ciphers	npm		25	28	0	5	27	0	0	aes,aes-gcm,chacha20-poly1305
 pkg:npm/%40ensdomains/eth-ens-namehash	npm		4	4	3	0	3	0	0	keccak-256
-pkg:npm/%40ethereumjs/ethash	npm		26	29	0	13	21	0	0	ethash,keccak-256
-pkg:npm/%40ethereumjs/util	npm		88	117	16	75	142	0	0	ecdsa-secp256k1,keccak-256
-pkg:npm/%40ethersproject/hash	npm		130	182	11	139	205	0	0	keccak-256
-pkg:npm/%40ethersproject/hdnode	npm		106	142	7	97	152	0	0	bip32,hmac,pbkdf2
-pkg:npm/%40ethersproject/json-wallets	npm		106	142	1	98	151	0	0	aes,keccak-256,pbkdf2,scrypt
-pkg:npm/%40ethersproject/keccak256	npm		131	186	17	144	214	0	0	keccak-256
-pkg:npm/%40ethersproject/pbkdf2	npm		106	142	0	98	152	0	0	pbkdf2
-pkg:npm/%40ethersproject/sha2	npm		109	149	3	102	159	0	0	sha-256,sha-512
-pkg:npm/%40ethersproject/signing-key	npm		130	184	2	145	205	0	0	ecdh-secp256k1,ecdsa-secp256k1
-pkg:npm/%40ethersproject/wallet	npm		106	143	6	99	148	0	0	ecdsa-secp256k1,keccak-256
+pkg:npm/%40ethereumjs/ethash	npm		29	32	0	13	24	0	0	ethash,keccak-256
+pkg:npm/%40ethereumjs/util	npm		98	130	16	83	154	0	0	ecdsa-secp256k1,keccak-256
+pkg:npm/%40ethersproject/hash	npm		147	204	11	151	228	0	0	keccak-256
+pkg:npm/%40ethersproject/hdnode	npm		123	163	7	109	171	0	0	bip32,hmac,pbkdf2
+pkg:npm/%40ethersproject/json-wallets	npm		123	163	1	110	170	0	0	aes,keccak-256,pbkdf2,scrypt
+pkg:npm/%40ethersproject/keccak256	npm		148	208	17	156	238	0	0	keccak-256
+pkg:npm/%40ethersproject/pbkdf2	npm		123	163	0	110	171	0	0	pbkdf2
+pkg:npm/%40ethersproject/sha2	npm		126	171	3	114	180	0	0	sha-256,sha-512
+pkg:npm/%40ethersproject/signing-key	npm		147	206	2	157	228	0	0	ecdh-secp256k1,ecdsa-secp256k1
+pkg:npm/%40ethersproject/wallet	npm		123	164	8	110	167	0	0	ecdsa-secp256k1,keccak-256
 pkg:npm/%40expo/code-signing-certificates	npm		13	13	0	3	12	0	0	rsa,sha-256
 pkg:npm/%40fuel-ts/crypto	npm		2	3	0	0	3	0	0	aes,keccak-256,pbkdf2,ripemd-160,scrypt
 pkg:npm/%40fuel-ts/hasher	npm		2	3	0	0	3	0	0	sha-256
@@ -605,34 +605,34 @@ pkg:npm/%40keplr-wallet/cosmos	npm		4	4	2	0	4	0	0	ecdsa-secp256k1,keccak-256,sha
 pkg:npm/%40keplr-wallet/crypto	npm		4	4	0	0	4	0	0	ecdsa-secp256k1,keccak-256,sha-256
 pkg:npm/%40kohaku-eth/poseidon	npm	https://github.com/ethereum/kohaku	1	1	0	0	1	0	0	poseidon
 pkg:npm/%40kohaku-eth/poseidon-lean-imt	npm	https://github.com/ethereum/kohaku	1	1	1	0	1	0	0	merkle-tree,poseidon
-pkg:npm/%40libp2p/crypto	npm		6	6	0	2	6	0	0	ecdsa-secp256k1,ed25519,sha-256
+pkg:npm/%40libp2p/crypto	npm		7	7	0	2	7	0	0	ecdsa-secp256k1,ed25519,sha-256
 pkg:npm/%40lit-protocol/crypto	npm	https://github.com/LIT-Protocol/js-sdk	1	1	0	3	0	0	0	bls12-381-signature
 pkg:npm/%40lit-protocol/ecdsa-sdk	npm	https://github.com/LIT-Protocol/js-sdk	1	1	0	3	0	0	0	ecdsa-secp256k1
 pkg:npm/%40lit-protocol/nacl	npm	https://github.com/LIT-Protocol/js-sdk	1	1	0	3	0	0	0	xsalsa20-poly1305
 pkg:npm/%40mapped/elliptic	npm	https://github.com/mapped/elliptic	1	1	0	0	1	0	0	ecdsa-p256,ecdsa-secp256k1,ed25519
 pkg:npm/%40metamask/cryptography	npm		1	2	1	0	2	0	0	aes-gcm,ed25519,hkdf,sha-256,sha-384,sha-512
-pkg:npm/%40metamask/eth-sig-util	npm		67	81	19	53	73	0	0	keccak-256,x25519,xsalsa20-poly1305
+pkg:npm/%40metamask/eth-sig-util	npm		80	96	21	59	85	0	0	keccak-256,x25519,xsalsa20-poly1305
 pkg:npm/%40metamask/scure-bip39	npm		2	3	2	3	2	0	0	bip39
 pkg:npm/%40near-js/crypto	npm		4	5	7	2	3	0	0	ecdsa-secp256k1,ed25519
 pkg:npm/%40near-js/signers	npm		4	5	2	1	3	0	0	sha-256
-pkg:npm/%40noble/ciphers	npm		87	116	23	45	158	0	0	aes,aes-gcm,chacha20
-pkg:npm/%40noble/curves	npm		140	216	109	282	624	0	0	ecdsa-p256,ecdsa-secp256k1
-pkg:npm/%40noble/ed25519	npm		21	23	5	18	15	0	0	ed25519
-pkg:npm/%40noble/hashes	npm		162	255	123	423	729	0	0	keccak-256,sha-256,sha3-256
+pkg:npm/%40noble/ciphers	npm		91	121	23	46	164	0	0	aes,aes-gcm,chacha20
+pkg:npm/%40noble/curves	npm		159	241	111	307	665	0	0	ecdsa-p256,ecdsa-secp256k1
+pkg:npm/%40noble/ed25519	npm		22	24	5	18	16	0	0	ed25519
+pkg:npm/%40noble/hashes	npm		186	287	127	458	787	0	0	keccak-256,sha-256,sha3-256
 pkg:npm/%40noble/post-quantum	npm		8	9	7	1	8	0	0	ml-dsa-65,ml-kem
-pkg:npm/%40noble/secp256k1	npm		95	125	12	89	125	0	0	bip340,ecdsa-secp256k1
+pkg:npm/%40noble/secp256k1	npm		114	147	14	99	141	0	0	bip340,ecdsa-secp256k1
 pkg:npm/%40node-rs/argon2	npm		0	0	0	0	0	0	0	argon2
 pkg:npm/%40node-rs/bcrypt	npm		0	0	0	0	0	0	0	bcrypt
-pkg:npm/%40nomicfoundation/ethereumjs-ethash	npm		22	24	0	16	21	0	0	ethash,keccak-256
-pkg:npm/%40nomicfoundation/ethereumjs-verkle	npm		3	4	0	1	4	0	0	verkle-ipa
-pkg:npm/%40nomicfoundation/hardhat-keystore	npm		8	9	12	2	7	0	0	aes-gcm-siv,hmac,scrypt,sha-256
-pkg:npm/%40openzeppelin/contracts	npm	https://github.com/OpenZeppelin/openzeppelin-contracts	95	125	304	35	203	0	12	ecdsa-secp256k1,merkle-tree
-pkg:npm/%40openzeppelin/contracts-upgradeable	npm	https://github.com/OpenZeppelin/openzeppelin-contracts-upgradeable	58	72	161	19	94	0	6	ecdsa-secp256k1,merkle-tree
-pkg:npm/%40openzeppelin/merkle-tree	npm	https://github.com/OpenZeppelin/merkle-tree	9	11	10	1	9	0	0	keccak-256,merkle-tree
+pkg:npm/%40nomicfoundation/ethereumjs-ethash	npm		31	33	0	20	26	0	0	ethash,keccak-256
+pkg:npm/%40nomicfoundation/ethereumjs-verkle	npm		4	5	0	1	5	0	0	verkle-ipa
+pkg:npm/%40nomicfoundation/hardhat-keystore	npm		9	10	13	2	7	0	0	aes-gcm-siv,hmac,scrypt,sha-256
+pkg:npm/%40openzeppelin/contracts	npm	https://github.com/OpenZeppelin/openzeppelin-contracts	113	145	344	49	239	0	14	ecdsa-secp256k1,merkle-tree
+pkg:npm/%40openzeppelin/contracts-upgradeable	npm	https://github.com/OpenZeppelin/openzeppelin-contracts-upgradeable	70	85	175	26	105	0	6	ecdsa-secp256k1,merkle-tree
+pkg:npm/%40openzeppelin/merkle-tree	npm	https://github.com/OpenZeppelin/merkle-tree	10	12	11	1	10	0	0	keccak-256,merkle-tree
 pkg:npm/%40otplib/plugin-crypto	npm	https://github.com/yeojz/otplib/tree/master/packages/otplib-plugin-crypto	1	1	0	1	0	0	0	hmac
 pkg:npm/%40panva/hkdf	npm		1	1	0	1	0	0	0	hkdf
 pkg:npm/%40particle-network/crypto	npm		3	4	0	1	3	0	0	aes
-pkg:npm/%40peculiar/webcrypto	npm		19	22	4	3	25	0	0	aes,aes-gcm,hmac,rsa-encryption,sha-256
+pkg:npm/%40peculiar/webcrypto	npm		21	24	4	3	27	0	0	aes,aes-gcm,hmac,rsa-encryption,sha-256
 pkg:npm/%40peculiar/x509	npm		17	22	2	8	17	0	0	ecdsa-p256,sha-256
 pkg:npm/%40polkadot/keyring	npm		9	11	11	3	12	0	0	ecdsa-secp256k1,ed25519,sr25519
 pkg:npm/%40polkadot/util-crypto	npm		10	13	15	3	13	0	0	ed25519,sr25519
@@ -643,242 +643,242 @@ pkg:npm/%40rabby-wallet/wc-iso-crypto	npm		1	1	0	0	1	0	0	aes,hmac,sha-256
 pkg:npm/%40railgun-community/curve25519-scalarmult-wasm	npm		2	3	1	1	2	0	0	edwards25519
 pkg:npm/%40railgun-community/poseidon-hash-wasm	npm		2	3	1	1	2	0	0	poseidon
 pkg:npm/%40reclaimprotocol/zk-symmetric-crypto	npm	https://github.com/reclaimprotocol/zk-symmetric-crypto	1	2	2	2	0	0	0	aes,chacha20
-pkg:npm/%40scure/bip32	npm		128	197	23	194	367	0	0	bip32
-pkg:npm/%40scure/bip39	npm		130	199	25	205	364	0	0	bip39
+pkg:npm/%40scure/bip32	npm		147	221	23	213	397	0	0	bip32
+pkg:npm/%40scure/bip39	npm		149	223	25	224	394	0	0	bip39
 pkg:npm/%40scure/btc-signer	npm		5	5	9	0	5	0	0	bip340,ecdsa-secp256k1,ripemd-160,sha-256
 pkg:npm/%40scure/sr25519	npm		3	4	0	2	2	0	0	sr25519,strobe128
 pkg:npm/%40scure/starknet	npm		9	9	1	5	7	0	0	poseidon,stark-pedersen
 pkg:npm/%40sentio/fuel-ts-crypto	npm	https://github.com/FuelLabs/fuels-ts	1	1	0	0	1	0	0	aes
 pkg:npm/%40serenity-kit/noble-sodium	npm	https://github.com/serenity-kit/noble-sodium	1	1	0	0	1	0	0	ed25519,x25519,xsalsa20-poly1305
 pkg:npm/%40smithy/md5-js	npm		6	6	0	2	6	0	0	md5
-pkg:npm/%40smithy/signature-v4	npm		25	25	0	10	18	0	0	hmac,sha-256
-pkg:npm/%40solana/keys	npm		28	33	0	8	37	0	0	ed25519
-pkg:npm/%40solana/signers	npm		28	33	2	8	37	0	0	ed25519
+pkg:npm/%40smithy/signature-v4	npm		27	27	0	11	19	0	0	hmac,sha-256
+pkg:npm/%40solana/keys	npm		31	37	0	8	42	0	0	ed25519
+pkg:npm/%40solana/signers	npm		31	37	2	8	42	0	0	ed25519
 pkg:npm/%40solana/wallet-adapter-unsafe-burner	npm		4	5	0	1	4	0	0	ed25519
 pkg:npm/%40stablelib/blake2b	npm		4	5	0	1	4	0	0	blake2b
 pkg:npm/%40stablelib/blake2s	npm		2	2	0	0	12	0	0	blake2s
 pkg:npm/%40stablelib/blake2xs	npm		2	2	0	0	12	0	0	blake2xs
-pkg:npm/%40stablelib/chacha	npm		23	24	0	7	22	0	0	chacha20
-pkg:npm/%40stablelib/chacha20poly1305	npm		23	24	0	7	22	0	0	chacha20-poly1305
-pkg:npm/%40stablelib/ed25519	npm		26	27	0	5	26	0	0	ed25519
-pkg:npm/%40stablelib/hkdf	npm		22	23	0	5	22	0	0	hkdf
-pkg:npm/%40stablelib/hmac	npm		23	25	0	6	23	0	0	hmac
+pkg:npm/%40stablelib/chacha	npm		24	25	0	7	23	0	0	chacha20
+pkg:npm/%40stablelib/chacha20poly1305	npm		24	25	0	7	23	0	0	chacha20-poly1305
+pkg:npm/%40stablelib/ed25519	npm		27	28	0	5	27	0	0	ed25519
+pkg:npm/%40stablelib/hkdf	npm		23	24	0	5	23	0	0	hkdf
+pkg:npm/%40stablelib/hmac	npm		24	26	0	6	24	0	0	hmac
 pkg:npm/%40stablelib/nacl	npm		2	3	0	1	2	0	0	x25519,xsalsa20-poly1305
 pkg:npm/%40stablelib/pbkdf2	npm		2	3	0	1	2	0	0	pbkdf2
-pkg:npm/%40stablelib/poly1305	npm		24	26	0	8	23	0	0	poly1305
-pkg:npm/%40stablelib/random	npm		28	32	10	9	30	0	0	csprng-sampling
+pkg:npm/%40stablelib/poly1305	npm		25	27	0	8	24	0	0	poly1305
+pkg:npm/%40stablelib/random	npm		29	33	10	9	31	0	0	csprng-sampling
 pkg:npm/%40stablelib/salsa20	npm		2	3	0	1	2	0	0	salsa20
-pkg:npm/%40stablelib/sha256	npm	https://github.com/StableLib/stablelib	23	25	15	5	23	0	0	sha-256
-pkg:npm/%40stablelib/sha512	npm		26	27	0	5	26	0	0	sha-512
-pkg:npm/%40stablelib/x25519	npm		23	25	0	6	24	0	0	x25519
+pkg:npm/%40stablelib/sha256	npm	https://github.com/StableLib/stablelib	24	26	15	5	24	0	0	sha-256
+pkg:npm/%40stablelib/sha512	npm		27	28	0	5	27	0	0	sha-512
+pkg:npm/%40stablelib/x25519	npm		24	26	0	6	25	0	0	x25519
 pkg:npm/%40stablelib/x25519-session	npm		1	1	0	0	1	0	0	blake2b,x25519
 pkg:npm/%40taceo/poseidon2	npm		1	2	0	0	2	0	0	poseidon2
-pkg:npm/%40tetherto/wdk-wallet	npm		3	3	5	1	0	0	0	bip39
+pkg:npm/%40tetherto/wdk-wallet	npm		4	4	7	1	0	0	0	bip39
 pkg:npm/%40tetherto/wdk-wallet-evm	npm		3	3	5	1	0	0	0	bip32,ecdsa-secp256k1,hmac,ripemd-160,sha-256
-pkg:npm/%40textile/crypto	npm		5	6	0	1	5	0	0	xsalsa20-poly1305
+pkg:npm/%40textile/crypto	npm		6	7	0	1	6	0	0	xsalsa20-poly1305
 pkg:npm/%40ton/crypto	npm		12	13	35	2	7	0	0	hmac,pbkdf2,sha-256,sha-512
 pkg:npm/%40ton/crypto-primitives	npm		10	11	0	9	7	0	0	hmac,pbkdf2,sha-256,sha-512
 pkg:npm/%40toruslabs/eccrypto	npm		5	6	1	2	6	0	0	ecdh-secp256k1,ecdsa-secp256k1,ecies,hmac
 pkg:npm/%40toruslabs/openlogin-ed25519	npm	https://github.com/torusresearch/OpenLoginSdk	1	1	0	1	0	0	0	ed25519
 pkg:npm/%40toruslabs/tweetnacl-js	npm		1	1	0	1	0	0	0	ed25519,sha-512,x25519,xsalsa20-poly1305
 pkg:npm/%40truffle/hdwallet	npm		6	6	0	3	3	0	0	bip32,hmac,sha-512
-pkg:npm/%40truffle/hdwallet-provider	npm		14	15	24	2	10	0	0	bip39
-pkg:npm/%40trufflesuite/eth-sig-util	npm		8	9	0	2	7	0	0	ecdsa-secp256k1
+pkg:npm/%40truffle/hdwallet-provider	npm		15	16	25	2	11	0	0	bip39
+pkg:npm/%40trufflesuite/eth-sig-util	npm		9	10	0	2	8	0	0	ecdsa-secp256k1
 pkg:npm/%40turnkey/crypto	npm		5	5	0	0	8	0	0	aes-gcm,hkdf,hpke,sha-256
 pkg:npm/%40turnkey/wallet-stamper	npm		5	5	0	0	8	0	0	ecdsa-secp256k1
-pkg:npm/%40walletconnect/core	npm		57	64	14	28	106	0	0	ed25519,x25519
+pkg:npm/%40walletconnect/core	npm		58	66	14	28	109	0	0	ed25519,x25519
 pkg:npm/%40walletconnect/crypto	npm		10	10	0	10	7	0	0	aes,hmac,sha-256,sha-512
 pkg:npm/%40walletconnect/iso-crypto	npm		8	8	3	10	5	0	0	aes,hmac,sha-256
-pkg:npm/%40walletconnect/relay-auth	npm		53	60	0	11	59	0	0	ed25519
-pkg:npm/%40walletconnect/utils	npm		57	64	22	27	109	0	0	chacha20-poly1305,sha-256,x25519
+pkg:npm/%40walletconnect/relay-auth	npm		54	62	0	11	61	0	0	ed25519
+pkg:npm/%40walletconnect/utils	npm		58	66	22	27	112	0	0	chacha20-poly1305,sha-256,x25519
 pkg:npm/%40web3-js/scrypt-shim	npm		3	3	0	0	14	0	0	scrypt
 pkg:npm/%40zk-kit/baby-jubjub	npm		3	4	0	0	5	0	0	baby-jubjub
 pkg:npm/%40zk-kit/eddsa-poseidon	npm		3	4	0	0	5	0	0	eddsa-poseidon
 pkg:npm/%40zk-kit/poseidon-cipher	npm		3	4	0	0	5	0	0	poseidon
 pkg:npm/%40zkpassport/poseidon2	npm		1	2	0	0	2	0	0	poseidon2
-pkg:npm/aes-js	npm		136	204	3	197	259	0	0	aes
+pkg:npm/aes-js	npm		155	228	3	217	283	0	0	aes
 pkg:npm/apache-md5	npm		3	3	0	2	2	0	0	md5
 pkg:npm/argon2	npm		0	0	0	0	0	0	0	argon2
 pkg:npm/asmcrypto.js	npm		6	7	4	5	2	0	0	aes-gcm,cmac,hmac,pbkdf2,sha-1,sha-256,sha-512
-pkg:npm/bare-crypto	npm		2	2	0	2	0	0	0	hmac,pbkdf2,sha-256
+pkg:npm/bare-crypto	npm		3	4	0	4	0	0	0	hmac,pbkdf2,sha-256
 pkg:npm/bcrypt	npm		0	0	0	0	0	0	0	bcrypt
-pkg:npm/bcrypt-pbkdf	npm		91	109	0	54	94	0	0	bcrypt-pbkdf
+pkg:npm/bcrypt-pbkdf	npm		104	124	0	59	104	0	0	bcrypt-pbkdf
 pkg:npm/bcryptjs	npm		5	5	2	2	3	0	0	bcrypt
 pkg:npm/bcrypto	npm		3	3	0	2	1	0	0	blake2b,blake2s,chacha20,ed25519,sha-256
 pkg:npm/bip-schnorr	npm		5	6	0	1	5	0	0	bip340
-pkg:npm/bip32	npm		28	33	12	28	38	0	0	bip32
-pkg:npm/bip39	npm		68	83	31	46	109	0	0	bip39
+pkg:npm/bip32	npm		28	34	12	28	39	0	0	bip32
+pkg:npm/bip39	npm		72	89	35	47	112	0	0	bip39
 pkg:npm/bip39-light	npm		3	3	0	2	2	0	0	bip39,pbkdf2,sha-256
 pkg:npm/bitauth	npm	https://github.com/bitpay/bitauth	1	1	0	0	1	0	0	ecdsa-secp256k1
 pkg:npm/bitcoinjs-lib	npm		16	19	49	2	13	0	0	ripemd-160,sha-1,sha-256
 pkg:npm/blake-hash	npm		17	22	0	4	19	0	0	blake-256
 pkg:npm/blake2b	npm		11	13	1	3	9	0	0	blake2b
 pkg:npm/blake2b-wasm	npm		15	19	0	8	14	0	0	blake2b
-pkg:npm/blake3-wasm	npm		2	2	0	0	2	0	0	blake3
-pkg:npm/blakejs	npm		121	166	6	113	141	0	0	blake2b,blake2s
-pkg:npm/browserify-aes	npm		121	166	1	108	149	0	0	aes
-pkg:npm/browserify-cipher	npm		81	96	0	43	86	0	0	aes,des
+pkg:npm/blake3-wasm	npm		3	3	0	0	3	0	0	blake3
+pkg:npm/blakejs	npm		139	187	6	122	154	0	0	blake2b,blake2s
+pkg:npm/browserify-aes	npm		139	187	1	117	162	0	0	aes
+pkg:npm/browserify-cipher	npm		86	101	0	44	90	0	0	aes,des
 pkg:npm/browserify-sha3	npm		2	2	0	0	5	0	0	keccak-256
-pkg:npm/browserify-sign	npm		81	97	0	46	88	0	0	ecdsa,rsa
-pkg:npm/bs58check	npm		122	165	24	123	160	0	0	sha-256
+pkg:npm/browserify-sign	npm		86	102	0	47	92	0	0	ecdsa,rsa
+pkg:npm/bs58check	npm		139	186	24	132	173	0	0	sha-256
 pkg:npm/c-kzg	npm		3	3	6	0	3	0	0	kzg
 pkg:npm/chacha	npm		1	1	0	1	0	0	0	chacha20
 pkg:npm/circomlib	npm	https://github.com/iden3/circomlib	5	6	9	0	5	0	0	eddsa-poseidon,poseidon
 pkg:npm/circomlibjs	npm	https://github.com/iden3/circomlibjs	4	5	9	0	3	0	0	eddsa-poseidon,poseidon
-pkg:npm/cookie-signature	npm		111	142	0	73	128	0	0	hmac,sha-256
-pkg:npm/create-ecdh	npm		81	96	0	43	86	0	0	ecdh-p256,ecdh-secp256k1
-pkg:npm/create-hash	npm		126	172	6	121	168	0	0	md5,sha-256
-pkg:npm/create-hmac	npm		124	169	2	115	154	0	0	hmac
+pkg:npm/cookie-signature	npm		120	153	0	76	136	0	0	hmac,sha-256
+pkg:npm/create-ecdh	npm		86	101	0	44	90	0	0	ecdh-p256,ecdh-secp256k1
+pkg:npm/create-hash	npm		143	193	6	130	183	0	0	md5,sha-256
+pkg:npm/create-hmac	npm		142	190	2	124	167	0	0	hmac
 pkg:npm/cross-sha256	npm		1	1	0	0	1	0	0	sha-256
-pkg:npm/crypto-browserify	npm		84	98	33	43	87	0	0	aes,hmac,pbkdf2,sha-256,sha-512
+pkg:npm/crypto-browserify	npm		89	103	33	44	91	0	0	aes,hmac,pbkdf2,sha-256,sha-512
 pkg:npm/crypto-es	npm		4	4	0	0	4	0	0	aes,des,md5,sha-256,sha-512
-pkg:npm/crypto-hash	npm		9	9	0	12	9	0	0	sha-256,sha-384,sha-512
-pkg:npm/crypto-js	npm		51	61	9	18	64	0	0	aes,sha-256
-pkg:npm/crypto-random-string	npm		49	62	0	30	64	0	0	csprng-sampling
+pkg:npm/crypto-hash	npm		12	13	0	13	12	0	0	sha-256,sha-384,sha-512
+pkg:npm/crypto-js	npm		54	65	9	20	66	0	0	aes,sha-256
+pkg:npm/crypto-random-string	npm		52	65	0	30	68	0	0	csprng-sampling
 pkg:npm/crypto-wallet-core	npm		1	1	0	0	1	0	0	bip32,bip39,ecdsa-secp256k1
 pkg:npm/curve25519-js	npm		2	2	0	0	2	0	0	x25519
-pkg:npm/des.js	npm		81	96	0	46	86	0	0	des
+pkg:npm/des.js	npm		86	101	0	47	90	0	0	des
 pkg:npm/did-jwt	npm		3	4	3	1	3	0	0	ecdsa-p256,ecdsa-secp256k1,ed25519,sha-256
-pkg:npm/diffie-hellman	npm		81	96	0	43	86	0	0	finite-field-dh
+pkg:npm/diffie-hellman	npm		86	101	0	44	90	0	0	finite-field-dh
 pkg:npm/eccrypto	npm		7	7	0	8	6	0	0	ecdh-secp256k1,ecdsa-secp256k1,ecies,hmac
-pkg:npm/eciesjs	npm		29	33	2	5	34	0	0	ecies
+pkg:npm/eciesjs	npm		30	35	2	5	36	0	0	ecies
 pkg:npm/ecurve	npm		8	11	0	3	8	0	0	p256-group,secp256k1-group
 pkg:npm/ed25519-hd-key	npm		5	5	4	0	5	0	0	hmac,sha-512,slip10
-pkg:npm/ed2curve	npm		10	11	0	1	10	0	0	edwards25519-montgomery-map
-pkg:npm/elliptic	npm		149	214	41	171	291	0	0	ecdsa,ecdsa-p256,ecdsa-secp256k1
+pkg:npm/ed2curve	npm		10	12	0	1	11	0	0	edwards25519-montgomery-map
+pkg:npm/elliptic	npm		167	237	41	184	312	0	0	ecdsa,ecdsa-p256,ecdsa-secp256k1
 pkg:npm/eosjs-ecc	npm		3	4	2	1	2	0	0	aes,ecdsa-secp256k1,hmac,ripemd-160,sha-256,sha-512
 pkg:npm/eth-crypto	npm		6	6	1	8	5	0	0	ecies,keccak-256
-pkg:npm/eth-ens-namehash	npm		68	78	4	41	66	0	0	keccak-256
-pkg:npm/eth-lib	npm		63	73	1	88	142	0	0	ecdsa-secp256k1,keccak-256
-pkg:npm/eth-sig-util	npm		50	54	24	26	88	0	0	ecdsa-secp256k1,keccak-256,x25519,xsalsa20-poly1305
-pkg:npm/ethashjs	npm		30	32	0	9	32	0	0	ethash,keccak-256
-pkg:npm/ethereum-cryptography	npm		128	190	15	233	326	0	0	ecdsa-secp256k1,keccak-256,sha-256
-pkg:npm/ethereumjs-abi	npm		76	94	18	65	109	0	0	keccak-256
-pkg:npm/ethereumjs-util	npm		104	140	69	187	314	0	0	ecdsa-secp256k1,keccak-256,ripemd-160,sha-256
-pkg:npm/ethereumjs-wallet	npm		46	51	26	12	50	0	0	aes,keccak-256,pbkdf2,scrypt
-pkg:npm/ethers	npm		137	207	564	112	308	0	0	ecdsa-secp256k1,keccak-256
+pkg:npm/eth-ens-namehash	npm		77	88	4	44	73	0	0	keccak-256
+pkg:npm/eth-lib	npm		72	83	1	96	159	0	0	ecdsa-secp256k1,keccak-256
+pkg:npm/eth-sig-util	npm		56	60	30	26	93	0	0	ecdsa-secp256k1,keccak-256,x25519,xsalsa20-poly1305
+pkg:npm/ethashjs	npm		32	34	0	9	34	0	0	ethash,keccak-256
+pkg:npm/ethereum-cryptography	npm		147	214	15	260	364	0	0	ecdsa-secp256k1,keccak-256,sha-256
+pkg:npm/ethereumjs-abi	npm		92	111	20	73	121	0	0	keccak-256
+pkg:npm/ethereumjs-util	npm		122	161	79	207	345	0	0	ecdsa-secp256k1,keccak-256,ripemd-160,sha-256
+pkg:npm/ethereumjs-wallet	npm		51	56	28	13	53	0	0	aes,keccak-256,pbkdf2,scrypt
+pkg:npm/ethers	npm		157	233	640	131	345	0	0	ecdsa-secp256k1,keccak-256
 pkg:npm/expo-crypto	npm		7	8	7	2	5	0	0	md5,sha-1,sha-256,sha-384,sha-512
-pkg:npm/fast-sha256	npm		14	16	4	2	14	0	0	hmac,pbkdf2,sha-256
+pkg:npm/fast-sha256	npm		14	17	4	2	15	0	0	hmac,pbkdf2,sha-256
 pkg:npm/forge-light	npm	https://github.com/kintaB/custom-forge	3	5	2	2	4	0	0	aes,hmac,md5,rsa,sha-1,sha-256,sha-512
-pkg:npm/futoin-hkdf	npm		9	10	0	2	20	0	0	hkdf
-pkg:npm/git-sha1	npm		1	1	0	1	0	0	0	sha-1
+pkg:npm/futoin-hkdf	npm		10	11	0	2	21	0	0	hkdf
+pkg:npm/git-sha1	npm		2	2	0	1	1	0	0	sha-1
 pkg:npm/hash-wasm	npm		6	6	1	1	17	0	0	argon2,blake2b,blake2s,blake3,sha-256,sha-512
-pkg:npm/hash.js	npm		150	216	2	180	258	0	0	hmac,ripemd-160,sha-1,sha-256,sha-512
-pkg:npm/hasha	npm		19	23	2	2	22	0	0	md5,sha-1,sha-256,sha-512
+pkg:npm/hash.js	npm		168	239	2	195	280	0	0	hmac,ripemd-160,sha-1,sha-256,sha-512
+pkg:npm/hasha	npm		20	24	2	2	23	0	0	md5,sha-1,sha-256,sha-512
 pkg:npm/hashery	npm		12	13	0	4	10	0	0	sha-256,sha-384,sha-512
 pkg:npm/hdkey	npm		15	19	7	4	17	0	0	bip32,hmac,ripemd-160,sha-512
-pkg:npm/hmac-drbg	npm		150	215	2	143	209	0	0	hmac-drbg
+pkg:npm/hmac-drbg	npm		168	238	2	153	224	0	0	hmac-drbg
 pkg:npm/hpke-js	npm		5	5	0	0	5	0	0	hpke
-pkg:npm/http-signature	npm		84	100	0	53	85	0	0	ecdsa,ed25519,hmac,rsa
-pkg:npm/iron-webcrypto	npm		51	56	0	10	54	0	0	aes,hmac,pbkdf2,sha-256
+pkg:npm/http-signature	npm		96	114	0	58	94	0	0	ecdsa,ed25519,hmac,rsa
+pkg:npm/iron-webcrypto	npm		52	58	0	10	56	0	0	aes,hmac,pbkdf2,sha-256
 pkg:npm/isomorphic-webcrypto	npm		3	4	0	2	2	0	0	ecdsa-p256,ecdsa-p384,hmac,rsa,sha-256
-pkg:npm/jose	npm		39	44	11	12	47	0	0	aes,ecdsa-p256,ecdsa-p384,ed25519,hmac,rsa
+pkg:npm/jose	npm		40	45	11	12	48	0	0	aes,ecdsa-p256,ecdsa-p384,ed25519,hmac,rsa
 pkg:npm/js-crypto-hash	npm		1	1	0	0	1	0	0	sha-256,sha-384,sha-512
 pkg:npm/js-crypto-hkdf	npm		1	1	0	0	1	0	0	hkdf
 pkg:npm/js-crypto-hmac	npm		1	1	0	0	1	0	0	hmac
 pkg:npm/js-crypto-random	npm	https://github.com/junkurihara/jscu	1	1	0	0	1	0	0	csprng-sampling
 pkg:npm/js-scrypt	npm	https://github.com/tracker1/node-js-scrypt	1	1	1	0	0	0	0	scrypt
 pkg:npm/js-sha1	npm		1	1	2	0	0	0	0	sha-1
-pkg:npm/js-sha256	npm		23	25	4	20	19	0	0	sha-256
-pkg:npm/js-sha3	npm		140	206	19	198	260	0	0	keccak-256,sha3-256
-pkg:npm/js-sha512	npm		12	13	6	15	8	0	0	sha-512
-pkg:npm/jscrypto	npm		11	12	3	23	7	0	0	aes,des,sha-1,sha-256
+pkg:npm/js-sha256	npm		26	29	4	21	22	0	0	sha-256
+pkg:npm/js-sha3	npm		158	229	19	216	287	0	0	keccak-256,sha3-256
+pkg:npm/js-sha512	npm		13	14	6	16	8	0	0	sha-512
+pkg:npm/jscrypto	npm		12	13	3	24	7	0	0	aes,des,sha-1,sha-256
 pkg:npm/jsonwebtoken	npm		19	24	5	6	18	0	0	ecdsa,hmac,rsa
 pkg:npm/jssha	npm		11	12	2	9	7	0	0	hmac,sha-1,sha-256,sha-384,sha-512,sha3-256
-pkg:npm/jwa	npm		29	36	0	13	33	0	0	ecdsa,hmac,rsa
-pkg:npm/jws	npm		29	36	4	13	33	0	0	ecdsa,hmac,rsa
-pkg:npm/keccak	npm		124	176	11	135	236	0	0	keccak-256
-pkg:npm/keccak256	npm		17	18	29	11	21	0	0	keccak-256
+pkg:npm/jwa	npm		29	37	0	13	34	0	0	ecdsa,hmac,rsa
+pkg:npm/jws	npm		29	37	4	13	34	0	0	ecdsa,hmac,rsa
+pkg:npm/keccak	npm		141	197	11	144	253	0	0	keccak-256
+pkg:npm/keccak256	npm		19	20	31	12	21	0	0	keccak-256
 pkg:npm/keccakjs	npm		2	2	0	0	5	0	0	keccak-256
 pkg:npm/key-did-provider-ed25519	npm		1	2	6	0	3	0	0	ed25519,x25519
-pkg:npm/libp2p-crypto	npm		6	7	0	4	5	0	0	aes,ed25519,hmac,pbkdf2
+pkg:npm/libp2p-crypto	npm		7	8	0	4	6	0	0	aes,ed25519,hmac,pbkdf2
 pkg:npm/libp2p-crypto-secp256k1	npm	https://github.com/libp2p/js-libp2p-crypto-secp256k1	1	1	0	2	0	0	0	ecdsa-secp256k1
 pkg:npm/libsodium	npm		13	15	0	16	13	0	0	chacha20-poly1305,ed25519
-pkg:npm/libsodium-sumo	npm		18	22	0	17	31	0	0	chacha20-poly1305,ed25519
+pkg:npm/libsodium-sumo	npm		19	23	0	18	31	0	0	chacha20-poly1305,ed25519
 pkg:npm/libsodium-wrappers	npm		14	16	4	16	13	0	0	chacha20-poly1305,ed25519
-pkg:npm/libsodium-wrappers-sumo	npm		18	22	3	17	31	0	0	chacha20-poly1305,ed25519
+pkg:npm/libsodium-wrappers-sumo	npm		19	23	3	18	31	0	0	chacha20-poly1305,ed25519
 pkg:npm/maci-crypto	npm		3	4	4	0	5	0	0	baby-jubjub,poseidon
-pkg:npm/mcl-wasm	npm		40	47	2	29	34	0	0	bls12-381-pairing,bn254-pairing
-pkg:npm/md5	npm		27	33	5	9	30	0	0	md5
+pkg:npm/mcl-wasm	npm		51	58	2	33	41	0	0	bls12-381-pairing,bn254-pairing
+pkg:npm/md5	npm		30	36	5	9	33	0	0	md5
 pkg:npm/md5-file	npm		5	5	0	3	2	0	0	md5
 pkg:npm/md5-hex	npm		3	4	0	2	13	0	0	md5
-pkg:npm/md5.js	npm		126	171	0	116	154	0	0	md5
-pkg:npm/merkle-patricia-tree	npm		53	60	5	36	100	0	0	keccak-256,merkle-patricia-trie
-pkg:npm/merkletreejs	npm		20	22	39	1	20	0	0	merkle-tree,sha-256
-pkg:npm/micro-eth-signer	npm		43	55	6	29	44	0	0	ecdsa-secp256k1,kzg,sha-256
+pkg:npm/md5.js	npm		143	192	0	125	167	0	0	md5
+pkg:npm/merkle-patricia-tree	npm		58	65	5	37	109	0	0	keccak-256,merkle-patricia-trie
+pkg:npm/merkletreejs	npm		21	23	41	1	20	0	0	merkle-tree,sha-256
+pkg:npm/micro-eth-signer	npm		50	64	6	33	50	0	0	ecdsa-secp256k1,kzg,sha-256
 pkg:npm/micro-key-producer	npm		2	2	3	0	1	0	0	hmac,sha-512,slip10
 pkg:npm/micro-rsa-dsa-dh	npm		1	1	0	1	0	0	0	dsa,elgamal,finite-field-dh,rsa,rsa-encryption
 pkg:npm/msrcrypto	npm		3	4	0	2	2	0	0	aes-gcm,hmac,sha-256,sha-512
-pkg:npm/multihashing-async	npm		6	7	0	4	5	0	0	keccak-256,sha-1,sha-256,sha-512,sha3-256
-pkg:npm/node-forge	npm		66	76	12	24	65	0	0	aes,rsa,sha-256
+pkg:npm/multihashing-async	npm		9	10	0	4	8	0	0	keccak-256,sha-1,sha-256,sha-512,sha3-256
+pkg:npm/node-forge	npm		68	79	12	24	68	0	0	aes,rsa,sha-256
 pkg:npm/node-rsa	npm		3	3	2	0	1	0	0	rsa,rsa-encryption
-pkg:npm/object-hash	npm		54	61	4	33	42	0	0	md5,sha-1
-pkg:npm/ohash	npm		26	27	0	7	24	0	0	sha-256
-pkg:npm/openzeppelin-solidity	npm	https://github.com/OpenZeppelin/openzeppelin-contracts	6	6	9	1	28	0	0	ecdsa-secp256k1
-pkg:npm/ox	npm		75	97	11	48	194	0	0	ecdsa-secp256k1,keccak-256
-pkg:npm/package-hash	npm		18	22	0	2	21	0	0	sha-256
-pkg:npm/pbkdf2	npm		121	165	3	124	153	0	0	pbkdf2
+pkg:npm/object-hash	npm		55	62	4	33	43	0	0	md5,sha-1
+pkg:npm/ohash	npm		27	28	0	7	25	0	0	sha-256
+pkg:npm/openzeppelin-solidity	npm	https://github.com/OpenZeppelin/openzeppelin-contracts	7	7	9	1	29	0	0	ecdsa-secp256k1
+pkg:npm/ox	npm		78	101	11	48	201	0	0	ecdsa-secp256k1,keccak-256
+pkg:npm/package-hash	npm		19	23	0	2	22	0	0	sha-256
+pkg:npm/pbkdf2	npm		139	186	3	133	166	0	0	pbkdf2
 pkg:npm/pbkdf2-hmac	npm		0	0	0	0	0	0	0	pbkdf2
-pkg:npm/poseidon-lite	npm		19	26	16	7	23	0	0	poseidon
+pkg:npm/poseidon-lite	npm		20	27	16	8	23	0	0	poseidon
 pkg:npm/poseidon-solidity	npm		2	3	8	0	3	0	0	poseidon
-pkg:npm/public-encrypt	npm		81	96	0	43	86	0	0	rsa-encryption
+pkg:npm/public-encrypt	npm		86	101	0	44	90	0	0	rsa-encryption
 pkg:npm/react-native-aes-crypto	npm		4	4	3	0	4	0	0	aes,hmac,pbkdf2,sha-1,sha-256
 pkg:npm/react-native-crypto	npm		5	5	2	0	5	0	0	hmac,md5,pbkdf2,sha-1,sha-256,sha-384,sha-512
 pkg:npm/react-native-device-crypto	npm	https://github.com/arifaydogmus/react-native-device-crypto	1	1	0	0	1	0	0	ecdsa-p256
 pkg:npm/react-native-quick-crypto	npm		7	7	11	0	8	0	0	hkdf,hmac,pbkdf2,scrypt
 pkg:npm/react-native-scrypt	npm	https://github.com/crypho/react-native-scrypt	1	1	1	0	1	0	0	scrypt
-pkg:npm/ripemd160	npm		127	175	3	122	176	0	0	ripemd-160
-pkg:npm/ripemd160-min	npm		29	33	0	32	16	0	0	ripemd-160
-pkg:npm/rust-verkle-wasm	npm		3	4	0	1	4	0	0	verkle-ipa
+pkg:npm/ripemd160	npm		144	196	3	131	191	0	0	ripemd-160
+pkg:npm/ripemd160-min	npm		33	37	0	34	18	0	0	ripemd-160
+pkg:npm/rust-verkle-wasm	npm		4	5	0	1	5	0	0	verkle-ipa
 pkg:npm/scrypt	npm	https://github.com/barrysteyn/node-scrypt	1	1	0	0	1	0	0	scrypt
-pkg:npm/scrypt-async	npm		6	7	0	1	6	0	0	scrypt
-pkg:npm/scrypt-js	npm		121	172	3	157	211	0	0	scrypt
+pkg:npm/scrypt-async	npm		7	8	0	1	7	0	0	scrypt
+pkg:npm/scrypt-js	npm		139	195	3	173	234	0	0	scrypt
 pkg:npm/scrypt.js	npm	https://github.com/axic/scrypt.js	2	2	0	0	3	0	0	scrypt
-pkg:npm/scryptsy	npm		39	41	0	14	54	0	0	scrypt
-pkg:npm/secp256k1	npm		116	157	25	152	173	0	0	ecdsa-secp256k1
-pkg:npm/sha.js	npm		135	187	3	120	172	0	0	sha-1,sha-256,sha-512
-pkg:npm/sha1	npm		66	77	0	47	55	0	0	sha-1
+pkg:npm/scryptsy	npm		41	43	0	14	57	0	0	scrypt
+pkg:npm/secp256k1	npm		133	178	26	161	190	0	0	ecdsa-secp256k1
+pkg:npm/sha.js	npm		152	208	3	129	186	0	0	sha-1,sha-256,sha-512
+pkg:npm/sha1	npm		81	94	1	54	65	0	0	sha-1
 pkg:npm/sha1-file	npm		1	1	0	0	1	0	0	sha-1
 pkg:npm/sha256	npm	https://github.com/cryptocoinjs/sha256	0	0	0	0	0	0	0	sha-256
 pkg:npm/sha256-file	npm		1	1	0	0	1	0	0	sha-256
 pkg:npm/sha256-uint8array	npm		11	14	0	2	16	0	0	sha-256
-pkg:npm/sha3	npm		33	36	4	29	22	0	0	keccak-256,sha3-256
+pkg:npm/sha3	npm		37	40	4	31	24	0	0	keccak-256,sha3-256
 pkg:npm/simple-crypto-js	npm	https://github.com/danang-id/simple-crypto-js	1	1	0	0	1	0	0	aes
 pkg:npm/sjcl	npm		9	9	1	2	7	0	0	aes,sha-256
 pkg:npm/snarkjs	npm		11	16	15	3	13	0	0	groth16,plonk
-pkg:npm/sodium-native	npm		8	11	2	5	6	0	0	chacha20-poly1305,sha-256,sha-512
-pkg:npm/sodium-universal	npm	https://github.com/holepunchto/sodium-universal	2	2	0	2	0	0	0	blake2b,ed25519,x25519,xsalsa20-poly1305
-pkg:npm/solady	npm	https://github.com/Vectorized/solady	12	13	38	1	14	0	1	ecdsa-secp256k1,merkle-tree
-pkg:npm/solmate	npm	https://github.com/transmissions11/solmate	4	4	17	0	3	0	0	merkle-tree
-pkg:npm/spark-md5	npm		15	19	0	10	17	0	0	md5
+pkg:npm/sodium-native	npm		9	12	2	6	6	0	0	chacha20-poly1305,sha-256,sha-512
+pkg:npm/sodium-universal	npm	https://github.com/holepunchto/sodium-universal	3	3	2	2	0	0	0	blake2b,ed25519,x25519,xsalsa20-poly1305
+pkg:npm/solady	npm	https://github.com/Vectorized/solady	15	16	39	1	19	0	1	ecdsa-secp256k1,merkle-tree
+pkg:npm/solmate	npm	https://github.com/transmissions11/solmate	5	5	18	0	4	0	0	merkle-tree
+pkg:npm/spark-md5	npm		16	20	0	10	19	0	0	md5
 pkg:npm/starknet	npm		8	8	11	5	6	0	0	poseidon,stark-pedersen
-pkg:npm/tiny-secp256k1	npm		32	37	7	26	40	0	0	bip340,ecdsa-secp256k1
+pkg:npm/tiny-secp256k1	npm		33	38	7	26	41	0	0	bip340,ecdsa-secp256k1
 pkg:npm/ton-crypto	npm		3	3	3	0	4	0	0	hmac,pbkdf2,sha-256,sha-512
 pkg:npm/ton-crypto-primitives	npm		3	3	0	1	2	0	0	hmac,pbkdf2,sha-256,sha-512
-pkg:npm/tweetnacl	npm		115	160	42	144	196	0	0	ed25519,poly1305,salsa20,sha-512,x25519
+pkg:npm/tweetnacl	npm		132	181	42	157	217	0	0	ed25519,poly1305,salsa20,sha-512,x25519
 pkg:npm/tweetnacl-ts	npm		1	1	0	0	1	0	0	ed25519,sha-512,x25519,xsalsa20-poly1305
 pkg:npm/unix-crypt-td-js	npm		3	3	0	2	2	0	0	des
-pkg:npm/viem	npm		89	123	421	27	175	0	0	ecdsa-secp256k1,keccak-256
+pkg:npm/viem	npm		93	129	430	27	184	0	0	ecdsa-secp256k1,keccak-256
 pkg:npm/wasmcurves	npm		12	18	0	10	18	0	0	bls12-381-pairing,bn254-pairing
 pkg:npm/webcrypto-shim	npm	https://github.com/vibornoff/webcrypto-shim	3	4	0	2	2	0	0	aes,hmac,rsa,sha-256
 pkg:pypi/argon2-cffi	pypi		1	1	0	1	0	0	0	argon2
 pkg:pypi/bcrypt	pypi		3	3	3	20	0	0	0	bcrypt
 pkg:pypi/bip32	pypi		1	1	3	0	0	0	0	bip32
 pkg:pypi/blake3	pypi		0	0	0	0	0	0	0	blake3
-pkg:pypi/ckzg	pypi		13	16	3	34	0	0	0	kzg
+pkg:pypi/ckzg	pypi		14	18	4	36	0	0	0	kzg
 pkg:pypi/coincurve	pypi		4	4	5	3	0	0	0	ecdsa-secp256k1
 pkg:pypi/cryptography	pypi		16	17	25	26	0	0	0	aes,rsa
 pkg:pypi/ecdsa	pypi		7	10	25	10	0	0	0	ecdsa
 pkg:pypi/ed25519	pypi		0	0	0	0	0	0	0	ed25519
-pkg:pypi/eth-account	pypi		13	16	10	31	0	0	0	bip32,bip39
-pkg:pypi/eth-hash	pypi		17	20	7	36	0	0	0	keccak-256
-pkg:pypi/eth-keyfile	pypi		13	16	3	35	0	0	0	pbkdf2,scrypt
-pkg:pypi/eth-keys	pypi		13	16	3	35	0	0	0	ecdsa-secp256k1
+pkg:pypi/eth-account	pypi		16	22	17	32	0	0	0	bip32,bip39
+pkg:pypi/eth-hash	pypi		20	25	11	38	0	0	0	keccak-256
+pkg:pypi/eth-keyfile	pypi		16	21	7	37	0	0	0	pbkdf2,scrypt
+pkg:pypi/eth-keys	pypi		16	21	7	37	0	0	0	ecdsa-secp256k1
 pkg:pypi/fastecdsa	pypi		2	2	1	1	0	0	0	ecdsa
 pkg:pypi/mnemonic	pypi		3	3	6	1	0	0	0	bip39
 pkg:pypi/poseidon-py	pypi	https://github.com/drknzz/poseidon-py	1	1	2	0	0	0	0	poseidon
-pkg:pypi/py-ecc	pypi		8	8	4	4	0	0	0	bls12-381-pairing,bls12-381-signature,bn254-pairing
-pkg:pypi/pycryptodome	pypi		20	25	42	37	0	0	0	aes,rsa
+pkg:pypi/py-ecc	pypi		9	10	5	6	0	0	0	bls12-381-pairing,bls12-381-signature,bn254-pairing
+pkg:pypi/pycryptodome	pypi		23	30	48	38	0	0	0	aes,rsa
 pkg:pypi/pycryptodomex	pypi		3	3	3	3	0	0	0	aes
 pkg:pypi/pynacl	pypi		14	15	18	24	0	0	0	ed25519
 pkg:pypi/pysha3	pypi	https://github.com/tiran/pysha3	3	3	4	0	0	0	0	keccak-256,sha3-256

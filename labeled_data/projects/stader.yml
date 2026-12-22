@@ -1,0 +1,20 @@
+name: Stader
+description: Stader implements liquid staking on Ethereum through its ETHx smart contracts.
+description_zh: Stader 通过 ETHx 智能合约提供以太坊流动性质押服务。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - keccak-256
+      - merkle-tree
+      - sha-256
+    cbom_project: stader
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 518298589
+          name: stader-labs/ethx

@@ -1,0 +1,18 @@
+name: Kyber Network
+description: Kyber Network provides smart contracts for routing token swaps across liquidity sources.
+description_zh: Kyber Network 提供智能合约，在不同流动性来源之间为代币兑换选择路径。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - keccak-256
+    cbom_project: kyber
+    evidence:
+      - onchain
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1031649901
+          name: KyberNetwork/ks-aggregation-router

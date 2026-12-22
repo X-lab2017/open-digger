@@ -1,0 +1,21 @@
+name: Balancer
+description: Balancer provides smart contracts for creating liquidity pools and exchanging tokens in versions 2 and 3 of the protocol.
+description_zh: Balancer 的第二版和第三版协议通过智能合约管理流动性池和代币兑换。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+    cbom_project: balancer
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 288772359
+          name: balancer/balancer-v2-monorepo
+        - id: 630655612
+          name: balancer/balancer-v3-monorepo

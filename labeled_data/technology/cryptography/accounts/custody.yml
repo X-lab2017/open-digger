@@ -40,6 +40,7 @@ meta:
       - x25519
 data:
   labels:
+    - ':projects/anchorage_digital'
     - ':projects/bitgo'
     - ':projects/fireblocks'
     - ':projects/ledger'

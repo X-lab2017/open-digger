@@ -1,0 +1,19 @@
+name: Pendle
+description: Pendle V2 separates principal and yield into tokens that can be traded independently.
+description_zh: Pendle V2 将本金与收益拆分为可独立交易的代币。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - keccak-256
+      - merkle-tree
+    cbom_project: pendle
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 580239440
+          name: pendle-finance/pendle-core-v2-public

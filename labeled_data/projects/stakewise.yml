@@ -1,0 +1,20 @@
+name: StakeWise
+description: StakeWise V3 provides liquid staking contracts for Ethereum and Gnosis.
+description_zh: StakeWise V3 为以太坊和 Gnosis 提供流动性质押合约。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+      - merkle-tree
+    cbom_project: stakewise
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 523742591
+          name: stakewise/v3-core

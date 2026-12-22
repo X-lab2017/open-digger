@@ -1,0 +1,18 @@
+name: FBTC
+description: FBTC provides smart contracts for representing bitcoin on other networks and managing transfers.
+description_zh: FBTC 通过智能合约管理比特币在其他网络上的代币表示与转移。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - keccak-256
+    cbom_project: fbtc
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 894899045
+          name: fbtc-com/fbtc-contract

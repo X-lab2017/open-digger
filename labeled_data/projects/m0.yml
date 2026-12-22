@@ -1,0 +1,22 @@
+name: M0
+description: M0 develops stablecoin infrastructure, including the base protocol and the MetaMask USD token implementation.
+description_zh: M0 开发稳定币基础设施，包括底层协议和 MetaMask USD 的代币合约。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-secp256k1
+      - keccak-256
+    cbom_project: m0
+    evidence:
+      - onchain
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1029207837
+          name: m0-platform/mUSD
+        - id: 697480127
+          name: m0-platform/protocol

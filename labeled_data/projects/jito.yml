@@ -1,0 +1,26 @@
+name: Jito
+description: Jito provides Solana programs for validator management, staking and restaking.
+description_zh: Jito 提供在 Solana 上管理验证节点、质押和再质押的程序。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - ecdsa-p256
+      - ed25519
+      - merkle-tree
+      - sha-256
+    cbom_project: jito
+    evidence:
+      - onchain
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 732099330
+          name: jito-foundation/stakenet
+        - id: 405137488
+          name: jito-foundation/jito-programs
+        - id: 833433612
+          name: jito-foundation/restaking

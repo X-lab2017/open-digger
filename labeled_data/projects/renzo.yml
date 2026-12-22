@@ -1,0 +1,19 @@
+name: Renzo
+description: Renzo publishes smart contracts for liquid restaking and the management of deposited assets.
+description_zh: Renzo 发布流动性再质押和存入资产管理合约。
+type: Project
+meta:
+  cryptography:
+    algorithms:
+      - keccak-256
+      - sha-256
+    cbom_project: renzo
+    evidence:
+      - source
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 730427950
+          name: Renzo-Protocol/contracts-public

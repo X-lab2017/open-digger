@@ -1,6 +1,6 @@
 name: Coinbase
-description: Coinbase publishes multiparty cryptography libraries and wallet development tools.
-description_zh: Coinbase 发布多方密码库和钱包开发工具。
+description: Coinbase publishes multiparty cryptography libraries, wallet development tools and wrapped token contracts.
+description_zh: Coinbase 发布多方密码库、钱包开发工具和封装代币合约。
 type: Project
 meta:
   cryptography:
@@ -49,3 +49,5 @@ data:
           name: coinbase/cdp-sdk
         - id: 881569514
           name: coinbase/agentkit
+        - id: 558100033
+          name: coinbase/wrapped-tokens-os
