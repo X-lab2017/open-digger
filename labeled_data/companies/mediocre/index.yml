@@ -1,0 +1,14 @@
+# https://chatboxai.app/en/help-center/feedback
+name: Mediocre, LLC
+description: Mediocre, LLC develops AI applications and provides access to language models.
+description_zh: Mediocre, LLC 开发 AI 应用并提供语言模型接入服务。
+type: Company
+data:
+  labels:
+    - chatboxai
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 199570308
+          name: chatboxai

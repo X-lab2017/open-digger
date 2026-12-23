@@ -1,0 +1,15 @@
+# https://github.com/aden-hive/hive/blob/main/LICENSE
+# https://www.ycombinator.com/companies/aden
+name: Aden
+description: Aden develops software for automating business processes with AI agents.
+description_zh: Aden 开发利用智能体实现业务流程自动化的软件。
+type: Company
+data:
+  labels:
+    - hive
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 262650699
+          name: aden-hive

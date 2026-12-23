@@ -1,0 +1,86 @@
+# https://marimo.io/blog/joining-coreweave
+name: marimo
+description: marimo is a reactive Python notebook for data analysis and AI development. Its team joined CoreWeave through the acquisition of Marimo.
+description_zh: marimo 是用于数据分析和 AI 开发的响应式 Python 笔记本。CoreWeave 收购 Marimo 后，原团队继续开发该项目。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 678526156
+          name: marimo-team/marimo
+        - id: 533891370
+          name: marimo-team/meps
+        - id: 653271803
+          name: marimo-team/examples
+        - id: 690068184
+          name: marimo-team/vscode-marimo
+        - id: 782239319
+          name: marimo-team/marimo-labs
+        - id: 786179056
+          name: marimo-team/quarto-marimo
+        - id: 852452488
+          name: marimo-team/spotlights
+        - id: 858888709
+          name: marimo-team/mkdocs-marimo
+        - id: 874580462
+          name: marimo-team/expd
+        - id: 882531372
+          name: marimo-team/awesome-marimo
+        - id: 898516657
+          name: marimo-team/marimo-integration-ci
+        - id: 905983804
+          name: marimo-team/marimo-gh-pages-template
+        - id: 915037333
+          name: marimo-team/marimo-uv-starter-template
+        - id: 915048275
+          name: marimo-team/marimo-poetry-starter-template
+        - id: 915064907
+          name: marimo-team/marimo-flyio-template
+        - id: 917278000
+          name: marimo-team/learn
+        - id: 923798504
+          name: marimo-team/marimo-blocks
+        - id: 925285783
+          name: marimo-team/marimo-pixi-starter-template
+        - id: 934712792
+          name: marimo-team/youtube-material
+        - id: 943367155
+          name: marimo-team/marimo-snippets
+        - id: 954363237
+          name: marimo-team/moutils
+        - id: 1016523407
+          name: marimo-team/marimo-lsp
+        - id: 1110765096
+          name: marimo-team/marimo-operator
+        - id: 1118375073
+          name: marimo-team/marimo-jupyter-extension
+        - id: 1140308269
+          name: marimo-team/education-primer
+        - id: 1154292443
+          name: marimo-team/skills
+        - id: 1157153462
+          name: marimo-team/gallery-examples
+        - id: 1165970964
+          name: marimo-team/marimo-pair
+        - id: 1211697814
+          name: marimo-team/marimo-export
+        - id: 1232926079
+          name: marimo-team/jupyter-book-marimo
+        - id: 1244794478
+          name: marimo-team/marimo-lens
+        - id: 1254691825
+          name: marimo-team/jetbrains-marimo
+        - id: 1272704435
+          name: marimo-team/marimohub
+        - id: 1292533631
+          name: marimo-team/mdx-marimo
+        - id: 1302139040
+          name: marimo-team/marimo-glance
+        - id: 1324342197
+          name: marimo-team/marimo-studio
+        - id: 1345340702
+          name: marimo-team/setup-marimohub-cli
+        - id: 1447648589
+          name: marimo-team/moku

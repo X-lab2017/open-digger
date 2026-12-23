@@ -1,0 +1,11 @@
+name: OpenMausBot
+description: OpenMausBot is a local-first assistant published by Supamaus Software Private Limited that connects coding agents, virtual computers and apps through chat.
+description_zh: OpenMausBot 是 Supamaus Software Private Limited 发布的本地优先个人助手，通过对话界面连接编程智能体、虚拟计算机和应用。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1331261687
+          name: milind-soni/OpenMausBot

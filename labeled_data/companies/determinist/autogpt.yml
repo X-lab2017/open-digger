@@ -1,0 +1,37 @@
+name: AutoGPT
+description: AutoGPT is a platform stewarded by Determinist Ltd for building and running agents that automate multi-step tasks.
+description_zh: AutoGPT 是 Determinist Ltd 维护的智能体平台，用于构建和运行自动执行多步骤任务的智能体。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 614765452
+          name: Significant-Gravitas/AutoGPT
+        - id: 624430133
+          name: Significant-Gravitas/Auto-GPT-Benchmarks
+        - id: 625411260
+          name: Significant-Gravitas/Auto-GPT-Plugins
+        - id: 626180112
+          name: Significant-Gravitas/Auto-GPT-Plugin-Template
+        - id: 643067451
+          name: Significant-Gravitas/Nexus
+        - id: 644398449
+          name: Significant-Gravitas/Auto-GPT-test-cassettes
+        - id: 655315050
+          name: Significant-Gravitas/Auto-GPT-Forge
+        - id: 678578368
+          name: Significant-Gravitas/auto_gpt_flutter_client
+        - id: 733409547
+          name: Significant-Gravitas/AutoGPT-Code-Ability
+        - id: 736378073
+          name: Significant-Gravitas/AutoGPT_Wizard
+        - id: 816700022
+          name: Significant-Gravitas/AutoGPT-Builder
+        - id: 1233312117
+          name: Significant-Gravitas/autogpt-local-executor
+        - id: 1333633570
+          name: Significant-Gravitas/autogpt-unraid
+        - id: 1371710906
+          name: Significant-Gravitas/skills-catalog

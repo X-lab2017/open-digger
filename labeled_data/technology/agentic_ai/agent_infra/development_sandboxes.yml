@@ -13,6 +13,6 @@ data:
     - ':companies/e2b/e2b'
     - ':companies/google/agent_substrate'
     - ':companies/nvidia/openshell'
+    - ':companies/super_rad_company/microsandbox'
     - ':companies/tencent/cubesandbox'
     - ':foundations/linux_foundation/cncf/agent_sandbox'
-    - ':projects/microsandbox'

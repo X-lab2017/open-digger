@@ -1,0 +1,11 @@
+name: Crush
+description: Crush is a terminal coding agent from Charmbracelet that supports multiple language model providers.
+description_zh: Crush 是 Charmbracelet 开发的终端编程智能体，支持接入多家语言模型服务。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 987670088
+          name: charmbracelet/crush

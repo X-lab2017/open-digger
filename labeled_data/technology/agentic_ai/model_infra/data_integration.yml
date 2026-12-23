@@ -8,6 +8,7 @@ data:
     - ':companies/airbnb/airflow'
     - ':companies/airbyte/airbyte'
     - ':companies/antgroup/sqlflow'
+    - ':companies/coreweave/marimo'
     - ':companies/dagster_labs/dagster'
     - ':companies/data_chain/data_chain'
     - ':companies/fivetran/dbt'
@@ -20,5 +21,4 @@ data:
     - ':companies/zipstack/unstract'
     - ':foundations/linux_foundation/lfai/docarrary'
     - ':foundations/linux_foundation/lfai/flyte'
-    - ':projects/marimo'
     - ':projects/olmocr'

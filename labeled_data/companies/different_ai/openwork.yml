@@ -1,0 +1,21 @@
+name: OpenWork
+description: OpenWork is a desktop application from Different AI that lets users delegate local coding and automation tasks to agents.
+description_zh: OpenWork 是 Different AI 开发的桌面应用，用户可将本地编程和自动化任务交给智能体执行。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1133911335
+          name: different-ai/openwork
+        - id: 1134523812
+          name: different-ai/openwork-landing
+        - id: 1154977536
+          name: different-ai/openwork-hub
+        - id: 1316178691
+          name: different-ai/openwork-station
+        - id: 1413899838
+          name: different-ai/openwork-connect
+        - id: 1465989680
+          name: different-ai/openwork-bench

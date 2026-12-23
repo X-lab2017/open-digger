@@ -1,0 +1,14 @@
+name: NextChat
+description: NextChat is a cross-platform AI assistant operated by GPTsMotion Tech LLC for conversations with multiple language models.
+description_zh: NextChat 是 GPTsMotion Tech LLC 运营的跨平台 AI 助手，支持与多种语言模型对话。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 153288546
+          name: ChatGPTNextWeb
+      repos:
+        - id: 612344730
+          name: ChatGPTNextWeb/NextChat

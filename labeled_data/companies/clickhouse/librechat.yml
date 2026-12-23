@@ -1,0 +1,25 @@
+name: LibreChat
+description: LibreChat is an open-source chat platform acquired by ClickHouse. It supports multiple model providers, agents and MCP tools.
+description_zh: LibreChat 是 ClickHouse 收购的开源对话平台，支持多种模型服务、智能体和 MCP 工具。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 600596928
+          name: LibreChat-AI/LibreChat
+        - id: 663538346
+          name: LibreChat-AI/LibreChat-DiscordBot
+        - id: 738756423
+          name: LibreChat-AI/librechat-config-yaml
+        - id: 773345074
+          name: LibreChat-AI/rag-api
+        - id: 798470196
+          name: LibreChat-AI/docs
+        - id: 825129313
+          name: LibreChat-AI/agents
+        - id: 1198011996
+          name: LibreChat-AI/admin-panel
+        - id: 1266681147
+          name: LibreChat-AI/code-interpreter

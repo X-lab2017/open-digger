@@ -622,6 +622,8 @@ data:
     - ':companies/arcade_data'
     - ':companies/canonical'
     - ':companies/chronicle_software'
+    - ':companies/determinist'
+    - ':companies/eigent'
     - ':companies/helixdb'
     - ':companies/juxt'
     - ':companies/manticore_software'

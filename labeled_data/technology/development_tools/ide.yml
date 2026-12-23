@@ -3,6 +3,7 @@ name_zh: 集成开发环境
 type: Tech-1
 data:
   labels:
+    - ':companies/aider_ai/aider'
     - ':companies/alibaba/opensumi'
     - ':companies/anysphere/cursor'
     - ':companies/continue/continue'
@@ -13,4 +14,3 @@ data:
     - ':companies/oracle/netbeans'
     - ':companies/zed/zed'
     - ':foundations/openatom/smartide'
-    - ':projects/aider'

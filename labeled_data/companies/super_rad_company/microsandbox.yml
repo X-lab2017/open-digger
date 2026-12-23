@@ -1,0 +1,19 @@
+name: microsandbox
+description: microsandbox is an embeddable runtime from Super Rad Company that uses lightweight virtual machines to isolate code execution.
+description_zh: microsandbox 是 Super Rad Company 开发的可嵌入运行时，使用轻量级虚拟机隔离代码执行。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 867192625
+          name: superradcompany/microsandbox
+        - id: 1197671299
+          name: superradcompany/skills
+        - id: 1199207836
+          name: superradcompany/microsandbox-mcp
+        - id: 1330171124
+          name: superradcompany/microsandbox-k8s
+        - id: 1401013010
+          name: superradcompany/msb-in-90s

@@ -1,0 +1,15 @@
+# https://github.com/Fission-AI/OpenSpec/blob/main/LICENSE
+# https://www.ycombinator.com/companies/openspec
+name: Fission AI Inc.
+description: Fission AI develops tools for planning and coordinating AI-assisted software changes.
+description_zh: Fission AI 开发用于规划和协调 AI 辅助软件变更的工具。
+type: Company
+data:
+  labels:
+    - openspec
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 203414896
+          name: Fission-AI

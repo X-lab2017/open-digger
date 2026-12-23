@@ -1,0 +1,15 @@
+# https://github.com/RightNow-AI/openfang#built-by-rightnow
+# https://www.ycombinator.com/companies/rightnow
+name: RightNow AI, Inc.
+description: RightNow AI develops software for optimizing AI models and GPU kernels.
+description_zh: RightNow AI 开发用于优化 AI 模型和 GPU 算子的软件。
+type: Company
+data:
+  labels:
+    - openfang
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 226207176
+          name: RightNow-AI

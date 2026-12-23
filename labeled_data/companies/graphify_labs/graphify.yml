@@ -1,0 +1,27 @@
+name: Graphify
+description: Graphify is an open-source tool from Graphify Labs that turns code and documentation into a searchable knowledge graph.
+description_zh: Graphify 是 Graphify Labs 开发的开源工具，可将代码和文档转换为可检索的知识图谱。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1200597263
+          name: Graphify-Labs/graphify
+        - id: 1333284601
+          name: Graphify-Labs/graphify-cursor-plugin
+        - id: 1406363186
+          name: Graphify-Labs/graphify-mcp
+        - id: 1408798101
+          name: Graphify-Labs/docs
+        - id: 1411725918
+          name: Graphify-Labs/Graphify-gemini-extension
+        - id: 1413116459
+          name: Graphify-Labs/graphify-opencode-plugin
+        - id: 1460304612
+          name: Graphify-Labs/graphify-claude-plugin
+        - id: 1467092604
+          name: Graphify-Labs/graphify-codex-plugin
+        - id: 1467894170
+          name: Graphify-Labs/graphify-antigravity

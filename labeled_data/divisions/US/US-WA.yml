@@ -14,6 +14,7 @@ data:
     - ':companies/amazon'
     - ':companies/bluesky'
     - ':companies/copilotkit'
+    - ':companies/gas_city'
     - ':companies/hyperparam'
     - ':companies/microsoft'
     - ':companies/mifos'

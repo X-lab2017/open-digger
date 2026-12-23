@@ -1,0 +1,10 @@
+# https://github.com/78/xiaozhi-esp32/blob/main/LICENSE
+# https://www.globalsources.com/exhibitors/HK/shenzhen-mind-future-technology-co-ltd_2003002414009/
+name: Shenzhen Xinzhi Future Technology
+name_zh: 深圳新智未来科技有限公司
+description: Shenzhen Xinzhi Future Technology develops voice interfaces and AI software for connected devices.
+description_zh: 深圳新智未来科技有限公司开发面向联网设备的语音交互技术和 AI 软件。
+type: Company
+data:
+  labels:
+    - xiaozhi_esp32

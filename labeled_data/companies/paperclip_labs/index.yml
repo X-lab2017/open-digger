@@ -1,0 +1,15 @@
+# https://paperclip.ing/about/
+# https://www.linkedin.com/company/paperclipapp
+name: Paperclip Labs, Inc.
+description: Paperclip Labs develops software for managing AI agents, organizational workflows and budgets.
+description_zh: Paperclip Labs 开发管理智能体、组织流程和预算的软件。
+type: Company
+data:
+  labels:
+    - paperclip
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 264498616
+          name: paperclipai

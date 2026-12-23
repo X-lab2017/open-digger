@@ -1,0 +1,67 @@
+name: Letta
+description: Letta is an agent framework developed by Letta Inc. from the MemGPT research project. It lets agents retain memory across sessions.
+description_zh: Letta 是 Letta Inc. 基于 MemGPT 研究项目开发的智能体框架，支持跨会话保留记忆。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 703411624
+          name: letta-ai/letta
+        - id: 877480458
+          name: letta-ai/letta-tutorial
+        - id: 903543668
+          name: letta-ai/letta-node
+        - id: 903543912
+          name: letta-ai/letta-python
+        - id: 914523141
+          name: letta-ai/letta-chatbot-example
+        - id: 931289582
+          name: letta-ai/letta-discord-bot-example
+        - id: 935639887
+          name: letta-ai/letta-voice
+        - id: 942803552
+          name: letta-ai/letta-typescript-web-clients
+        - id: 947038282
+          name: letta-ai/letta-flask
+        - id: 964919481
+          name: letta-ai/create-letta-app
+        - id: 985049279
+          name: letta-ai/letta-leaderboard
+        - id: 1023924470
+          name: letta-ai/letta-terminalbench
+        - id: 1023983441
+          name: letta-ai/letta-obsidian
+        - id: 1033444721
+          name: letta-ai/letta-telegram
+        - id: 1043539310
+          name: letta-ai/letta-duckdb-agent
+        - id: 1054514645
+          name: letta-ai/letta-evals
+        - id: 1071156611
+          name: letta-ai/n8n-nodes-letta
+        - id: 1071679157
+          name: letta-ai/awesome-letta
+        - id: 1082960574
+          name: letta-ai/letta-code
+        - id: 1095344405
+          name: letta-ai/skills
+        - id: 1120374134
+          name: letta-ai/letta-code-action
+        - id: 1143151880
+          name: letta-ai/letta-agent-sdk
+        - id: 1143782185
+          name: letta-ai/letta-oss-ui
+        - id: 1194050162
+          name: letta-ai/letta-computer-deployment
+        - id: 1308177433
+          name: letta-ai/letta-acp
+        - id: 1314268370
+          name: letta-ai/letta-docs-md
+        - id: 1331277543
+          name: letta-ai/letta-agent-sdk-react-chat
+        - id: 1333817663
+          name: letta-ai/agent-sdk-mobile-app
+        - id: 1335634159
+          name: letta-ai/letta-app-server-deploy

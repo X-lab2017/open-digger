@@ -1,0 +1,15 @@
+# https://blog.comfy.org/p/comfyui-repo-will-moved-to-comfy
+# https://www.linkedin.com/company/comfyui
+name: Comfy Organization, Inc.
+description: Comfy Organization develops software for creating images, video and other media with generative AI.
+description_zh: Comfy Organization 开发利用生成式 AI 创作图像、视频等媒体内容的软件。
+type: Company
+data:
+  labels:
+    - comfyui
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 166579949
+          name: Comfy-Org

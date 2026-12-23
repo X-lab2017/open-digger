@@ -1,0 +1,15 @@
+# https://github.com/obra/superpowers
+# https://www.linkedin.com/company/prime-radiant-inc
+name: Prime Radiant
+description: Prime Radiant develops tools and practices for software engineering with AI agents.
+description_zh: Prime Radiant 研发智能体辅助软件工程的工具和方法。
+type: Company
+data:
+  labels:
+    - superpowers
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 253595997
+          name: prime-radiant-inc
