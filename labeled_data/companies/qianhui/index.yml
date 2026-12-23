@@ -1,0 +1,16 @@
+# https://github.com/CherryHQ
+# https://cherryai.com.cn/legal/cherrystudio/terms
+name: Shanghai Qianhui Technology
+name_zh: 上海千彗科技有限公司
+description: Shanghai Qianhui Technology develops AI productivity software for individuals and teams.
+description_zh: 上海千彗科技有限公司面向个人和团队开发 AI 生产力软件。
+type: Company
+data:
+  labels:
+    - cherry_studio
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 187777663
+          name: CherryHQ
