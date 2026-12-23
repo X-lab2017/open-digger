@@ -1,0 +1,47 @@
+name: Cherry Studio
+description: Cherry Studio is an open-source desktop and mobile app from Shanghai Qianhui Technology for chatting with multiple AI models, searching knowledge bases and running agents.
+description_zh: Cherry Studio 是上海千彗科技有限公司开发的开源桌面和移动应用，支持多模型对话、知识库检索和智能体任务执行。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 805155266
+          name: CherryHQ/cherry-studio
+        - id: 861646207
+          name: CherryHQ/cherry-studio-website-docusaurus
+        - id: 910135748
+          name: CherryHQ/cherry-studio-docs
+        - id: 927554975
+          name: CherryHQ/cherry-studio-website
+        - id: 941160149
+          name: CherryHQ/cherry-studio-app
+        - id: 984625966
+          name: CherryHQ/cherry-studio-hmos-desktop
+        - id: 1009442693
+          name: CherryHQ/cherry-studio-local
+        - id: 1026009365
+          name: CherryHQ/cherry-studio-pi
+        - id: 1038435902
+          name: CherryHQ/cherry-studio-zhipuai
+        - id: 1048773705
+          name: CherryHQ/cherry-studio-oasis-releases
+        - id: 1191247225
+          name: CherryHQ/cherry-studio-ui-design
+        - id: 1238865483
+          name: CherryHQ/skills
+        - id: 1321572690
+          name: CherryHQ/cherry-studio-better-sqlite3
+        - id: 1342520670
+          name: CherryHQ/cherry-studio-mobile-ui-design
+        - id: 1352174218
+          name: CherryHQ/cherry-studio-miniapps
+        - id: 1409678126
+          name: CherryHQ/cherry-studio-relay-server
+        - id: 1410304742
+          name: CherryHQ/cherry-studio-ffmpeg-lgpl
+        - id: 1480524486
+          name: CherryHQ/cherry-studio-doctor
+        - id: 1501697295
+          name: CherryHQ/cherry-studio-plugins

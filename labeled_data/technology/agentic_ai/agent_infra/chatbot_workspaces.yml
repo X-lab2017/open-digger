@@ -7,8 +7,8 @@ data:
   labels:
     - ':companies/antgroup/petercat'
     - ':companies/mintplex_labs/anything_llm'
+    - ':companies/qianhui/cherry_studio'
     - ':projects/chatboxai'
-    - ':projects/cherry_studio'
     - ':projects/langchain_chatchat'
     - ':projects/librechat'
     - ':projects/nextchat'
