@@ -1,0 +1,15 @@
+# https://github.com/Significant-Gravitas/AutoGPT/blob/master/autogpt_platform/Contributor%20License%20Agreement%20%28CLA%29.md
+# https://agpt.co/legal/platform-terms-of-use/
+name: Determinist Ltd
+description: Determinist Ltd develops AI software for automating research, content creation and routine tasks.
+description_zh: Determinist Ltd 开发用于自动执行研究、内容创作和日常任务的 AI 软件。
+type: Company
+data:
+  labels:
+    - autogpt
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 130738209
+          name: Significant-Gravitas

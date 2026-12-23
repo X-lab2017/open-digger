@@ -1,0 +1,15 @@
+# https://github.com/deepset-ai/haystack/blob/main/LICENSE
+# https://www.deepset.ai/contact-us
+name: deepset GmbH
+description: deepset develops enterprise software for search, natural language processing and AI agents.
+description_zh: deepset 开发面向企业搜索、自然语言处理和智能体的软件。
+type: Company
+data:
+  labels:
+    - haystack
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 51827949
+          name: deepset-ai

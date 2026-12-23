@@ -1,0 +1,11 @@
+name: OpenSpec
+description: OpenSpec is a toolkit from Fission AI for describing software changes in specifications and tracking their implementation by coding assistants.
+description_zh: OpenSpec 是 Fission AI 开发的规格驱动开发工具包，用于描述软件变更并跟踪编程助手的实现进度。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1032459340
+          name: Fission-AI/OpenSpec

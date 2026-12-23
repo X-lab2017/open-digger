@@ -1,0 +1,31 @@
+name: Multica
+description: Multica is a workspace developed and distributed by Index Labs (Hong Kong) Limited for assigning tasks to agents, monitoring progress and sharing skills.
+description_zh: Multica 是 Index Labs (Hong Kong) Limited 开发和发行的协作工作台，用于向智能体分配任务、跟踪进度和共享技能。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1133707766
+          name: multica-ai/multica
+        - id: 1277836854
+          name: multica-ai/multica-cli
+        - id: 1331025830
+          name: multica-ai/dsh-multica-runtime
+        - id: 1452547555
+          name: multica-ai/multica-theme-sample
+        - id: 1452552521
+          name: multica-ai/multica-themes
+        - id: 1452887233
+          name: multica-ai/multica-flexoki
+        - id: 1453073449
+          name: multica-ai/multica-microsoft-dos
+        - id: 1505498498
+          name: multica-ai/multica-pop
+        - id: 1505498842
+          name: multica-ai/multica-github
+        - id: 1505498996
+          name: multica-ai/multica-blueprint
+        - id: 1505499161
+          name: multica-ai/multica-notion

@@ -1,0 +1,15 @@
+# https://graphify.com/security
+# https://www.linkedin.com/company/graphify-labs
+name: Graphify Labs
+description: Graphify Labs builds software for indexing, exploring and analyzing codebases.
+description_zh: Graphify Labs 开发用于代码库索引、浏览和分析的软件。
+type: Company
+data:
+  labels:
+    - graphify
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 297659074
+          name: Graphify-Labs

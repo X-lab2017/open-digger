@@ -15,4 +15,5 @@ meta:
   category: SPECIAL ADMINISTRATIVE REGION
 data:
   labels:
+    - ':companies/index_labs'
     - ':universities/hku'

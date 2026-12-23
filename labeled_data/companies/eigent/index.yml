@@ -1,0 +1,15 @@
+# https://www.eigent.ai/terms-of-use
+# https://www.linkedin.com/company/eigent-ai
+name: Eigent UK Ltd
+description: Eigent develops software and evaluation environments for collaborative AI agents.
+description_zh: Eigent 开发协作式智能体软件和评测环境。
+type: Company
+data:
+  labels:
+    - eigent
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 163795819
+          name: eigent-ai

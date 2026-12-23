@@ -9,3 +9,6 @@ meta:
     - '62'
     - pas-de-calais metropolitan department
   category: PROVINCE
+data:
+  labels:
+    - ':companies/rtk_ai_labs'

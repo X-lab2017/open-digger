@@ -1,0 +1,15 @@
+# https://github.com/rtk-ai/rtk/blob/develop/LICENSE
+# https://annuaire-entreprises.data.gouv.fr/etablissement/10233514800015
+name: RTK AI Labs
+description: RTK AI Labs develops tools for measuring and reducing language model usage in software development.
+description_zh: RTK AI Labs 开发用于计量和降低软件开发中语言模型用量的工具。
+type: Company
+data:
+  labels:
+    - rtk
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 258253854
+          name: rtk-ai

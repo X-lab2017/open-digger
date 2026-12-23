@@ -1,0 +1,15 @@
+# https://github.com/open-webui/open-webui/blob/main/LICENSE
+# https://www.linkedin.com/company/open-webui
+name: Open WebUI, Inc.
+description: Open WebUI, Inc. develops software for deploying and managing AI applications on private infrastructure.
+description_zh: Open WebUI, Inc. 开发支持私有化部署和管理 AI 应用的软件。
+type: Company
+data:
+  labels:
+    - open_webui
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 158137808
+          name: open-webui

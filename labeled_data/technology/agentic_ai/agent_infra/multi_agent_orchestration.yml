@@ -5,6 +5,7 @@ description_zh: 编排工具在多个智能体之间分配任务、协调通信�
 type: Tech-2
 data:
   labels:
+    - ':companies/aden/hive'
     - ':companies/amazon/cli_agent_orchestrator'
     - ':companies/antgroup/agent_universe'
     - ':companies/bytedance/deer_flow'
@@ -12,12 +13,11 @@ data:
     - ':companies/camel_ai/owl'
     - ':companies/foundationagents/metagpt'
     - ':companies/huawei/openjiuwen'
+    - ':companies/index_labs/multica'
     - ':companies/jcode/jcode'
     - ':companies/mastra/mastra'
     - ':companies/openai/symphony'
+    - ':companies/paperclip_labs/paperclip'
     - ':companies/paradev/paradev'
     - ':companies/stablyai/orca'
-    - ':projects/hive'
-    - ':projects/multica'
-    - ':projects/paperclip'
     - ':universities/hku/deepcode'

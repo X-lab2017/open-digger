@@ -1,0 +1,15 @@
+name: Eigent
+description: Eigent is a desktop workspace from Eigent UK Ltd where multiple AI agents collaborate on tasks and interact with local tools.
+description_zh: Eigent 是 Eigent UK Ltd 开发的桌面工作台，支持多个智能体协作处理任务并调用本地工具。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1028492186
+          name: eigent-ai/eigent
+        - id: 1157045063
+          name: eigent-ai/agent-skills
+        - id: 1178099649
+          name: eigent-ai/agent-plugins

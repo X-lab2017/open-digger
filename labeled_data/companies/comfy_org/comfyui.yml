@@ -1,0 +1,131 @@
+name: ComfyUI
+description: ComfyUI is a node-based interface and execution engine maintained by Comfy Organization for building and running generative AI workflows.
+description_zh: ComfyUI 是 Comfy Organization 维护的节点式界面和执行引擎，用于搭建和运行生成式 AI 工作流。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 589831718
+          name: Comfy-Org/ComfyUI
+        - id: 631600154
+          name: Comfy-Org/ComfyUI-Manager
+        - id: 777432241
+          name: Comfy-Org/docs
+        - id: 778977613
+          name: Comfy-Org/comfy-action
+        - id: 785820165
+          name: Comfy-Org/comfyci-dashboard
+        - id: 786281570
+          name: Comfy-Org/comfy-cli
+        - id: 794355138
+          name: Comfy-Org/registry-web
+        - id: 794569375
+          name: Comfy-Org/homebrew-comfy-cli
+        - id: 797441621
+          name: Comfy-Org/publish-node-action
+        - id: 799012893
+          name: Comfy-Org/ComfyUI-Mirror
+        - id: 802547905
+          name: Comfy-Org/Comfy-PR
+        - id: 805024727
+          name: Comfy-Org/registry-backend
+        - id: 814403270
+          name: Comfy-Org/ComfyUI_frontend
+        - id: 829177530
+          name: Comfy-Org/ComfyUI_devtools
+        - id: 841059863
+          name: Comfy-Org/ComfyUI_legacy_frontend
+        - id: 841742628
+          name: Comfy-Org/desktop
+        - id: 856094948
+          name: Comfy-Org/ComfyUI_frontend_setup_action
+        - id: 884595576
+          name: Comfy-Org/ComfyUI-embedded-workflow-editor
+        - id: 901647659
+          name: Comfy-Org/NIMnodes
+        - id: 911346688
+          name: Comfy-Org/rfcs
+        - id: 915094907
+          name: Comfy-Org/ComfyUI_example_frontend_extension
+        - id: 940826973
+          name: Comfy-Org/workflow_templates
+        - id: 942964854
+          name: Comfy-Org/example_workflows
+        - id: 947610711
+          name: Comfy-Org/translations
+        - id: 986011911
+          name: Comfy-Org/ComfyUI-React-Extension-Template
+        - id: 989784897
+          name: Comfy-Org/embedded-docs
+        - id: 1049982814
+          name: Comfy-Org/comfyui-benchmark
+        - id: 1055899878
+          name: Comfy-Org/comfyui-datadog-monitor
+        - id: 1071178695
+          name: Comfy-Org/workflows
+        - id: 1102223729
+          name: Comfy-Org/ComfyUI-test-framework
+        - id: 1119205786
+          name: Comfy-Org/comfy-kitchen
+        - id: 1119914755
+          name: Comfy-Org/comfyui-ci-container
+        - id: 1123193893
+          name: Comfy-Org/comfy-aimdo
+        - id: 1156928425
+          name: Comfy-Org/Comfy-Desktop
+        - id: 1157205564
+          name: Comfy-Org/ComfyUI-Standalone-Environments
+        - id: 1177302148
+          name: Comfy-Org/ComfyUI_Nvidia_VFX_Nodes
+        - id: 1180304552
+          name: Comfy-Org/comfy-complete
+        - id: 1184002471
+          name: Comfy-Org/comfy-codesearch-cli
+        - id: 1187943523
+          name: Comfy-Org/comfy-angle
+        - id: 1192122675
+          name: Comfy-Org/comfy-cloud-mcp
+        - id: 1201856100
+          name: Comfy-Org/Comfy-QA
+        - id: 1213946756
+          name: Comfy-Org/comfy-model-tools
+        - id: 1235917223
+          name: Comfy-Org/comfy-remote-nodes
+        - id: 1244133581
+          name: Comfy-Org/comfy-quants
+        - id: 1258742941
+          name: Comfy-Org/comfy-skills
+        - id: 1267234982
+          name: Comfy-Org/ComfyUI-Librarian
+        - id: 1273804205
+          name: Comfy-Org/comfy-swift-sdk
+        - id: 1276528609
+          name: Comfy-Org/comfy-cla
+        - id: 1280811967
+          name: Comfy-Org/comfyui-native-port-guide
+        - id: 1286514652
+          name: Comfy-Org/comfy-mcp
+        - id: 1294776029
+          name: Comfy-Org/comfy-python-sdk
+        - id: 1294776137
+          name: Comfy-Org/comfy-typescript-sdk
+        - id: 1302043284
+          name: Comfy-Org/comfy-api-proxy
+        - id: 1331799585
+          name: Comfy-Org/comfy-multi-player
+        - id: 1338883369
+          name: Comfy-Org/comfyci-runpod-worker
+        - id: 1340174304
+          name: Comfy-Org/comfy-qa-tools
+        - id: 1356256647
+          name: Comfy-Org/comfy-examples
+        - id: 1407006201
+          name: Comfy-Org/comfystreamerh3
+        - id: 1409476719
+          name: Comfy-Org/awesome-comfy
+        - id: 1484106234
+          name: Comfy-Org/ComfyUI-Core-Apps
+        - id: 1488297146
+          name: Comfy-Org/ComfyCompatibilityNodes

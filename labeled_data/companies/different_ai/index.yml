@@ -1,0 +1,15 @@
+# https://github.com/different-ai/openwork/blob/dev/LICENSE
+# https://www.ycombinator.com/companies/openwork
+name: Different AI, Inc.
+description: Different AI develops software for delegating and monitoring work performed by AI agents.
+description_zh: Different AI 开发用于分配和跟踪智能体任务的软件。
+type: Company
+data:
+  labels:
+    - openwork
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 118544361
+          name: different-ai
