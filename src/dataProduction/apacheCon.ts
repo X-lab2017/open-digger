@@ -1,5 +1,6 @@
 import { TupleParam } from "@clickhouse/client";
 import { query } from "../db/clickhouse";
+import { normalizedLocationSql } from "../location";
 import { getLabelData } from "../labelDataUtils";
 import { getUserCommunityOpenrank } from "../metrics/indices";
 import { countryInfo } from "../static/countries";
@@ -45,11 +46,11 @@ WITH
     ARRAY JOIN countryNameArray AS item )
 SELECT country, SUM(openrank) AS openrank, COUNT(id) AS total_dev_count, SUM(repo_count) AS repo_count FROM
   (SELECT u.id AS id, any(repo_count) AS repo_count, any(country_names.name) AS country, any(openrank) AS openrank FROM
-    (SELECT id, location FROM gh_user_info WHERE location != '') u,
+    (SELECT id, ${normalizedLocationSql('location')} AS clean_location FROM gh_user_info WHERE location != '') u,
     (SELECT location, if(country IN ['Macao', 'Hong Kong', 'Taiwan'], 'China', country) AS country
       FROM location_info WHERE status = 'normal' AND country != '') l,
     contributions, country_names
-  WHERE u.location=l.location AND has(country_names.aliases, lower(l.country)) AND u.id=contributions.id
+  WHERE u.clean_location=l.location AND has(country_names.aliases, lower(l.country)) AND u.id=contributions.id
   GROUP BY id)
 GROUP BY country
 ORDER BY openrank DESC

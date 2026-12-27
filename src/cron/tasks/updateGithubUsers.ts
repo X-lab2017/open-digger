@@ -2,6 +2,7 @@ import { Task } from '..';
 import getConfig from '../../config';
 import { query } from '../../db/clickhouse';
 import { githubClient, writeBatch } from '../githubClient';
+import { normalizeLocation } from '../../location';
 import { getLogger } from '../../utils';
 
 /**
@@ -127,7 +128,7 @@ const task: Task = {
         item.status = 'not_found';
       } else {
         item.status = 'normal';
-        item.location = user.location ?? '';
+        item.location = normalizeLocation(user.location);
         item.company = user.company ?? '';
         item.bio = user.bio ?? '';
         item.email = user.email ?? '';

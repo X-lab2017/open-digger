@@ -1,3 +1,4 @@
+import { normalizedLocationSql } from "../location";
 import { query } from "../db/clickhouse";
 
 (async () => {
@@ -104,7 +105,7 @@ LEFT JOIN
   LEFT JOIN province_labels province_matched ON province_matched.parent_country_id = country_matched.id AND original_province !='' AND province_matched.includes_lower = lower(original_province)
   WHERE 
     li.status = 'normal'
-  ) l ON gu.location = l.location
+  ) l ON ${normalizedLocationSql('gu.location')} = l.location
   WHERE 
     gu.status = 'normal'
 GROUP BY 
