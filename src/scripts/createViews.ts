@@ -34,12 +34,12 @@ ${userInfoQuery}`;
 
   const createNameView = async () => {
     // The name view is used to store the name info for the repos and orgs
-    // The name view is refreshed every 1 day
+    // Leave room after user_info, which also reads global_openrank at :20.
     // OpenRank is used for sorting the repos and orgs
     await query(`DROP TABLE IF EXISTS name_info`);
     const createViewQuery = `
 CREATE MATERIALIZED VIEW IF NOT EXISTS name_info
-REFRESH EVERY 1 DAY
+REFRESH EVERY 1 DAY OFFSET 27 MINUTE
 ENGINE = MergeTree()
 ORDER BY (id, platform)
 POPULATE
@@ -79,7 +79,8 @@ GROUP BY actor_id, platform
 
   const createFlattenLabelView = async () => {
     // The flatten_labels view is used to store the flatten label info for the repos, orgs and users
-    // The flatten_labels view is refreshed after label import
+    // Refresh first each day, before the hourly pull and issue views.
+    // Label imports can also request an immediate refresh.
     await query(`DROP TABLE IF EXISTS flatten_labels`);
     const createViewQuery = `
 CREATE MATERIALIZED VIEW IF NOT EXISTS flatten_labels
@@ -111,11 +112,11 @@ SELECT id, type, name, name_zh, description, description_zh, platform, arrayJoin
 
   const createPullsWitLabelView = async () => {
     // The pulls_with_label view is used to store the pull requests with label info for the pull requests
-    // The pulls_with_label view is refreshed every 1 hour
+    // Read the refreshed labels before pull analysis starts at :55.
     await query(`DROP TABLE IF EXISTS pulls_with_label`);
     const createViewQuery = `
 CREATE MATERIALIZED VIEW IF NOT EXISTS pulls_with_label
-REFRESH EVERY 1 HOUR
+REFRESH EVERY 1 HOUR OFFSET 12 MINUTE
 (
   id UInt64,
   platform LowCardinality(String)
@@ -138,11 +139,11 @@ GROUP BY id, platform
 
   const createIssuesWithLabelView = async () => {
     // The issues_with_label view is used to store the issues with label info for the issues
-    // The issues_with_label view is refreshed every 1 hour
+    // Leave 20 minutes for the issue refresh before analysis at the next hour.
     await query(`DROP TABLE IF EXISTS issues_with_label`);
     const createViewQuery = `
 CREATE MATERIALIZED VIEW IF NOT EXISTS issues_with_label
-REFRESH EVERY 1 HOUR
+REFRESH EVERY 1 HOUR OFFSET 40 MINUTE
 (
   id UInt64,
   platform LowCardinality(String),
@@ -174,7 +175,7 @@ GROUP BY id, platform
     await query(`DROP TABLE IF EXISTS label_hierarchy`);
     const createViewQuery = `
 CREATE MATERIALIZED VIEW IF NOT EXISTS label_hierarchy
-REFRESH EVERY 1 DAY
+REFRESH EVERY 1 DAY OFFSET 4 MINUTE
 (
   id String,
   type LowCardinality(String),
