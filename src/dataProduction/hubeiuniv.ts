@@ -1,5 +1,6 @@
 import { getRepoOpenrank, getUserOpenrank } from "../metrics/indices";
 import { countryInfo } from "../static/countries";
+import { normalizedLocationSql } from "../location";
 import { getLabelData } from "../labelDataUtils";
 
 (async () => {
@@ -36,9 +37,9 @@ import { getLabelData } from "../labelDataUtils";
       limit: 30,  // get top 30 developers
       whereClause: `
 platform='GitHub' AND actor_id IN (SELECT DISTINCT(u.id) FROM
-  (SELECT id, location FROM gh_user_info WHERE location != '') u,
+  (SELECT id, ${normalizedLocationSql('location')} AS clean_location FROM gh_user_info WHERE location != '') u,
   (SELECT location, country, administrative_area_level_1 AS province FROM location_info WHERE status = 'normal' AND country = 'China' AND province IN (${provinceNames.map(p => `'${p}'`).join(',')})) l
-  WHERE u.location=l.location)`
+  WHERE u.clean_location=l.location)`
     });
     console.table(developerData.map(row => ({
       id: row.id,

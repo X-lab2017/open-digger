@@ -1,4 +1,5 @@
 import { query } from "../db/clickhouse";
+import { normalizedLocationSql } from "../location";
 import { getLabelData } from "../labelDataUtils";
 import { getLogger } from "../utils";
 
@@ -70,9 +71,9 @@ import { getLogger } from "../utils";
     const ossDevelopersWithCountryRes = await query(`
     SELECT COUNT(DISTINCT actor_id) FROM global_openrank WHERE platform ='GitHub' AND actor_id IN
     (SELECT id FROM
-      (SELECT DISTINCT(id) AS id, location FROM gh_user_info WHERE location != '') u,
+      (SELECT DISTINCT(id) AS id, ${normalizedLocationSql('location')} AS clean_location FROM gh_user_info WHERE location != '') u,
       (SELECT location, country FROM location_info WHERE status = 'normal' AND country != '') l
-      WHERE u.location=l.location
+      WHERE u.clean_location=l.location
     )`);
     const ossDevelopersWithCountry = ossDevelopersWithCountryRes[0][0];
     logger.info(`${ossDevelopersWithCountry} open source developers has valid country info.`);
@@ -115,9 +116,9 @@ import { getLogger } from "../utils";
     WHERE actor_id IN
     (
       SELECT id FROM
-      (SELECT DISTINCT(id) AS id, location FROM gh_user_info WHERE location != '') u,
+      (SELECT DISTINCT(id) AS id, ${normalizedLocationSql('location')} AS clean_location FROM gh_user_info WHERE location != '') u,
       (SELECT location, country FROM location_info WHERE status = 'normal' AND country != '') l
-      WHERE u.location=l.location
+      WHERE u.clean_location=l.location
     )`);
     const topDevelopersWithValidCountry = topDevelopersWithValidCountryRes[0][0];
     logger.info(`${topDevelopersWithValidCountry} developers has valid country info for top ${topNum} developers.`);
@@ -164,9 +165,9 @@ import { getLogger } from "../utils";
     SELECT toYear(created_at) AS year, COUNT(DISTINCT actor_id) FROM global_openrank
     WHERE type='User' AND legacy=0 AND platform='GitHub' AND year <= ${endYear} AND actor_id IN
     (SELECT u.id AS id FROM
-      (SELECT DISTINCT(id) AS id, location FROM gh_user_info WHERE location != '') u,
+      (SELECT DISTINCT(id) AS id, ${normalizedLocationSql('location')} AS clean_location FROM gh_user_info WHERE location != '') u,
       (SELECT location, country FROM location_info WHERE status = 'normal' AND country != '') l
-      WHERE u.location=l.location)
+      WHERE u.clean_location=l.location)
     GROUP BY year ORDER BY year
     `);
     const ossTotalDeveloperWithCountryEachYearMap = new Map<number, number>(ossTotalDeveloperWithCountryEachYearRes.map(row => [+row[0], +row[1]]));
@@ -184,9 +185,9 @@ import { getLogger } from "../utils";
     GROUP BY actor_id, year
     ORDER BY year) a,
     (SELECT u.id AS id, l.country AS country FROM
-      (SELECT DISTINCT(id) AS id, location FROM gh_user_info WHERE location != '') u,
+      (SELECT DISTINCT(id) AS id, ${normalizedLocationSql('location')} AS clean_location FROM gh_user_info WHERE location != '') u,
       (SELECT location, country FROM location_info WHERE status = 'normal' AND country != '') l
-      WHERE u.location=l.location) b
+      WHERE u.clean_location=l.location) b
     WHERE a.actor_id=b.id
     GROUP BY country, year
     `);
@@ -291,9 +292,9 @@ import { getLogger } from "../utils";
       GROUP BY
         platform, repo_id, actor_id, year) a,
       (SELECT u.id AS id, l.country AS country FROM
-      (SELECT DISTINCT(id) AS id, location FROM gh_user_info WHERE location != '') u,
+      (SELECT DISTINCT(id) AS id, ${normalizedLocationSql('location')} AS clean_location FROM gh_user_info WHERE location != '') u,
       (SELECT location, country FROM location_info WHERE status = 'normal' AND country != '') l
-      WHERE u.location=l.location) b
+      WHERE u.clean_location=l.location) b
       WHERE a.actor_id=b.id
       GROUP BY country, year
       ORDER BY openrank DESC
@@ -383,9 +384,9 @@ import { getLogger } from "../utils";
       GROUP BY
         platform, repo_id, actor_id, year) a,
       (SELECT u.id AS id, l.country AS country FROM
-      (SELECT DISTINCT(id) AS id, location FROM gh_user_info WHERE location != '') u,
+      (SELECT DISTINCT(id) AS id, ${normalizedLocationSql('location')} AS clean_location FROM gh_user_info WHERE location != '') u,
       (SELECT location, country FROM location_info WHERE status = 'normal' AND country != '') l
-      WHERE u.location=l.location) b
+      WHERE u.clean_location=l.location) b
       WHERE a.actor_id=b.id
       GROUP BY country, year, repo_id
       HAVING year IN (${years.join(',')})

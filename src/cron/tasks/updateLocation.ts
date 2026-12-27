@@ -3,6 +3,7 @@ import { HttpsProxyAgent } from 'https-proxy-agent';
 import { Task } from '..';
 import getConfig from '../../config';
 import { insertRecords, query } from '../../db/clickhouse';
+import { normalizeLocation, normalizedLocationSql } from '../../location';
 import { getLogger } from '../../utils';
 
 interface GeocodingResponse {
@@ -72,13 +73,17 @@ const task: Task = {
     SETTINGS index_granularity = 8192`;
     await query(createTableQuery);
 
-    const locationQuery = `SELECT DISTINCT(location) FROM gh_user_info
-      WHERE location != '' AND location NOT IN (SELECT location FROM location_info) LIMIT 10`;
+    const locationQuery = `SELECT DISTINCT ${normalizedLocationSql('location')} AS clean_location
+      FROM gh_user_info
+      WHERE location != '' AND clean_location != ''
+        AND clean_location NOT IN (SELECT location FROM location_info)
+      LIMIT 10`;
     const results = await query<string[]>(locationQuery);
+    const locations = new Set(results.map(([value]) => normalizeLocation(value)).filter(Boolean));
 
     // Request URLs contain both an API key and a user-supplied address.
     const items: Array<Record<string, string | number>> = [];
-    for (const [location] of results) {
+    for (const location of locations) {
       const url = new URL('https://maps.googleapis.com/maps/api/geocode/json');
       url.search = new URLSearchParams({ address: location, key }).toString();
       try {
@@ -103,7 +108,7 @@ const task: Task = {
         };
         for (const field of ['country', 'administrative_area_level_1', 'administrative_area_level_2', 'locality']) {
           const component = match.address_components.find(c => c.types.includes(field));
-          if (component) item[field] = component.long_name;
+          if (component) item[field] = normalizeLocation(component.long_name);
         }
         items.push(item);
       } catch {
@@ -115,7 +120,7 @@ const task: Task = {
       await insertRecords(items, 'location_info');
     }
     const normal = items.filter(item => item.status === 'normal').length;
-    logger.info(`Locations selected=${results.length}, inserted=${items.length}, normal=${normal}, invalid=${items.length - normal}, deferred=${results.length - items.length}`);
+    logger.info(`Locations selected=${locations.size}, inserted=${items.length}, normal=${normal}, invalid=${items.length - normal}, deferred=${locations.size - items.length}`);
   }
 };
 

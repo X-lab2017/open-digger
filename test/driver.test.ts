@@ -1,8 +1,24 @@
 import assert from 'assert';
+import { normalizeLocation, normalizedLocationSql } from '../src/location';
 import { query as queryClickhouse, queryStream as queryClickhouseStream } from '../src/db/clickhouse';
 
 describe('Database driver test', () => {
   describe('ClickHouse', () => {
+    it('matches profile and geocoding keys for historical locations', async () => {
+      const rows = await queryClickhouse<string[]>(`
+        SELECT gu.location, ${normalizedLocationSql('gu.location')} AS clean, l.location
+        FROM (
+          SELECT concat(' ', char(number), ' 東京') AS location
+          FROM numbers(128) WHERE number < 32 OR number = 127
+        ) gu
+        INNER JOIN (SELECT '東京' AS location) l
+          ON ${normalizedLocationSql('gu.location')} = l.location`);
+      assert.strictEqual(rows.length, 33);
+      for (const [raw, clean, matched] of rows) {
+        assert.strictEqual(clean, normalizeLocation(raw));
+        assert.strictEqual(matched, '東京');
+      }
+    });
     it('Should return correct database name', async () => {
       const result = await queryClickhouse<any>('SHOW DATABASES');
       assert.strictEqual(result.some(a => a.includes('opensource')), true);
