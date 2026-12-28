@@ -1,15 +1,12 @@
-import { normalizedLocationSql } from "../location";
+import { userInfoQuery, userInfoRefresh } from "./userInfoView";
 import { query } from "../db/clickhouse";
 
 (async () => {
   const createUserView = async () => {
-    // The user view is used to store the user info for the users
-    // The user view is refreshed every 3 hours
-    // The user view uses user info from API and location info to generate the user info
     await query(`DROP TABLE IF EXISTS user_info`);
     const createViewQuery = `
 CREATE MATERIALIZED VIEW IF NOT EXISTS user_info
-REFRESH EVERY 3 HOUR
+${userInfoRefresh}
 (
     \`platform\` LowCardinality(String),
     \`id\` UInt64,
@@ -30,98 +27,19 @@ REFRESH EVERY 3 HOUR
 )
 ENGINE = MergeTree()
 ORDER BY (id, platform)
-POPULATE
 AS
-WITH 
-country_labels AS (
-    SELECT 
-        id,
-        name,
-        name_zh,
-        data,
-        children,
-        arrayJoin(arrayDistinct(arrayConcat((CASE 
-            WHEN data != '' AND JSONHas(data, 'includes') 
-            THEN arrayMap(x -> lower(x), JSONExtract(data, 'includes', 'Array(String)'))
-            ELSE []
-        END), [lower(name), lower(name_zh)]))) AS includes_lower
-    FROM labels 
-    WHERE type = 'Division-0'
-),
-province_labels AS (
-    SELECT 
-        pl.id,
-        pl.name,
-        pl.name_zh,
-        pl.data,
-        cl.id AS parent_country_id,
-        arrayJoin(arrayDistinct(arrayConcat((CASE 
-            WHEN data != '' AND JSONHas(data, 'includes') 
-            THEN arrayMap(x -> lower(x), JSONExtract(data, 'includes', 'Array(String)'))
-            ELSE []
-        END), [lower(name), lower(name_zh)]))) AS includes_lower
-    FROM labels pl
-    CROSS JOIN labels cl
-    WHERE pl.type = 'Division-1' 
-      AND cl.type = 'Division-0'
-      AND has(cl.children, pl.id)
-)
-SELECT 
-    'GitHub' AS platform, 
-    gu.id AS id,
-    argMax(go.actor_login, go.created_at) AS login,
-    argMax(gu.bio, gu.updated_at) AS bio,
-    argMax(gu.email, gu.updated_at) AS email,
-    argMax(gu.name, gu.updated_at) AS name,
-    argMax(gu.company, gu.updated_at) AS company,
-    argMax(gu.twitter_username, gu.updated_at) AS twitter_username,
-    any(l.location) AS location,
-    any(l.country_id) AS country_id,
-    any(l.country) AS country,
-    any(l.country_zh) AS country_zh,
-    any(l.province_id) AS province_id,
-    any(l.province) AS province,
-    any(l.province_zh) AS province_zh,
-    any(l.city) AS city
-FROM 
-    gh_user_info gu
-LEFT JOIN 
-    global_openrank go ON gu.id = go.actor_id
-LEFT JOIN 
-    (
-  SELECT 
-    li.location AS location,
-    if(li.country IN ['Macao', 'Hong Kong', 'Taiwan', 'Hong Kong SAR', 'Macao SAR'], 'China', li.country) AS original_country,
-    if(li.country IN ['Macao', 'Hong Kong', 'Taiwan', 'Hong Kong SAR', 'Macao SAR'], li.country, li.administrative_area_level_1) AS original_province,
-    country_matched.id AS country_id,
-    country_matched.name AS country,
-    country_matched.name_zh AS country_zh,
-    province_matched.id AS province_id,
-    COALESCE(province_matched.name, '') AS province,
-    COALESCE(province_matched.name_zh, '') AS province_zh,
-    if(li.country IN ['Macao', 'Hong Kong', 'Taiwan', 'Hong Kong SAR', 'Macao SAR'], li.administrative_area_level_1, li.administrative_area_level_2) AS city
-  FROM location_info li
-  LEFT JOIN country_labels country_matched ON country_matched.includes_lower = lower(original_country)
-  LEFT JOIN province_labels province_matched ON province_matched.parent_country_id = country_matched.id AND original_province !='' AND province_matched.includes_lower = lower(original_province)
-  WHERE 
-    li.status = 'normal'
-  ) l ON ${normalizedLocationSql('gu.location')} = l.location
-  WHERE 
-    gu.status = 'normal'
-GROUP BY 
-    id
-  `;
+${userInfoQuery}`;
     await query(createViewQuery);
   };
 
   const createNameView = async () => {
     // The name view is used to store the name info for the repos and orgs
-    // The name view is refreshed every 1 day
+    // Leave room after user_info, which also reads global_openrank at :20.
     // OpenRank is used for sorting the repos and orgs
     await query(`DROP TABLE IF EXISTS name_info`);
     const createViewQuery = `
 CREATE MATERIALIZED VIEW IF NOT EXISTS name_info
-REFRESH EVERY 1 DAY
+REFRESH EVERY 1 DAY OFFSET 27 MINUTE
 ENGINE = MergeTree()
 ORDER BY (id, platform)
 POPULATE
@@ -161,7 +79,8 @@ GROUP BY actor_id, platform
 
   const createFlattenLabelView = async () => {
     // The flatten_labels view is used to store the flatten label info for the repos, orgs and users
-    // The flatten_labels view is refreshed after label import
+    // Refresh first each day, before the hourly pull and issue views.
+    // Label imports can also request an immediate refresh.
     await query(`DROP TABLE IF EXISTS flatten_labels`);
     const createViewQuery = `
 CREATE MATERIALIZED VIEW IF NOT EXISTS flatten_labels
@@ -193,11 +112,11 @@ SELECT id, type, name, name_zh, description, description_zh, platform, arrayJoin
 
   const createPullsWitLabelView = async () => {
     // The pulls_with_label view is used to store the pull requests with label info for the pull requests
-    // The pulls_with_label view is refreshed every 1 hour
+    // Read the refreshed labels before pull analysis starts at :55.
     await query(`DROP TABLE IF EXISTS pulls_with_label`);
     const createViewQuery = `
 CREATE MATERIALIZED VIEW IF NOT EXISTS pulls_with_label
-REFRESH EVERY 1 HOUR
+REFRESH EVERY 1 HOUR OFFSET 12 MINUTE
 (
   id UInt64,
   platform LowCardinality(String)
@@ -220,11 +139,11 @@ GROUP BY id, platform
 
   const createIssuesWithLabelView = async () => {
     // The issues_with_label view is used to store the issues with label info for the issues
-    // The issues_with_label view is refreshed every 1 hour
+    // Leave 20 minutes for the issue refresh before analysis at the next hour.
     await query(`DROP TABLE IF EXISTS issues_with_label`);
     const createViewQuery = `
 CREATE MATERIALIZED VIEW IF NOT EXISTS issues_with_label
-REFRESH EVERY 1 HOUR
+REFRESH EVERY 1 HOUR OFFSET 40 MINUTE
 (
   id UInt64,
   platform LowCardinality(String),
@@ -256,7 +175,7 @@ GROUP BY id, platform
     await query(`DROP TABLE IF EXISTS label_hierarchy`);
     const createViewQuery = `
 CREATE MATERIALIZED VIEW IF NOT EXISTS label_hierarchy
-REFRESH EVERY 1 DAY
+REFRESH EVERY 1 DAY OFFSET 4 MINUTE
 (
   id String,
   type LowCardinality(String),

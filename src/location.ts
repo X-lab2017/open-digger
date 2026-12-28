@@ -7,6 +7,6 @@ export function normalizeLocation(value?: string | null): string {
 // Match normalizeLocation for profiles written before ingestion was fixed.
 // Compare against the exact clean key: a rejected dirty key is not a verdict
 // on the clean address.
-export function normalizedLocationSql(column: 'location' | 'gu.location'): string {
+export function normalizedLocationSql(column: 'location' | 'gu.location' | 'gu.profile.6'): string {
   return `replaceRegexpOne(${column}, '^ *[[:cntrl:]][[:cntrl:] ]*|^ +$', '')`;
 }
