@@ -1913,6 +1913,8 @@ data:
           name: vllm-bot
         - id: 82989552
           name: hc-github-team-nomad-core
+        - id: 210357795
+          name: a18-n03
         - id: 274123553
           name: airbyte-support-bot
         - id: 23269078
@@ -1967,6 +1969,8 @@ data:
           name: DrahtBot
         - id: 170655669
           name: dynamo-ops
+        - id: 146762750
+          name: emqxqa
         - id: 13383618
           name: eslintbot
         - id: 57494357
@@ -1997,8 +2001,12 @@ data:
           name: jasminritik26
         - id: 234068973
           name: jlsec-bot
+        - id: 316573687
+          name: joannaashtyn26
         - id: 11723187
           name: KotlinBuild
+        - id: 316906220
+          name: kyliekamesha26
         - id: 183862458
           name: lfdt-bot
         - id: 58193817
@@ -2037,6 +2045,8 @@ data:
           name: OptimismBot
         - id: 71467552
           name: oqs-bot
+        - id: 11412567
+          name: pbsbot
         - id: 293096396
           name: polyglotAI-bot
         - id: 247504526
@@ -2063,6 +2073,8 @@ data:
           name: roboclaw-bot
         - id: 245760149
           name: rustiqly
+        - id: 316594220
+          name: saakethnzinga26
         - id: 316922470
           name: sayradekayla26
         - id: 79332339
@@ -2071,6 +2083,8 @@ data:
           name: status-im-auto
         - id: 40966071
           name: symfony-recipes-bot
+        - id: 317261433
+          name: takeishataralyn26
         - id: 258930814
           name: tempoxyz-bot
         - id: 261708734
@@ -2217,8 +2231,12 @@ data:
           name: cangjie-ci
         - id: 12287398
           name: deveco-robot
+        - id: 5578139
+          name: ling-DT
         - id: 12640008
           name: mindspore-ci-bot
+        - id: 11491245
+          name: OpenHarmony_CMO
         - id: 7490977
           name: openJiuwen-bot
         - id: 11965814
@@ -2231,5 +2249,7 @@ data:
           name: TorchNPU-Bot
         - id: 8380316
           name: ubmc-bot
+        - id: 2214379
+          name: w_Machine_cc
         - id: 11819528
           name: xiaoo_robot
