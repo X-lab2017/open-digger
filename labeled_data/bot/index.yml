@@ -1913,6 +1913,202 @@ data:
           name: vllm-bot
         - id: 82989552
           name: hc-github-team-nomad-core
+        - id: 210357795
+          name: a18-n03
+        - id: 274123553
+          name: airbyte-support-bot
+        - id: 23269078
+          name: ampprojectbot
+        - id: 96267531
+          name: AP-Review
+        - id: 100301781
+          name: aptos-bot
+        - id: 157476235
+          name: ari-wg-gitbot
+        - id: 49558828
+          name: AztecBot
+        - id: 21250019
+          name: babel-bot
+        - id: 10187973
+          name: bansiesta
+        - id: 28579281
+          name: bedevere-bot
+        - id: 25904340
+          name: bert-e
+        - id: 16489489
+          name: blueorangutan
+        - id: 212401991
+          name: brokendenim
+        - id: 13338611
+          name: carsonbot
+        - id: 86586590
+          name: cb-heimdall
+        - id: 271318423
+          name: clickgapai
+        - id: 135244685
+          name: cockroach-sentry
+        - id: 199639756
+          name: daneatmastra
+        - id: 88147183
+          name: DangerBotOSS
+        - id: 154605892
+          name: dangermattic
+        - id: 316900939
+          name: darienjournye26
+        - id: 316524079
+          name: darlcydney26
+        - id: 331525181
+          name: DD-KK-Bot
+        - id: 89150800
+          name: deckhouse-BOaTswain
+        - id: 33910674
+          name: denobot
+        - id: 279198639
+          name: divybot
+        - id: 39886733
+          name: DrahtBot
+        - id: 170655669
+          name: dynamo-ops
+        - id: 146762750
+          name: emqxqa
+        - id: 13383618
+          name: eslintbot
+        - id: 57494357
+          name: espressif-bot
+        - id: 85952233
+          name: eth-bot
+        - id: 77991023
+          name: fa-assistant
+        - id: 278973722
+          name: fibibot
+        - id: 142530533
+          name: flutter-website-bot
+        - id: 154381524
+          name: flutteractionsbot
+        - id: 250592842
+          name: freecad-ci-runner
+        - id: 172089277
+          name: gabyhelp
+        - id: 96493708
+          name: GoVulnBot
+        - id: 270696204
+          name: groeneai
+        - id: 169040357
+          name: growth-ci
+        - id: 82437989
+          name: immortalwrt-bot
+        - id: 316993324
+          name: jasminritik26
+        - id: 234068973
+          name: jlsec-bot
+        - id: 316573687
+          name: joannaashtyn26
+        - id: 11723187
+          name: KotlinBuild
+        - id: 316906220
+          name: kyliekamesha26
+        - id: 183862458
+          name: lfdt-bot
+        - id: 58193817
+          name: litbot-9000
+        - id: 191474389
+          name: llamabutler
+        - id: 254234848
+          name: marketplace-content-sync
+        - id: 282269886
+          name: mattermost-code
+        - id: 269271038
+          name: MauiBot
+        - id: 108879845
+          name: mdn-bot
+        - id: 39504233
+          name: meeseeksmachine
+        - id: 123345401
+          name: MihuBot
+        - id: 273080382
+          name: multica-eve
+        - id: 278781274
+          name: nathanwhitbot
+        - id: 338196791
+          name: netzenbot-reviewer
+        - id: 77287747
+          name: ngc7331-bot
+        - id: 286113851
+          name: nixpkgs-review-gha
+        - id: 25405787
+          name: openssl-machine
+        - id: 276137552
+          name: openwrt-ai
+        - id: 188376469
+          name: opgitgovernance
+        - id: 112345690
+          name: OptimismBot
+        - id: 71467552
+          name: oqs-bot
+        - id: 11412567
+          name: pbsbot
+        - id: 293096396
+          name: polyglotAI-bot
+        - id: 247504526
+          name: pymilvus-bot
+        - id: 106235978
+          name: questdb-butler
+        - id: 253268222
+          name: qwen-code-ci-bot
+        - id: 40956131
+          name: qwen-code-review-bot
+        - id: 327601147
+          name: raisingchris2026
+        - id: 123762883
+          name: react-sizebot
+        - id: 273475629
+          name: redhat-chai-bot
+        - id: 269567208
+          name: reidbaker-agent
+        - id: 72662859
+          name: remix-run-bot
+        - id: 12257278
+          name: riot-ci
+        - id: 309084314
+          name: roboclaw-bot
+        - id: 245760149
+          name: rustiqly
+        - id: 316594220
+          name: saakethnzinga26
+        - id: 316922470
+          name: sayradekayla26
+        - id: 79332339
+          name: SDLWikiBot
+        - id: 40699771
+          name: status-im-auto
+        - id: 40966071
+          name: symfony-recipes-bot
+        - id: 317261433
+          name: takeishataralyn26
+        - id: 258930814
+          name: tempoxyz-bot
+        - id: 261708734
+          name: thepastaclaw
+        - id: 296075020
+          name: trtllm-agent
+        - id: 316311322
+          name: tyshawnaamonte
+        - id: 134057517
+          name: vechain-ci
+        - id: 314576967
+          name: vllm-omni-review-bot
+        - id: 30233865
+          name: woocommercebot
+        - id: 22542933
+          name: wpmobilebot
+        - id: 282657308
+          name: x711criptic
+        - id: 144111402
+          name: XiangShanRobot
+        - id: 166642247
+          name: zed-industries-bot
+        - id: 26360365
+          name: zephyrbot
     - name: Gitee
       type: Code Hosting
       users:
@@ -2031,3 +2227,29 @@ data:
           name: ohci1
         - id: 1893530
           name: openharmony_ops
+        - id: 12165390
+          name: cangjie-ci
+        - id: 12287398
+          name: deveco-robot
+        - id: 5578139
+          name: ling-DT
+        - id: 12640008
+          name: mindspore-ci-bot
+        - id: 11491245
+          name: OpenHarmony_CMO
+        - id: 7490977
+          name: openJiuwen-bot
+        - id: 11965814
+          name: openjiuwen-sync
+        - id: 11892852
+          name: openubmc-ci-bot
+        - id: 1367237
+          name: openUBMC-robot
+        - id: 11944979
+          name: TorchNPU-Bot
+        - id: 8380316
+          name: ubmc-bot
+        - id: 2214379
+          name: w_Machine_cc
+        - id: 11819528
+          name: xiaoo_robot
