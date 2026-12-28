@@ -1,0 +1,21 @@
+name: Aider
+description: Aider is a terminal-based AI pair programming tool from Aider AI LLC that edits files in Git repositories.
+description_zh: Aider 是 Aider AI LLC 开发的终端 AI 结对编程工具，可直接编辑 Git 仓库中的文件。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 638629097
+          name: Aider-AI/aider
+        - id: 732798087
+          name: Aider-AI/refactor-benchmark
+        - id: 807716966
+          name: Aider-AI/aider-swe-bench
+        - id: 902451430
+          name: Aider-AI/conventions
+        - id: 902522192
+          name: Aider-AI/aider-install
+        - id: 906985943
+          name: Aider-AI/polyglot-benchmark

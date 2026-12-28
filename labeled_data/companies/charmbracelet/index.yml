@@ -1,0 +1,15 @@
+# https://github.com/charmbracelet/crush/blob/main/CLA.md
+# https://www.linkedin.com/company/charmbracelet
+name: Charmbracelet, Inc.
+description: Charmbracelet builds command-line applications and libraries for terminal interfaces.
+description_zh: Charmbracelet 开发命令行应用和终端界面组件库。
+type: Company
+data:
+  labels:
+    - crush
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 57376114
+          name: charmbracelet

@@ -1,0 +1,21 @@
+name: Superpowers
+description: Superpowers is a framework developed by Jesse Vincent and the Prime Radiant team that gives coding agents reusable skills for planning, implementation and testing.
+description_zh: Superpowers 是 Jesse Vincent 与 Prime Radiant 团队开发的框架，为编程智能体提供可复用的规划、实现和测试技能。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1073224795
+          name: obra/superpowers
+        - id: 1209882013
+          name: prime-radiant-inc/superpowers-testing
+        - id: 1238042602
+          name: prime-radiant-inc/superpowers-evals
+        - id: 1265712502
+          name: prime-radiant-inc/superpowers-docs
+        - id: 1266455644
+          name: prime-radiant-inc/superpowers-autoresearch
+        - id: 1323327136
+          name: prime-radiant-inc/awesome-superpowers

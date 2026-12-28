@@ -1,0 +1,17 @@
+# https://gascity.com/guide/gas-city-gas-town-gasworks-whos-who/
+# https://www.everydev.ai/developers/gastownhall
+name: Gas City, Inc.
+description: Gas City builds software for coordinating coding agents and tracking engineering work.
+description_zh: Gas City 开发用于协调编程智能体和跟踪研发任务的软件。
+type: Company
+data:
+  labels:
+    - beads
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 269567634
+          name: gascity
+        - id: 255961667
+          name: gastownhall

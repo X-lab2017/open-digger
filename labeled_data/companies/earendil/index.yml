@@ -1,0 +1,15 @@
+# https://earendil.com/posts/looking-ahead/
+# https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/
+name: Earendil Inc.
+description: Earendil builds developer tools and infrastructure for AI agents.
+description_zh: Earendil 开发智能体基础设施和开发者工具。
+type: Company
+data:
+  labels:
+    - pi_mono
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 207902832
+          name: earendil-works

@@ -1,0 +1,15 @@
+# https://github.com/multica-ai/multica/blob/main/LICENSE
+# https://www.crunchbase.com/organization/devv-ai
+name: Index Labs (Hong Kong) Limited
+description: Index Labs develops collaboration software for teams working with AI coding agents.
+description_zh: Index Labs 开发面向团队与编程智能体的协作软件。
+type: Company
+data:
+  labels:
+    - multica
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 254743058
+          name: multica-ai

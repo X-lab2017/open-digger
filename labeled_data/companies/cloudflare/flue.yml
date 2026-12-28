@@ -1,0 +1,12 @@
+# https://blog.cloudflare.com/agents-platform-flue-sdk/
+name: Flue
+description: Flue is a framework from the Astro team at Cloudflare for building and running agents in isolated environments.
+description_zh: Flue 是 Cloudflare 旗下 Astro 团队开发的智能体框架，支持在隔离环境中构建和运行智能体。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1152451571
+          name: withastro/flue

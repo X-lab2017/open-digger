@@ -1,0 +1,13 @@
+name: Hive
+description: Hive is a framework from Aden for building and deploying teams of AI agents to automate business workflows.
+description_zh: Hive 是 Aden 开发的多智能体框架，用于构建和部署自动执行业务流程的智能体团队。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1132431999
+          name: aden-hive/hive
+        - id: 1192016498
+          name: aden-hive/hive-skill-registry

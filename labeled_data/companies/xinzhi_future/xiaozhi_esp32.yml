@@ -1,0 +1,12 @@
+name: Xiaozhi ESP32
+name_zh: 小智 ESP32
+description: Xiaozhi ESP32 is open-source firmware from Shenzhen Xinzhi Future Technology and community contributors that brings voice conversations and MCP tools to ESP32 devices.
+description_zh: 小智 ESP32 是深圳新智未来科技有限公司与社区贡献者共同开发的开源固件，支持在 ESP32 设备上进行语音对话和调用 MCP 工具。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 850267588
+          name: 78/xiaozhi-esp32

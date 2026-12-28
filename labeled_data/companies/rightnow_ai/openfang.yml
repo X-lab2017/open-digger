@@ -1,0 +1,11 @@
+name: OpenFang
+description: OpenFang is an open-source agent operating system from RightNow AI for scheduling and running autonomous tasks.
+description_zh: OpenFang 是 RightNow AI 开发的开源智能体操作系统，用于调度和执行自主任务。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1166139870
+          name: RightNow-AI/openfang

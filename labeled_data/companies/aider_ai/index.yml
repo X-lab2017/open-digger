@@ -1,0 +1,15 @@
+# https://aider.chat/docs/faq.html#what-is-aider-ai-llc
+# https://aventure.vc/companies/aider-ai-santa-barbara-ca-us
+name: Aider AI LLC
+description: Aider AI LLC develops AI-assisted software development tools.
+description_zh: Aider AI LLC 开发 AI 辅助编程工具。
+type: Company
+data:
+  labels:
+    - aider
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 172139148
+          name: Aider-AI

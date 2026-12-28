@@ -1,0 +1,15 @@
+# https://clickhouse.com/blog/librechat-open-source-agentic-data-stack
+# https://clickhouse.com/blog/we-stand-with-ukraine
+name: ClickHouse, Inc.
+description: ClickHouse, Inc. develops database software and cloud services for real-time analytics.
+description_zh: ClickHouse, Inc. 开发实时分析数据库软件并提供云服务。
+type: Company
+data:
+  labels:
+    - librechat
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 169401942
+          name: LibreChat-AI

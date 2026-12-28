@@ -1,0 +1,15 @@
+# https://codewhale.net/uk/legal/terms
+# https://www.crunchbase.com/organization/shannonlabs
+name: Shannon Labs, Inc.
+description: Shannon Labs develops AI tools for software development and creative work.
+description_zh: Shannon Labs 开发面向软件开发与创意工作的 AI 工具。
+type: Company
+data:
+  labels:
+    - deepseek_tui
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 326694313
+          name: codewhale-hq

@@ -1,0 +1,21 @@
+name: RTK
+description: RTK is a command-line proxy from RTK AI Labs that filters command output to reduce token consumption by coding agents.
+description_zh: RTK 是 RTK AI Labs 开发的命令行代理，通过过滤命令输出减少编程智能体消耗的词元。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1139971460
+          name: rtk-ai/rtk
+        - id: 1155570155
+          name: rtk-ai/rtk-ldp
+        - id: 1292479637
+          name: rtk-ai/rtk-pro-releases
+        - id: 1411790159
+          name: rtk-ai/rtk-gain-mod
+        - id: 1430248890
+          name: rtk-ai/pipelines
+        - id: 1444023375
+          name: rtk-ai/claude-plugins

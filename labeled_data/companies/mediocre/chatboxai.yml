@@ -1,0 +1,13 @@
+name: Chatbox AI
+description: Chatbox AI is an open-source chat client operated by Mediocre, LLC that connects to multiple AI model providers.
+description_zh: Chatbox AI 是由 Mediocre, LLC 运营的开源对话客户端，可接入多家 AI 模型服务。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 610260322
+          name: chatboxai/chatbox
+        - id: 1006955622
+          name: chatboxai/chatbox-docs

@@ -1,0 +1,31 @@
+name: Pi
+description: Pi is an AI agent toolkit created by Mario Zechner and acquired by Earendil. It includes a terminal coding agent and a unified model API.
+description_zh: Pi 是 Mario Zechner 创建、后由 Earendil 收购的智能体工具包，提供终端编程智能体和统一的模型接口。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1035029907
+          name: earendil-works/pi
+        - id: 1198465143
+          name: earendil-works/pi-website
+        - id: 1209870230
+          name: earendil-works/pi-tutorial
+        - id: 1210361648
+          name: earendil-works/pi-review
+        - id: 1216399343
+          name: earendil-works/pi-chat
+        - id: 1308645980
+          name: earendil-works/pi-review-loop
+        - id: 1333099462
+          name: earendil-works/pi-voice
+        - id: 1372953735
+          name: earendil-works/pi-demo
+        - id: 1382451406
+          name: earendil-works/pi-claude-code
+        - id: 1384221365
+          name: earendil-works/pi-durable-cloudflare
+        - id: 1478436534
+          name: earendil-works/pi-images

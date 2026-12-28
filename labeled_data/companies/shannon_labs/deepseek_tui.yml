@@ -1,0 +1,19 @@
+name: Codewhale
+description: Codewhale, formerly DeepSeek TUI, is a Rust coding agent from Shannon Labs that supports multiple models and collaborating agents.
+description_zh: Codewhale 原名 DeepSeek TUI，是 Shannon Labs 用 Rust 开发的编程智能体，支持多种模型和多智能体协作。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1137711311
+          name: codewhale-hq/Codewhale
+        - id: 1360655830
+          name: codewhale-hq/CodeWhale-VSCode
+        - id: 1365454815
+          name: codewhale-hq/codewhale-plugin-marketplace
+        - id: 1368234668
+          name: codewhale-hq/codewhale-cu-plugin
+        - id: 1386872612
+          name: codewhale-hq/codewhale-ratatui

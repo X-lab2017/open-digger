@@ -1,0 +1,61 @@
+name: Haystack
+description: Haystack is a Python framework from deepset for building search, question answering and retrieval-augmented generation pipelines.
+description_zh: Haystack 是 deepset 开发的 Python 框架，用于构建搜索、问答和检索增强生成流程。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 221654678
+          name: deepset-ai/haystack
+        - id: 292516513
+          name: deepset-ai/haystack-website
+        - id: 362395573
+          name: deepset-ai/haystack-client-py
+        - id: 403899517
+          name: deepset-ai/rasa-haystack
+        - id: 501727841
+          name: deepset-ai/haystack-helm
+        - id: 512861565
+          name: deepset-ai/haystack-home
+        - id: 526520932
+          name: deepset-ai/haystack-core-integrations
+        - id: 533328840
+          name: deepset-ai/haystack-tutorials
+        - id: 557860857
+          name: deepset-ai/haystack-json-schema
+        - id: 574444129
+          name: deepset-ai/haystack-demos
+        - id: 578688096
+          name: deepset-ai/haystack-search-pipeline-streamlit
+        - id: 619865769
+          name: deepset-ai/haystack-integrations
+        - id: 621272230
+          name: deepset-ai/haystack-rest-api
+        - id: 656258501
+          name: deepset-ai/haystack-sagemaker
+        - id: 677749334
+          name: deepset-ai/haystack-preview-package
+        - id: 734975513
+          name: deepset-ai/hayhooks
+        - id: 738095453
+          name: deepset-ai/haystack-cookbook
+        - id: 747219779
+          name: deepset-ai/haystack-pydoc-tools
+        - id: 798287987
+          name: deepset-ai/haystack-experimental
+        - id: 798665886
+          name: deepset-ai/haystack-evaluation
+        - id: 904712795
+          name: deepset-ai/haystack-rag-app
+        - id: 906179095
+          name: deepset-ai/haystack-rag-agent
+        - id: 917821895
+          name: deepset-ai/haystack-streamlit-app
+        - id: 947175494
+          name: deepset-ai/hayhooks-open-webui-docker-compose
+        - id: 964506192
+          name: deepset-ai/spring-into-haystack
+        - id: 1301477072
+          name: deepset-ai/haystack-enterprise-sdk

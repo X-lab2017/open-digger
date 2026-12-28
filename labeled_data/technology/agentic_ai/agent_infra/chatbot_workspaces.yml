@@ -6,13 +6,13 @@ type: Tech-2
 data:
   labels:
     - ':companies/antgroup/petercat'
+    - ':companies/clickhouse/librechat'
+    - ':companies/gptsmotion/nextchat'
+    - ':companies/mediocre/chatboxai'
     - ':companies/mintplex_labs/anything_llm'
+    - ':companies/open_webui/open_webui'
     - ':companies/qianhui/cherry_studio'
-    - ':projects/chatboxai'
     - ':projects/langchain_chatchat'
-    - ':projects/librechat'
-    - ':projects/nextchat'
-    - ':projects/open_webui'
     - ':projects/perplexica'
     - ':projects/scira'
     - ':projects/sillytavern'

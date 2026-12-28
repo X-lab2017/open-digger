@@ -12,6 +12,7 @@ meta:
   category: LAND
 data:
   labels:
+    - ':companies/deepset'
     - ':companies/langfuse'
     - ':companies/n8n'
     - ':companies/serenedb'

@@ -1,0 +1,15 @@
+# https://github.com/milind-soni/OpenMausBot/blob/main/README.md
+# https://www.linkedin.com/company/supamaus
+name: Supamaus Software Private Limited
+description: Supamaus Software develops AI assistants and software for interacting with applications through chat.
+description_zh: Supamaus Software 开发 AI 助手和通过对话操作应用的软件。
+type: Company
+data:
+  labels:
+    - openmausbot
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 317777676
+          name: SupaMaus

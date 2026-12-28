@@ -10,3 +10,6 @@ meta:
     - wien state
     - vienna
   category: STATE
+data:
+  labels:
+    - ':companies/earendil'

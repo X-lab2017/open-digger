@@ -7,11 +7,11 @@ data:
   labels:
     - ':companies/antgroup/magic_quill'
     - ':companies/black_forest_labs/flux'
+    - ':companies/comfy_org/comfyui'
     - ':companies/manycore/plankassembly'
     - ':companies/manycore/spatialgen'
     - ':companies/myshell/melotts'
     - ':companies/myshell/openvoice'
-    - ':projects/comfyui'
     - ':projects/stable_diffusion_webui'
     - ':projects/stable_diffusion_webui_forge'
     - ':projects/voicebox'

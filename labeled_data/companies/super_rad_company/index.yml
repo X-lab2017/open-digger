@@ -1,0 +1,15 @@
+# https://superrad.company/
+# https://www.linkedin.com/company/microsandbox
+name: Super Rad Company
+description: Super Rad Company develops infrastructure for isolating code execution and managing tools for AI agents.
+description_zh: Super Rad Company 开发用于隔离代码执行和管理智能体工具的基础设施。
+type: Company
+data:
+  labels:
+    - microsandbox
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 145875517
+          name: superradcompany

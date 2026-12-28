@@ -1,7 +1,10 @@
 name: CoreWeave
+description: CoreWeave provides cloud infrastructure for AI training, inference and data processing.
+description_zh: CoreWeave 提供面向 AI 训练、推理和数据处理的云基础设施。
 type: Company
 data:
   labels:
+    - marimo
     - wandb
   platforms:
     - name: GitHub
@@ -9,3 +12,5 @@ data:
       orgs:
         - id: 50837895
           name: coreweave
+        - id: 98563464
+          name: marimo-team

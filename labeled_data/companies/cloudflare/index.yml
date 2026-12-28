@@ -1,5 +1,14 @@
 name: Cloudflare
+description: Cloudflare provides network security, content delivery and cloud computing services.
+description_zh: Cloudflare 提供网络安全、内容分发和云计算服务。
 type: Company
 data:
   labels:
     - cloudflare
+    - flue
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 44914786
+          name: withastro

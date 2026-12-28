@@ -1,0 +1,15 @@
+# https://www.letta.com/blog/memgpt-and-letta/
+# https://www.linkedin.com/company/letta-ai
+name: Letta Inc.
+description: Letta researches AI memory and develops infrastructure for stateful agents.
+description_zh: Letta 研究 AI 记忆机制并开发有状态智能体基础设施。
+type: Company
+data:
+  labels:
+    - letta_ai
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      orgs:
+        - id: 177780362
+          name: letta-ai

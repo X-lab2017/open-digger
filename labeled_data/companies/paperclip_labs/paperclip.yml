@@ -1,0 +1,17 @@
+name: Paperclip
+description: Paperclip is an open-source platform from Paperclip Labs for organizing agents into teams with roles, goals and spending limits.
+description_zh: Paperclip 是 Paperclip Labs 开发的开源平台，可为智能体团队设置角色、目标和预算上限。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1170821064
+          name: paperclipai/paperclip
+        - id: 1172020511
+          name: paperclipai/docs
+        - id: 1216972447
+          name: paperclipai/hermes-paperclip-adapter
+        - id: 1222706701
+          name: paperclipai/paperclip-docs

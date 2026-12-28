@@ -1,0 +1,29 @@
+name: Open WebUI
+description: Open WebUI is a self-hosted interface from Open WebUI, Inc. for chatting with local and remote models and searching documents.
+description_zh: Open WebUI 是 Open WebUI, Inc. 开发的可自托管网页界面，支持与本地及远程模型对话和检索文档。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 701547123
+          name: open-webui/open-webui
+        - id: 760263674
+          name: open-webui/docs
+        - id: 796065146
+          name: open-webui/helm-charts
+        - id: 804032318
+          name: open-webui/pipelines
+        - id: 804216187
+          name: open-webui/extension
+        - id: 827559756
+          name: open-webui/cookbook
+        - id: 912229155
+          name: open-webui/desktop
+        - id: 990729711
+          name: open-webui/functions
+        - id: 1244409089
+          name: open-webui/oikb
+        - id: 1440677753
+          name: open-webui/tether

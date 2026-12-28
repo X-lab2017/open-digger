@@ -1,0 +1,13 @@
+name: Beads
+description: Beads is an issue tracker created by Steve Yegge and maintained by the Gas City team and community. It records dependencies and task history for coding agents.
+description_zh: Beads 是 Steve Yegge 创建、由 Gas City 团队和社区维护的任务跟踪工具，为编程智能体记录任务依赖和历史。
+type: Project
+data:
+  platforms:
+    - name: GitHub
+      type: Code Hosting
+      repos:
+        - id: 1074561042
+          name: gastownhall/beads
+        - id: 1076508930
+          name: gastownhall/homebrew-beads

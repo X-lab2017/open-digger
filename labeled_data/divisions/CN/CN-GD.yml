@@ -27,5 +27,6 @@ data:
     - ':companies/tencent'
     - ':companies/vipshop'
     - ':companies/webank'
+    - ':companies/xinzhi_future'
     - ':companies/zlg'
     - ':institutions/idea'
