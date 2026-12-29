@@ -228,7 +228,8 @@ export const basicActivitySqlComponent = `
 interface RepoActivityOption {
   /**
    * Include up to 100 activity entries per time bucket, sorted by activity descending.
-   * Each entry describes a contributor's activity for one repository, organization and month.
+   * Monthly entries retain their repository/organization/month granularity.
+   * Other time buckets sum monthly scores per platform and actor ID before selecting the top 100.
    * Tuple order: actor_login, activity, actor_id, platform, open_issue, issue_comment,
    * open_pull, review_comment, merged_pull.
    */
@@ -241,6 +242,40 @@ export const getRepoActivity = async (config: QueryConfig<RepoActivityOption>) =
   if (repoWhereClause) whereClauses.push(repoWhereClause);
   whereClauses.push(getTimeRangeWhereClause(config));
   const developerDetail = config.options?.developerDetail;
+  const aggregateDetails = developerDetail === true && config.groupTimeRange !== 'month';
+
+  const monthlyActivitySql = `
+    SELECT
+      toStartOfMonth(created_at) AS month,
+      max(created_at) AS last_active,
+      platform,${developerDetail === true ? ' platform AS actor_platform,' : ''}
+      repo_id, argMax(repo_name, created_at) AS repo_name,
+      org_id, argMax(org_login, created_at) AS org_login,
+      ${basicActivitySqlComponent}
+    FROM events
+    WHERE ${whereClauses.join(' AND ')}
+    GROUP BY platform, repo_id, org_id, actor_id, month
+    HAVING activity > 0`;
+
+  // Aggregate monthly scores, rather than recalculating activity from bucket-wide counts.
+  // Preserve COUNT(actor_id) across the added aggregation stage.
+  const activitySql = aggregateDetails ? `
+    SELECT
+      ${getGroupTimeClause(config, 'month')},
+      ${getGroupIdClause(config, 'repo', 'last_active')},
+      actor_platform, events.actor_id,
+      argMax(events.actor_login, events.last_active) AS actor_login,
+      max(events.last_active) AS latest_activity,
+      SUM(events.activity) AS activity,
+      COUNT(events.actor_id) AS monthly_participants,
+      SUM(events.issue_comment) AS issue_comment,
+      SUM(events.open_issue) AS open_issue,
+      SUM(events.open_pull) AS open_pull,
+      SUM(events.review_comment) AS review_comment,
+      SUM(events.merged_pull) AS merged_pull
+    FROM (${monthlyActivitySql}) AS events
+    ${getLabelJoinClause(config)}
+    ${getInnerGroupBy(config)}, actor_platform, events.actor_id` : monthlyActivitySql;
 
   const sql = `
 ${getWithClause(config)}
@@ -259,10 +294,11 @@ SELECT
 FROM
 (
   SELECT
-    ${getGroupTimeClause(config, 'month')},
-    ${getGroupIdClause(config, 'repo', 'last_active')},
+    ${aggregateDetails
+      ? 'time, id, platform, argMax(name, latest_activity) AS name'
+      : `${getGroupTimeClause(config, 'month')}, ${getGroupIdClause(config, 'repo', 'last_active')}`},
     ROUND(SUM(activity), 2) AS agg_activity,
-    COUNT(actor_id) AS participants,
+    ${aggregateDetails ? 'SUM(monthly_participants)' : 'COUNT(actor_id)'} AS participants,
     SUM(issue_comment) AS issue_comment,
     SUM(open_issue) AS open_issue,
     SUM(open_pull) AS open_pull,
@@ -273,21 +309,9 @@ FROM
         events.open_issue, events.issue_comment, events.open_pull, events.review_comment, events.merged_pull)
     ))) AS details` : ''}
   FROM
-  (
-    SELECT
-      toStartOfMonth(created_at) AS month,
-      max(created_at) AS last_active,
-      platform,${developerDetail === true ? ' platform AS actor_platform,' : ''}
-      repo_id, argMax(repo_name, created_at) AS repo_name,
-      org_id, argMax(org_login, created_at) AS org_login,
-      ${basicActivitySqlComponent}
-    FROM events
-    WHERE ${whereClauses.join(' AND ')}
-    GROUP BY platform, repo_id, org_id, actor_id, month
-    HAVING activity > 0
-  ) AS events
-  ${getLabelJoinClause(config)}
-  ${getInnerGroupBy(config)}
+  (${activitySql}) AS events
+  ${aggregateDetails ? '' : getLabelJoinClause(config)}
+  ${aggregateDetails ? 'GROUP BY id, platform, time' : getInnerGroupBy(config)}
   ${getInnerOrderAndLimit(config, 'agg_activity')}
 )
 GROUP BY id, platform
